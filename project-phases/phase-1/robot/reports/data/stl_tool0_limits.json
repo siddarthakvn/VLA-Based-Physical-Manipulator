@@ -1,0 +1,198 @@
+{
+ "claw_placement": {
+  "claw_long_axis_claw_frame": [
+   -0.9992816468009891,
+   0.03789710235233559,
+   0.0
+  ],
+  "horn_level_on_joint5_mm": -17.7,
+  "gap_mm": 1.0,
+  "convention": "claw disc on the joint_5 horn, slot face toward Muneca, fingers pointing along the forearm"
+ },
+ "tool0": {
+  "definition": "midpoint of the two fingertip ends (vertices within 1 mm of each finger's farthest point), fingers at the STL opening",
+  "point_base_mm": [
+   -256.301,
+   -5.036,
+   238.235
+  ],
+  "from_joint5_forward_mm": 130.6062530102225,
+  "from_joint5_along_axis_mm": -7.335670240058479,
+  "from_joint5_up_mm": -4.87321599168909,
+  "fingertip_gap_mm": 14.172979416977274,
+  "fingertips_base_mm": [
+   [
+    -256.293,
+    2.046,
+    238.476
+   ],
+   [
+    -256.308,
+    -12.118,
+    237.995
+   ]
+  ]
+ },
+ "collision_sweep": {
+  "method": "inset surface samples inside another part (ray parity) or below table",
+  "inset_mm": 0.3,
+  "column_mm": 0.25,
+  "coarse_deg": 1.0,
+  "fine_deg": 0.1,
+  "new_hit_threshold": 5,
+  "floor_z_base_mm": -57.25002553710938,
+  "sign": "right-hand rotation about each axis direction below"
+ },
+ "joints": {
+  "joint_1": {
+   "axis_dir_base": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "axis_point_base": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "bearing_radius_ignored_mm": 50.0,
+   "range_from_stl_pose_deg": {
+    "inside_at_stl_pose": 0,
+    "positive": null,
+    "negative": null
+   }
+  },
+  "joint_2": {
+   "axis_dir_base": [
+    -0.0005060523285675881,
+    -0.9999998719555122,
+    7.695720705136468e-09
+   ],
+   "axis_point_base": [
+    -13.747750373266257,
+    -12.536342077223594,
+    70.45323176450681
+   ],
+   "bearing_radius_ignored_mm": 20.0,
+   "range_from_stl_pose_deg": {
+    "inside_at_stl_pose": 743,
+    "face_slab_ignored_axial_mm": [
+     -13.04,
+     -10.74
+    ],
+    "positive": {
+     "deg": 59.4,
+     "contact_points": 29,
+     "contact_pairs": {
+      "Pinza1 -> table": 13,
+      "Pinza2 -> table": 16
+     },
+     "contact_centroid_base_mm": [
+      -276.3,
+      -6.0,
+      -57.4
+     ]
+    },
+    "negative": {
+     "deg": -129.2,
+     "contact_points": 8,
+     "contact_pairs": {
+      "Antebrazo -> Eje Central": 8
+     },
+     "contact_centroid_base_mm": [
+      48.3,
+      1.6,
+      3.7
+     ]
+    }
+   }
+  },
+  "joint_3": {
+   "axis_dir_base": [
+    -0.0005060893950793876,
+    -0.9999998719367538,
+    1.7369035298919806e-08
+   ],
+   "axis_point_base": [
+    -9.64970140673168,
+    -12.538416030890247,
+    190.383236441252
+   ],
+   "bearing_radius_ignored_mm": 20.0,
+   "range_from_stl_pose_deg": {
+    "inside_at_stl_pose": 0,
+    "positive": {
+     "deg": 55.1,
+     "contact_points": 7,
+     "contact_pairs": {
+      "Brazo -> Antebrazo": 7
+     },
+     "contact_centroid_base_mm": [
+      -33.7,
+      -1.2,
+      147.9
+     ]
+    },
+    "negative": null
+   }
+  },
+  "joint_4": {
+   "axis_dir_base": [
+    0.977828679020416,
+    -0.0004948504467367474,
+    -0.20940589678474616
+   ],
+   "axis_point_base": [
+    -98.0073560503869,
+    -12.493700811169717,
+    209.25398422117723
+   ],
+   "bearing_radius_ignored_mm": 20.5,
+   "range_from_stl_pose_deg": {
+    "inside_at_stl_pose": 0,
+    "positive": null,
+    "negative": null
+   }
+  },
+  "joint_5": {
+   "axis_dir_base": [
+    -0.0023197520127467325,
+    -0.9999614571264086,
+    -0.008467763118390986
+   ],
+   "axis_point_base": [
+    -127.58667573270618,
+    -12.478731558929837,
+    215.5885100886028
+   ],
+   "bearing_radius_ignored_mm": 20.0,
+   "range_from_stl_pose_deg": {
+    "inside_at_stl_pose": 0,
+    "positive": {
+     "deg": 106.1,
+     "contact_points": 5,
+     "contact_pairs": {
+      "Base de la garra -> Muneca": 5
+     },
+     "contact_centroid_base_mm": [
+      -118.0,
+      -12.1,
+      194.2
+     ]
+    },
+    "negative": {
+     "deg": -106.8,
+     "contact_points": 6,
+     "contact_pairs": {
+      "Base de la garra -> Muneca": 6
+     },
+     "contact_centroid_base_mm": [
+      -108.6,
+      -12.9,
+      231.0
+     ]
+    }
+   }
+  }
+ }
+}

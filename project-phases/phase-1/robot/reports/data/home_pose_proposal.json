@@ -1,0 +1,208 @@
+{
+ "home_offset_from_stl_pose_deg": {
+  "joint_1": 0.0,
+  "joint_2": 1.957,
+  "joint_3": 10.13,
+  "joint_4": -0.496,
+  "joint_5": 0.0
+ },
+ "home_axes_base": {
+  "joint_1": {
+   "point_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "joint_2": {
+   "point_mm": [
+    -13.748,
+    -12.536,
+    70.453
+   ],
+   "dir": [
+    -0.000506,
+    -1.0,
+    0.0
+   ]
+  },
+  "joint_3": {
+   "point_mm": [
+    -13.748,
+    -12.536,
+    190.453
+   ],
+   "dir": [
+    -0.000506,
+    -1.0,
+    0.0
+   ]
+  },
+  "joint_4": {
+   "point_mm": [
+    -104.098,
+    -12.491,
+    190.403
+   ],
+   "dir": [
+    1.0,
+    -0.000506,
+    -0.0
+   ]
+  },
+  "joint_5": {
+   "point_mm": [
+    -134.348,
+    -12.475,
+    190.403
+   ],
+   "dir": [
+    -0.000506,
+    -1.0,
+    0.0
+   ]
+  }
+ },
+ "servo_half_range_deg": 90.0,
+ "joints": {
+  "joint_1": {
+   "self_collision_from_home": {
+    "inside_at_stl_pose": 0,
+    "positive": null,
+    "negative": null
+   },
+   "table_contact_from_home_deg": {
+    "positive": null,
+    "negative": null
+   },
+   "proposed_limits_about_home_deg": [
+    -90.0,
+    90.0
+   ]
+  },
+  "joint_2": {
+   "self_collision_from_home": {
+    "inside_at_stl_pose": 779,
+    "face_slab_ignored_axial_mm": [
+     -13.03,
+     -10.74
+    ],
+    "positive": {
+     "deg": 71.2,
+     "contact_points": 14,
+     "contact_pairs": {
+      "Base de la garra -> Pata5": 14
+     },
+     "contact_centroid_base_mm": [
+      -173.8,
+      -1.1,
+      -56.8
+     ]
+    },
+    "negative": {
+     "deg": -131.2,
+     "contact_points": 9,
+     "contact_pairs": {
+      "Antebrazo -> Eje Central": 9
+     },
+     "contact_centroid_base_mm": [
+      48.4,
+      1.8,
+      3.5
+     ]
+    }
+   },
+   "table_contact_from_home_deg": {
+    "positive": 51.2,
+    "negative": -152.7
+   },
+   "proposed_limits_about_home_deg": [
+    -90.0,
+    71.2
+   ]
+  },
+  "joint_3": {
+   "self_collision_from_home": {
+    "inside_at_stl_pose": 0,
+    "positive": {
+     "deg": 45.2,
+     "contact_points": 7,
+     "contact_pairs": {
+      "Brazo -> Antebrazo": 7
+     },
+     "contact_centroid_base_mm": [
+      -36.2,
+      -1.2,
+      147.0
+     ]
+    },
+    "negative": null
+   },
+   "table_contact_from_home_deg": {
+    "positive": 77.6,
+    "negative": null
+   },
+   "proposed_limits_about_home_deg": [
+    -90.0,
+    45.2
+   ]
+  },
+  "joint_4": {
+   "self_collision_from_home": {
+    "inside_at_stl_pose": 0,
+    "positive": null,
+    "negative": null
+   },
+   "table_contact_from_home_deg": {
+    "positive": null,
+    "negative": null
+   },
+   "proposed_limits_about_home_deg": [
+    -90.0,
+    90.0
+   ]
+  },
+  "joint_5": {
+   "self_collision_from_home": {
+    "inside_at_stl_pose": 0,
+    "positive": {
+     "deg": 106.6,
+     "contact_points": 7,
+     "contact_pairs": {
+      "Base de la garra -> Muneca": 7
+     },
+     "contact_centroid_base_mm": [
+      -120.2,
+      -11.7,
+      171.7
+     ]
+    },
+    "negative": {
+     "deg": -106.6,
+     "contact_points": 5,
+     "contact_pairs": {
+      "Base de la garra -> Muneca": 5
+     },
+     "contact_centroid_base_mm": [
+      -119.2,
+      -13.2,
+      209.4
+     ]
+    }
+   },
+   "table_contact_from_home_deg": {
+    "positive": null,
+    "negative": null
+   },
+   "proposed_limits_about_home_deg": [
+    -90.0,
+    90.0
+   ]
+  }
+ }
+}
