@@ -1,0 +1,367 @@
+{
+ "usd": "simulation/isaac/usd/rj45_arm.usd",
+ "import_settings": {
+  "merge_fixed_joints": false,
+  "fix_base": true,
+  "import_inertia_tensor": true,
+  "make_default_prim": true,
+  "create_physics_scene": true,
+  "distance_scale": 1.0,
+  "convex_decomp": false,
+  "collision_from_visuals": false,
+  "self_collision": false,
+  "parse_mimic": true
+ },
+ "links_with_rigid_body": [
+  "base_link",
+  "gripper_bar_1",
+  "gripper_bar_2",
+  "gripper_finger_1",
+  "gripper_finger_2",
+  "gripper_gear_1",
+  "gripper_gear_2",
+  "link_1",
+  "link_2",
+  "link_3",
+  "link_4",
+  "link_5",
+  "tool0"
+ ],
+ "revolute_joints": {
+  "joint_1": {
+   "path": "/rj45_arm/joints/joint_1",
+   "axis": "Z",
+   "lower_deg": -89.9999771118164,
+   "upper_deg": 89.9999771118164,
+   "body0": [
+    "/rj45_arm/base_link"
+   ],
+   "body1": [
+    "/rj45_arm/link_1"
+   ],
+   "schemas": [
+    "PhysicsDriveAPI:angular",
+    "PhysicsJointStateAPI:angular",
+    "PhysxJointAPI",
+    "IsaacJointAPI"
+   ]
+  },
+  "joint_2": {
+   "path": "/rj45_arm/joints/joint_2",
+   "axis": "Y",
+   "lower_deg": -89.9999771118164,
+   "upper_deg": 71.1999740600586,
+   "body0": [
+    "/rj45_arm/link_1"
+   ],
+   "body1": [
+    "/rj45_arm/link_2"
+   ],
+   "schemas": [
+    "PhysicsDriveAPI:angular",
+    "PhysicsJointStateAPI:angular",
+    "PhysxJointAPI",
+    "IsaacJointAPI"
+   ]
+  },
+  "joint_3": {
+   "path": "/rj45_arm/joints/joint_3",
+   "axis": "Y",
+   "lower_deg": -89.9999771118164,
+   "upper_deg": 45.200008392333984,
+   "body0": [
+    "/rj45_arm/link_2"
+   ],
+   "body1": [
+    "/rj45_arm/link_3"
+   ],
+   "schemas": [
+    "PhysicsDriveAPI:angular",
+    "PhysicsJointStateAPI:angular",
+    "PhysxJointAPI",
+    "IsaacJointAPI"
+   ]
+  },
+  "joint_4": {
+   "path": "/rj45_arm/joints/joint_4",
+   "axis": "X",
+   "lower_deg": -89.9999771118164,
+   "upper_deg": 89.9999771118164,
+   "body0": [
+    "/rj45_arm/link_3"
+   ],
+   "body1": [
+    "/rj45_arm/link_4"
+   ],
+   "schemas": [
+    "PhysicsDriveAPI:angular",
+    "PhysicsJointStateAPI:angular",
+    "PhysxJointAPI",
+    "IsaacJointAPI"
+   ]
+  },
+  "joint_5": {
+   "path": "/rj45_arm/joints/joint_5",
+   "axis": "Y",
+   "lower_deg": -89.9999771118164,
+   "upper_deg": 89.9999771118164,
+   "body0": [
+    "/rj45_arm/link_4"
+   ],
+   "body1": [
+    "/rj45_arm/link_5"
+   ],
+   "schemas": [
+    "PhysicsDriveAPI:angular",
+    "PhysicsJointStateAPI:angular",
+    "PhysxJointAPI",
+    "IsaacJointAPI"
+   ]
+  },
+  "gripper_bar_1_joint": {
+   "path": "/rj45_arm/joints/gripper_bar_1_joint",
+   "axis": "",
+   "lower_deg": -93.41842651367188,
+   "upper_deg": 93.41842651367188,
+   "body0": [
+    "/rj45_arm/link_5"
+   ],
+   "body1": [
+    "/rj45_arm/gripper_bar_1"
+   ],
+   "schemas": [
+    "PhysxMimicJointAPI:rotX",
+    "PhysicsJointStateAPI:angular",
+    "PhysxJointAPI",
+    "IsaacJointAPI"
+   ]
+  },
+  "gripper_finger_1_joint": {
+   "path": "/rj45_arm/joints/gripper_finger_1_joint",
+   "axis": "",
+   "lower_deg": -86.69837188720703,
+   "upper_deg": 86.69837188720703,
+   "body0": [
+    "/rj45_arm/gripper_bar_1"
+   ],
+   "body1": [
+    "/rj45_arm/gripper_finger_1"
+   ],
+   "schemas": [
+    "PhysxMimicJointAPI:rotX",
+    "PhysicsJointStateAPI:angular",
+    "PhysxJointAPI",
+    "IsaacJointAPI"
+   ]
+  },
+  "gripper_bar_2_joint": {
+   "path": "/rj45_arm/joints/gripper_bar_2_joint",
+   "axis": "",
+   "lower_deg": -93.41862487792969,
+   "upper_deg": 93.41862487792969,
+   "body0": [
+    "/rj45_arm/link_5"
+   ],
+   "body1": [
+    "/rj45_arm/gripper_bar_2"
+   ],
+   "schemas": [
+    "PhysxMimicJointAPI:rotX",
+    "PhysicsJointStateAPI:angular",
+    "PhysxJointAPI",
+    "IsaacJointAPI"
+   ]
+  },
+  "gripper_finger_2_joint": {
+   "path": "/rj45_arm/joints/gripper_finger_2_joint",
+   "axis": "",
+   "lower_deg": -86.69850158691406,
+   "upper_deg": 86.69850158691406,
+   "body0": [
+    "/rj45_arm/gripper_bar_2"
+   ],
+   "body1": [
+    "/rj45_arm/gripper_finger_2"
+   ],
+   "schemas": [
+    "PhysxMimicJointAPI:rotX",
+    "PhysicsJointStateAPI:angular",
+    "PhysxJointAPI",
+    "IsaacJointAPI"
+   ]
+  },
+  "gripper_gear_1_joint": {
+   "path": "/rj45_arm/joints/gripper_gear_1_joint",
+   "axis": "",
+   "lower_deg": -79.4999771118164,
+   "upper_deg": 79.4999771118164,
+   "body0": [
+    "/rj45_arm/link_5"
+   ],
+   "body1": [
+    "/rj45_arm/gripper_gear_1"
+   ],
+   "schemas": [
+    "PhysxMimicJointAPI:rotX",
+    "PhysicsJointStateAPI:angular",
+    "PhysxJointAPI",
+    "IsaacJointAPI"
+   ]
+  },
+  "gripper_joint": {
+   "path": "/rj45_arm/joints/gripper_joint",
+   "axis": "",
+   "lower_deg": 0.0,
+   "upper_deg": 64.49996948242188,
+   "body0": [
+    "/rj45_arm/link_5"
+   ],
+   "body1": [
+    "/rj45_arm/gripper_gear_2"
+   ],
+   "schemas": [
+    "PhysicsDriveAPI:angular",
+    "PhysicsJointStateAPI:angular",
+    "PhysxJointAPI",
+    "IsaacJointAPI"
+   ]
+  }
+ },
+ "mimic": {
+  "gripper_bar_1_joint": {
+   "physxMimicJoint:rot:dampingRatio": "0.004999999888241291",
+   "physxMimicJoint:rot:naturalFrequency": "25.0",
+   "physxMimicJoint:rotX:gearing": "1.215790033340454",
+   "physxMimicJoint:rotX:offset": "-0.0",
+   "physxMimicJoint:rotX:referenceJointAxis": "rotX",
+   "physxMimicJoint:rotX:referenceJoint": [
+    "/rj45_arm/joints/gripper_joint"
+   ]
+  },
+  "gripper_finger_1_joint": {
+   "physxMimicJoint:rot:dampingRatio": "0.004999999888241291",
+   "physxMimicJoint:rot:naturalFrequency": "25.0",
+   "physxMimicJoint:rotX:gearing": "-1.111603021621704",
+   "physxMimicJoint:rotX:offset": "-0.0",
+   "physxMimicJoint:rotX:referenceJointAxis": "rotX",
+   "physxMimicJoint:rotX:referenceJoint": [
+    "/rj45_arm/joints/gripper_joint"
+   ]
+  },
+  "gripper_bar_2_joint": {
+   "physxMimicJoint:rot:dampingRatio": "0.004999999888241291",
+   "physxMimicJoint:rot:naturalFrequency": "25.0",
+   "physxMimicJoint:rotX:gearing": "-1.2157930135726929",
+   "physxMimicJoint:rotX:offset": "-0.0",
+   "physxMimicJoint:rotX:referenceJointAxis": "rotX",
+   "physxMimicJoint:rotX:referenceJoint": [
+    "/rj45_arm/joints/gripper_joint"
+   ]
+  },
+  "gripper_finger_2_joint": {
+   "physxMimicJoint:rot:dampingRatio": "0.004999999888241291",
+   "physxMimicJoint:rot:naturalFrequency": "25.0",
+   "physxMimicJoint:rotX:gearing": "1.1116050481796265",
+   "physxMimicJoint:rotX:offset": "-0.0",
+   "physxMimicJoint:rotX:referenceJointAxis": "rotX",
+   "physxMimicJoint:rotX:referenceJoint": [
+    "/rj45_arm/joints/gripper_joint"
+   ]
+  },
+  "gripper_gear_1_joint": {
+   "physxMimicJoint:rot:dampingRatio": "0.004999999888241291",
+   "physxMimicJoint:rot:naturalFrequency": "25.0",
+   "physxMimicJoint:rotX:gearing": "1.0",
+   "physxMimicJoint:rotX:offset": "-0.0",
+   "physxMimicJoint:rotX:referenceJointAxis": "rotX",
+   "physxMimicJoint:rotX:referenceJoint": [
+    "/rj45_arm/joints/gripper_joint"
+   ]
+  }
+ },
+ "mimic_fixes": {
+  "gripper_gear_1_joint": {
+   "gearing": 1.0,
+   "limit_deg": 79.49997894171875,
+   "axis_sign": 1.0,
+   "reference_axis_sign": 1.0
+  },
+  "gripper_bar_1_joint": {
+   "gearing": 1.21579,
+   "limit_deg": 93.41842939755223,
+   "axis_sign": 1.0,
+   "reference_axis_sign": 1.0
+  },
+  "gripper_bar_2_joint": {
+   "gearing": -1.215793,
+   "limit_deg": 93.41862289748906,
+   "axis_sign": 1.0,
+   "reference_axis_sign": 1.0
+  },
+  "gripper_finger_1_joint": {
+   "gearing": -1.111603,
+   "limit_deg": 86.69837009155138,
+   "axis_sign": 1.0,
+   "reference_axis_sign": 1.0
+  },
+  "gripper_finger_2_joint": {
+   "gearing": 1.111605,
+   "limit_deg": 86.69849909150928,
+   "axis_sign": 1.0,
+   "reference_axis_sign": 1.0
+  }
+ },
+ "massless_links_set_to_kg": {
+  "tool0": 1e-05
+ },
+ "drives": {
+  "joint_1": {
+   "type": "force",
+   "max_force_Nm": 0.8335999846458435,
+   "stiffness_Nm_per_rad": 23.88088046118853,
+   "damping_Nms_per_rad": 1.064635527100527,
+   "max_inertia_kgm2": 0.011865651346133476,
+   "max_joint_velocity_deg_s": 300.0007019042969
+  },
+  "joint_2": {
+   "type": "force",
+   "max_force_Nm": 0.8335999846458435,
+   "stiffness_Nm_per_rad": 23.88088046118853,
+   "damping_Nms_per_rad": 1.0764817823034836,
+   "max_inertia_kgm2": 0.012131179894252647,
+   "max_joint_velocity_deg_s": 300.0007019042969
+  },
+  "joint_3": {
+   "type": "force",
+   "max_force_Nm": 0.8335999846458435,
+   "stiffness_Nm_per_rad": 23.88088046118853,
+   "damping_Nms_per_rad": 0.5349312505528745,
+   "max_inertia_kgm2": 0.0029956123611430355,
+   "max_joint_velocity_deg_s": 300.0007019042969
+  },
+  "joint_4": {
+   "type": "force",
+   "max_force_Nm": 0.17649999260902405,
+   "stiffness_Nm_per_rad": 5.056352330293651,
+   "damping_Nms_per_rad": 0.07925207646777807,
+   "max_inertia_kgm2": 0.00031054459886153626,
+   "max_joint_velocity_deg_s": 600.0014038085938
+  },
+  "joint_5": {
+   "type": "force",
+   "max_force_Nm": 0.17649999260902405,
+   "stiffness_Nm_per_rad": 5.056352330293651,
+   "damping_Nms_per_rad": 0.0763032826118082,
+   "max_inertia_kgm2": 0.0002878651722139458,
+   "max_joint_velocity_deg_s": 600.0014038085938
+  },
+  "gripper_joint": {
+   "type": "force",
+   "max_force_Nm": 0.17649999260902405,
+   "stiffness_Nm_per_rad": 5.056352330293651,
+   "damping_Nms_per_rad": 0.03880966925345924,
+   "max_inertia_kgm2": 7.447020743288602e-05,
+   "max_joint_velocity_deg_s": 600.0014038085938
+  }
+ }
+}

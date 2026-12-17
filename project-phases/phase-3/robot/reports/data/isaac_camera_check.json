@@ -1,0 +1,117 @@
+{
+ "resolution": [
+  640,
+  480
+ ],
+ "camera": {
+  "prim": "/World/rj45_arm/link_5/camera_rig/imx219",
+  "model": "pinhole (no lens distortion)",
+  "sensor_mm": [
+   3.6735999999999995,
+   2.75968
+  ],
+  "diagonal_fov_deg": 77.0,
+  "fov_label": "ASSUMPTION (IMX219-77)",
+  "focal_length_mm": 2.888158116535255,
+  "hfov_deg": 64.91078383672729,
+  "vfov_deg": 51.07300275025898,
+  "eye_tool0_mm": [
+   38.0,
+   0.0,
+   -90.0
+  ],
+  "target_tool0_mm": [
+   0.0,
+   0.0,
+   25.0
+  ],
+  "tilt_down_deg": 18.285351827319506,
+  "distance_to_target_mm": 121.1156472137271,
+  "bracket_foot_tool0_mm": [
+   24.0,
+   0.0,
+   -130.0
+  ],
+  "bracket_length_mm": 31.260079166228806,
+  "placement": "DEFINITION: on the claw base (link_5), eye-in-hand; does not move with the jaws",
+  "mass": "camera + bracket not added to link_5 (ASSUMPTION: about 8 g, under 5% of SG90 stall at 0.1 m)"
+ },
+ "replay": "IK path poses set directly, gravity off (kinematic replay, no controller)",
+ "preinsert": {
+  "rj45_port": {
+   "pixel": [
+    320.1920545140217,
+    219.17895731107703
+   ],
+   "in_image": true,
+   "expected_depth_m": 0.13866145664978347,
+   "rendered_depth_m": 0.15427684783935547,
+   "occluded": null
+  },
+  "plug_top_near_tip": {
+   "pixel": [
+    320.000017918941,
+    237.9321361303788
+   ],
+   "in_image": true,
+   "expected_depth_m": 0.11199056333977409,
+   "rendered_depth_m": 0.11228609085083008,
+   "occluded": false
+  },
+  "plate_face_above_port": {
+   "pixel": [
+    320.23616295130813,
+    190.72156491826667
+   ],
+   "in_image": true,
+   "expected_depth_m": 0.13615322282856107,
+   "rendered_depth_m": 0.13613414764404297,
+   "occluded": false
+  }
+ },
+ "mm_per_pixel_at_port_preinsert": 0.27557935855830823,
+ "jack_opening_width_px_preinsert": 43.22747560746456,
+ "seated": {
+  "rj45_port": {
+   "pixel": [
+    320.3434953506253,
+    273.74981296029375
+   ],
+   "in_image": true,
+   "expected_depth_m": 0.10068490711019608,
+   "rendered_depth_m": 0.09261083602905273,
+   "occluded": null
+  },
+  "plug_top_near_tip": {
+   "pixel": [
+    319.99997190392196,
+    237.93205080661923
+   ],
+   "in_image": true,
+   "expected_depth_m": 0.11199054201451872,
+   "rendered_depth_m": 0.09829139709472656,
+   "occluded": true
+  },
+  "plate_face_above_port": {
+   "pixel": [
+    320.41395174248737,
+    235.68163951772303
+   ],
+   "in_image": true,
+   "expected_depth_m": 0.09817493068979509,
+   "rendered_depth_m": 0.09816265106201172,
+   "occluded": false
+  }
+ },
+ "gpu": {
+  "this_process_mib": 2001,
+  "gpu_used_mib": 4129,
+  "gpu_total_mib": 6141
+ },
+ "figures": [
+  "robot/reports/figures/isaac_camera_preinsert.png",
+  "robot/reports/figures/isaac_camera_seated.png",
+  "robot/reports/figures/isaac_camera_mount.png",
+  "robot/reports/figures/isaac_insertion_replay.gif"
+ ]
+}

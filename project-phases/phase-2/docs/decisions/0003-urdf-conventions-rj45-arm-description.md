@@ -46,7 +46,7 @@ Amended 2026-12-16: the first version kept the gripper rigid. It now opens and c
 - **Mimic followers** of `gripper_joint`, all with offset 0:
   - `gripper_gear_1_joint`: multiplier −1. Exact for a 1:1 gear mesh (**ASSUMPTION**: equal gears).
   - `gripper_bar_{1,2}_joint`: multiplier ∓1.2158.
-  - `gripper_finger_{1,2}_joint` (finger hangs from its bar at the bar–finger pin): multiplier ±0.8958.
+  - `gripper_finger_{1,2}_joint` (finger hangs from its bar at the bar–finger pin): multiplier ±1.1116. Corrected 2026-12-17: an earlier version of this ADR gave ±0.8958, the value for fingers hung from the gears.
 - **Approximation.** URDF is a tree and cannot close the two four-bar loops. The linear multipliers are chords: exact at closed and at the widest gap.
   - Between those, angle errors are up to 1.89° (bar) and 2.67° (finger).
   - Fingertip gap error is up to 8.2 mm over the stroke, and up to 3.8 mm while the gap is 20 mm or less.

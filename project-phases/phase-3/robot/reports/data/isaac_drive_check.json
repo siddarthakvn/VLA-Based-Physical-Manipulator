@@ -1,0 +1,89 @@
+{
+ "drive_settings": "robot/reports/data/isaac_import_check.json 'drives'",
+ "physx_body_masses_kg": {
+  "base_link": 0.27900001406669617,
+  "link_1": 0.1860000193119049,
+  "link_2": 0.10400000214576721,
+  "link_3": 0.12999999523162842,
+  "link_4": 0.035999998450279236,
+  "link_5": 0.037039998918771744,
+  "gripper_bar_1": 0.0032399999909102917,
+  "gripper_bar_2": 0.0032399999909102917,
+  "gripper_gear_1": 0.00506999995559454,
+  "gripper_gear_2": 0.00431999983265996,
+  "tool0": 9.999999747378752e-06,
+  "gripper_finger_1": 0.009030000306665897,
+  "gripper_finger_2": 0.009069999679923058
+ },
+ "physx_total_mass_kg": 0.8060200278814591,
+ "hold_home": {
+  "joint_1": {
+   "final_err_deg": -0.00027177954325452447,
+   "peak_err_deg": 0.0009953597327694297
+  },
+  "joint_2": {
+   "final_err_deg": 0.5499861836433411,
+   "peak_err_deg": 0.5499861836433411
+  },
+  "joint_3": {
+   "final_err_deg": 0.5193734765052795,
+   "peak_err_deg": 0.5411429405212402
+  },
+  "joint_4": {
+   "final_err_deg": -0.08155794441699982,
+   "peak_err_deg": 0.08814703673124313
+  },
+  "joint_5": {
+   "final_err_deg": 0.4087176024913788,
+   "peak_err_deg": 0.46685028076171875
+  },
+  "gripper_joint": {
+   "final_err_deg": -2.926801245806132e-09,
+   "peak_err_deg": 0.0010077232727780938
+  }
+ },
+ "hold_worst_gravity_pose": {
+  "joint_1": {
+   "final_err_deg": -0.00015328358858823776,
+   "peak_err_deg": 0.00033898098627105355
+  },
+  "joint_2": {
+   "final_err_deg": 0.0013015747070284078,
+   "peak_err_deg": 0.0017211914062471578
+  },
+  "joint_3": {
+   "final_err_deg": 0.5244903564453125,
+   "peak_err_deg": 0.5302200317382812
+  },
+  "joint_4": {
+   "final_err_deg": -0.0700012594461441,
+   "peak_err_deg": 0.07331246137619019
+  },
+  "joint_5": {
+   "final_err_deg": 0.39037206768989563,
+   "peak_err_deg": 0.43605172634124756
+  },
+  "gripper_joint": {
+   "final_err_deg": 0.0021780699025839567,
+   "peak_err_deg": 0.0021790950559079647
+  }
+ },
+ "step_joint_2_0_to_30": {
+  "target_deg": 29.999999999999996,
+  "final_deg": 30.87024688720703,
+  "overshoot_deg": 0.8702468872070312,
+  "settle_within_1deg_s": 0.13333333333333333
+ },
+ "step_gripper_0_to_40": {
+  "target_deg": 40.0,
+  "final_deg": 39.993099212646484,
+  "overshoot_deg": 0.0,
+  "settle_within_1deg_s": 0.06666666666666667
+ },
+ "step_gripper_40_to_0": {
+  "target_deg": 0.0,
+  "final_deg": -2.5462345565330224e-09,
+  "overshoot_deg": 0.0,
+  "settle_within_1deg_s": 0.075
+ }
+}

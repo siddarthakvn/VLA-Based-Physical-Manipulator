@@ -1,0 +1,198 @@
+{
+ "usd": "simulation/isaac/usd/rj45_arm.usd",
+ "dof_names": [
+  "joint_1",
+  "joint_2",
+  "joint_3",
+  "joint_4",
+  "joint_5",
+  "gripper_bar_1_joint",
+  "gripper_bar_2_joint",
+  "gripper_gear_1_joint",
+  "gripper_joint",
+  "gripper_finger_1_joint",
+  "gripper_finger_2_joint"
+ ],
+ "home_max_link_pos_err_mm": 0.0001400363822205377,
+ "arm_random_poses": 30,
+ "arm_max_link_pos_err_mm": 0.2663210600464498,
+ "arm_max_link_rot_err_deg": 0.05716909159708412,
+ "arm_max_joint_readback_err_rad": 5.8560686522213246e-08,
+ "gripper": [
+  {
+   "target_deg": 0.0,
+   "gripper_joint_deg": 0.0,
+   "followers_deg": {
+    "gripper_bar_1_joint": 0.0,
+    "gripper_bar_2_joint": 0.0,
+    "gripper_gear_1_joint": 0.0,
+    "gripper_finger_1_joint": 0.0,
+    "gripper_finger_2_joint": 0.0
+   },
+   "expected_followers_deg": {
+    "gripper_bar_1_joint": -0.0,
+    "gripper_bar_2_joint": 0.0,
+    "gripper_gear_1_joint": -0.0,
+    "gripper_finger_1_joint": 0.0,
+    "gripper_finger_2_joint": -0.0
+   },
+   "link_pos_err_mm": {
+    "gripper_gear_1": 9.646889641246077e-05,
+    "gripper_gear_2": 5.6876732874755114e-05,
+    "gripper_bar_1": 6.892959776124342e-05,
+    "gripper_bar_2": 9.156662936108222e-05,
+    "gripper_finger_1": 6.02453945094698e-05,
+    "gripper_finger_2": 0.00011012279748562634
+   },
+   "link_rot_err_deg": {
+    "gripper_gear_1": 0.0,
+    "gripper_gear_2": 0.0,
+    "gripper_bar_1": 0.0,
+    "gripper_bar_2": 0.0,
+    "gripper_finger_1": 0.0,
+    "gripper_finger_2": 0.0
+   },
+   "sim_seconds": 2.0
+  },
+  {
+   "target_deg": 16.124994735429688,
+   "gripper_joint_deg": 16.12496843220727,
+   "followers_deg": {
+    "gripper_bar_1_joint": -19.604578018188477,
+    "gripper_bar_2_joint": 19.60462188720703,
+    "gripper_gear_1_joint": -16.124967575073242,
+    "gripper_finger_1_joint": 17.9245662689209,
+    "gripper_finger_2_joint": -17.924596786499023
+   },
+   "expected_followers_deg": {
+    "gripper_bar_1_joint": -19.604575370193277,
+    "gripper_bar_2_joint": 19.604623745098575,
+    "gripper_gear_1_joint": -16.12496843220727,
+    "gripper_finger_1_joint": 17.9245632841469,
+    "gripper_finger_2_joint": -17.92459553408376
+   },
+   "link_pos_err_mm": {
+    "gripper_gear_1": 8.426061732395484e-05,
+    "gripper_gear_2": 9.97750032213636e-05,
+    "gripper_bar_1": 6.665871224114282e-05,
+    "gripper_bar_2": 9.137269264022911e-05,
+    "gripper_finger_1": 7.133788008779138e-05,
+    "gripper_finger_2": 0.00018984806911822978
+   },
+   "link_rot_err_deg": {
+    "gripper_gear_1": 7.636383641665695e-06,
+    "gripper_gear_2": 6.273929367455621e-06,
+    "gripper_bar_1": 4.00455336570039e-06,
+    "gripper_bar_2": 4.829673078902934e-06,
+    "gripper_finger_1": 3.4150945850063763e-06,
+    "gripper_finger_2": 2.9575586669421963e-06
+   },
+   "sim_seconds": 2.0
+  },
+  {
+   "target_deg": 32.249989470859376,
+   "gripper_joint_deg": 32.24993686441454,
+   "followers_deg": {
+    "gripper_bar_1_joint": -39.20915222167969,
+    "gripper_bar_2_joint": 39.209251403808594,
+    "gripper_gear_1_joint": -32.249942779541016,
+    "gripper_finger_1_joint": 35.84912872314453,
+    "gripper_finger_2_joint": -35.84919738769531
+   },
+   "expected_followers_deg": {
+    "gripper_bar_1_joint": -39.209150740386555,
+    "gripper_bar_2_joint": 39.20924749019715,
+    "gripper_gear_1_joint": -32.24993686441454,
+    "gripper_finger_1_joint": 35.8491265682938,
+    "gripper_finger_2_joint": -35.84919106816752
+   },
+   "link_pos_err_mm": {
+    "gripper_gear_1": 6.678246614483811e-05,
+    "gripper_gear_2": 8.626304512212045e-05,
+    "gripper_bar_1": 6.793872477617577e-05,
+    "gripper_bar_2": 6.478741443558583e-05,
+    "gripper_finger_1": 0.00010417704241274759,
+    "gripper_finger_2": 6.423942351553482e-05
+   },
+   "link_rot_err_deg": {
+    "gripper_gear_1": 1.6946922994434602e-05,
+    "gripper_gear_2": 1.2720940824698908e-05,
+    "gripper_bar_1": 7.824964720612764e-06,
+    "gripper_bar_2": 1.8860476299618448e-05,
+    "gripper_finger_1": 9.35262170110869e-06,
+    "gripper_finger_2": 9.195423586105984e-06
+   },
+   "sim_seconds": 2.0
+  },
+  {
+   "target_deg": 48.374984206289064,
+   "gripper_joint_deg": 48.37493774002037,
+   "followers_deg": {
+    "gripper_bar_1_joint": -58.81376647949219,
+    "gripper_bar_2_joint": 58.81391525268555,
+    "gripper_gear_1_joint": -48.37493896484375,
+    "gripper_finger_1_joint": 53.77372360229492,
+    "gripper_finger_2_joint": -53.773826599121094
+   },
+   "expected_followers_deg": {
+    "gripper_bar_1_joint": -58.81376555493936,
+    "gripper_bar_2_joint": 58.81391067975258,
+    "gripper_gear_1_joint": -48.37493774002037,
+    "gripper_finger_1_joint": 53.77372591661986,
+    "gripper_finger_2_joint": -53.77382266649534
+   },
+   "link_pos_err_mm": {
+    "gripper_gear_1": 4.374092058971918e-05,
+    "gripper_gear_2": 5.39585540074339e-05,
+    "gripper_bar_1": 0.00010021523144695434,
+    "gripper_bar_2": 9.291236679786786e-05,
+    "gripper_finger_1": 0.00010276485391669067,
+    "gripper_finger_2": 6.932711438438872e-05
+   },
+   "link_rot_err_deg": {
+    "gripper_gear_1": 1.7908907090463366e-05,
+    "gripper_gear_2": 2.084327099243578e-05,
+    "gripper_bar_1": 1.4787793334711022e-05,
+    "gripper_bar_2": 2.2685329707937426e-05,
+    "gripper_finger_1": 1.024528375501914e-05,
+    "gripper_finger_2": 1.2074182697257354e-05
+   },
+   "sim_seconds": 2.0
+  },
+  {
+   "target_deg": 64.49997894171875,
+   "gripper_joint_deg": 64.49987372882909,
+   "followers_deg": {
+    "gripper_bar_1_joint": -78.41829681396484,
+    "gripper_bar_2_joint": 78.41849517822266,
+    "gripper_gear_1_joint": -64.49987030029297,
+    "gripper_finger_1_joint": 71.69825744628906,
+    "gripper_finger_2_joint": -71.6983871459961
+   },
+   "expected_followers_deg": {
+    "gripper_bar_1_joint": -78.41830148077311,
+    "gripper_bar_2_joint": 78.4184949803943,
+    "gripper_gear_1_joint": -64.49987372882909,
+    "gripper_finger_1_joint": 71.6982531365876,
+    "gripper_finger_2_joint": -71.69838213633504
+   },
+   "link_pos_err_mm": {
+    "gripper_gear_1": 0.00014100190863247387,
+    "gripper_gear_2": 7.071055851858034e-05,
+    "gripper_bar_1": 9.47444454949154e-05,
+    "gripper_bar_2": 6.031972245396077e-05,
+    "gripper_finger_1": 9.899118718453269e-05,
+    "gripper_finger_2": 0.00012348632080228116
+   },
+   "link_rot_err_deg": {
+    "gripper_gear_1": 2.9228501544683465e-05,
+    "gripper_gear_2": 3.40226387745809e-05,
+    "gripper_bar_1": 2.8057865103326316e-05,
+    "gripper_bar_2": 3.549070400330692e-05,
+    "gripper_finger_1": 1.6599256849472397e-05,
+    "gripper_finger_2": 1.7118108379478336e-05
+   },
+   "sim_seconds": 2.0
+  }
+ ]
+}
