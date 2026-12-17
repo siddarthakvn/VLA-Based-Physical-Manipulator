@@ -1,0 +1,52 @@
+{
+ "round_trip": {
+  "samples": 500,
+  "solved": 499,
+  "below_table": 30,
+  "max_pos_err_mm": 0.009974338942879713,
+  "max_dir_err_deg": 0.005718583979112524,
+  "same_as_original": 433,
+  "first_start_solved": 252,
+  "failed_q_deg": [
+   [
+    42.2,
+    26.4,
+    -80.7,
+    80.3,
+    13.8
+   ]
+  ],
+  "time_ms_median": 24.5363100002578,
+  "time_ms_max": 1454.2121599988604
+ },
+ "workspace_horizontal": {
+  "plane": "y = 0",
+  "approach": [
+   -1,
+   0,
+   0
+  ],
+  "step_mm": 20,
+  "cells": 720,
+  "horizontal_reachable": 143,
+  "position_only": 358,
+  "horizontal_x_range_mm": [
+   -360.0,
+   -40.0
+  ],
+  "horizontal_z_range_mm": [
+   0.0,
+   300.0
+  ]
+ },
+ "tolerances": {
+  "position_mm": 0.01,
+  "direction_rad": 0.0001
+ },
+ "pass_rule": "solved >= 98% of samples, every solution within 0.01 mm and 0.01 deg",
+ "not_checked": [
+  "self-collision",
+  "table contact",
+  "gripper opening"
+ ]
+}
