@@ -1,0 +1,111 @@
+{
+ "label": "Synthetic dataset (simulation); poses exact from Isaac prims",
+ "resolution": [
+  640,
+  480
+ ],
+ "K_true_opencv": [
+  [
+   503.1634216308594,
+   0.0,
+   319.5
+  ],
+  [
+   0.0,
+   503.1634521484375,
+   239.5
+  ],
+  [
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "randomization": {
+  "jack_shift_mm": [
+   5.0,
+   10.0,
+   10.0
+  ],
+  "jack_rot_deg": [
+   2.0,
+   5.0,
+   5.0
+  ],
+  "grasp_shift_mm": [
+   1.0,
+   0.3,
+   2.0
+  ],
+  "grasp_rot_deg": [
+   3.0,
+   3.0,
+   5.0
+  ],
+  "camera_shift_mm": 1.0,
+  "camera_rot_deg": 1.0,
+  "approach_s_mm": [
+   -45.0,
+   -6.0
+  ],
+  "aim_offset_mm": 3.0,
+  "aim_tilt_deg": 3.0,
+  "negative_fraction": 0.08
+ },
+ "T_port_marker": [
+  [
+   0.0,
+   1.0,
+   0.0,
+   0.022
+  ],
+  [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   -1.0,
+   -0.0001
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "splits": {
+  "train": {
+   "n": 1200,
+   "negatives": 93,
+   "ik_fail": 0,
+   "too_close": 2,
+   "port_centre_visible": 815,
+   "marker_all_visible": 1107,
+   "plug_centre_visible": 0
+  },
+  "val": {
+   "n": 200,
+   "negatives": 19,
+   "ik_fail": 0,
+   "too_close": 0,
+   "port_centre_visible": 139,
+   "marker_all_visible": 179,
+   "plug_centre_visible": 0
+  },
+  "test": {
+   "n": 300,
+   "negatives": 25,
+   "ik_fail": 0,
+   "too_close": 0,
+   "port_centre_visible": 201,
+   "marker_all_visible": 274,
+   "plug_centre_visible": 0
+  }
+ },
+ "seconds": 329.9621014595032
+}
