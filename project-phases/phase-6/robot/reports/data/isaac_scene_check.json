@@ -1,0 +1,230 @@
+{
+ "scene": "simulation/isaac/usd/rj45_scene.usd",
+ "tool0_usd_vs_urdf_rotation_deg": 7.917571076845593e-06,
+ "tool0_usd_vs_urdf_position_mm": 9.689948808167616e-06,
+ "plug_tip_home_err_mm": 2.7769124835677135e-14,
+ "port_position_mm": [
+  -310.0,
+  -5.073553000000001,
+  100.0
+ ],
+ "port_z_axis": [
+  -1.0,
+  0.0,
+  2.220446049250313e-16
+ ],
+ "revolute_joint_names_match_urdf": true,
+ "joint_6_present": false,
+ "clearance_per_side_mm": {
+  "width": 0.11429999999999947,
+  "height": 0.11630000000000017
+ },
+ "gripper_target_deg": 8.430556297302246,
+ "gripper_initial_state_attrs": {
+  "state:angular:physics:position": 8.430556297302246,
+  "state:angular:physics:velocity": 0.0
+ },
+ "camera": {
+  "prim": "/World/rj45_arm/link_5/camera_rig/imx219",
+  "model": "pinhole (no lens distortion)",
+  "sensor_mm": [
+   3.6735999999999995,
+   2.75968
+  ],
+  "diagonal_fov_deg": 77.0,
+  "fov_label": "ASSUMPTION (IMX219-77)",
+  "focal_length_mm": 2.888158116535255,
+  "hfov_deg": 64.91078383672729,
+  "vfov_deg": 51.07300275025898,
+  "eye_tool0_mm": [
+   38.0,
+   0.0,
+   -90.0
+  ],
+  "target_tool0_mm": [
+   0.0,
+   0.0,
+   25.0
+  ],
+  "tilt_down_deg": 18.285351827319506,
+  "distance_to_target_mm": 121.1156472137271,
+  "bracket_foot_tool0_mm": [
+   24.0,
+   0.0,
+   -130.0
+  ],
+  "bracket_length_mm": 31.260079166228806,
+  "placement": "DEFINITION: on the claw base (link_5), eye-in-hand; does not move with the jaws",
+  "mass": "camera + bracket not added to link_5 (ASSUMPTION: about 8 g, under 5% of SG90 stall at 0.1 m)"
+ },
+ "fixture_powered": false,
+ "marker": {
+  "dictionary": "DICT_4X4_50",
+  "id": 0,
+  "size_mm": 16.0,
+  "T_port_marker": [
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.022
+   ],
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    -0.0001
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "collision": false,
+  "label": "DEFINITION (ADR 0004)"
+ },
+ "contact_offset_m": 0.001,
+ "insertion_path_clearance": {
+  "rows": [
+   {
+    "s_mm": -25.0,
+    "plug_gap_mm": 24.799441936428522,
+    "robot_gap_mm": 43.66373743992702,
+    "closest_link": "gripper_finger_1",
+    "camera_gap_mm": 129.98912961522237
+   },
+   {
+    "s_mm": -22.5,
+    "plug_gap_mm": 22.299622203019176,
+    "robot_gap_mm": 41.16392601260366,
+    "closest_link": "gripper_finger_1",
+    "camera_gap_mm": 127.48931699430277
+   },
+   {
+    "s_mm": -20.0,
+    "plug_gap_mm": 19.80011718221991,
+    "robot_gap_mm": 38.66443077515302,
+    "closest_link": "gripper_finger_1",
+    "camera_gap_mm": 124.98982025563149
+   },
+   {
+    "s_mm": -17.5,
+    "plug_gap_mm": 17.300356514181658,
+    "robot_gap_mm": 36.16476198820745,
+    "closest_link": "gripper_finger_1",
+    "camera_gap_mm": 122.49007331854587
+   },
+   {
+    "s_mm": -15.0,
+    "plug_gap_mm": 14.800483127417884,
+    "robot_gap_mm": 33.664920543939935,
+    "closest_link": "gripper_finger_1",
+    "camera_gap_mm": 119.99018985416215
+   },
+   {
+    "s_mm": -12.5,
+    "plug_gap_mm": 12.299426280670378,
+    "robot_gap_mm": 31.163898435032255,
+    "closest_link": "gripper_finger_1",
+    "camera_gap_mm": 117.48912199096362
+   },
+   {
+    "s_mm": -10.0,
+    "plug_gap_mm": 10.000169665815905,
+    "robot_gap_mm": 28.664495479559015,
+    "closest_link": "gripper_finger_1",
+    "camera_gap_mm": 114.98988366304528
+   },
+   {
+    "s_mm": -7.5,
+    "plug_gap_mm": 7.500058664641706,
+    "robot_gap_mm": 26.164402038452938,
+    "closest_link": "gripper_finger_1",
+    "camera_gap_mm": 112.48978711646888
+   },
+   {
+    "s_mm": -5.0,
+    "plug_gap_mm": 5.000042768867729,
+    "robot_gap_mm": 23.664313612218045,
+    "closest_link": "gripper_finger_1",
+    "camera_gap_mm": 109.9897137405966
+   },
+   {
+    "s_mm": -2.5,
+    "plug_gap_mm": 2.4994605841970885,
+    "robot_gap_mm": 21.164246125666143,
+    "closest_link": "gripper_finger_1",
+    "camera_gap_mm": 107.49005079979102
+   },
+   {
+    "s_mm": 0.0,
+    "plug_gap_mm": 0.10976720388020111,
+    "robot_gap_mm": 18.665088322750435,
+    "closest_link": "gripper_finger_1",
+    "camera_gap_mm": 104.99042406282874
+   },
+   {
+    "s_mm": 2.5,
+    "plug_gap_mm": 0.07901564416487594,
+    "robot_gap_mm": 16.164338860208684,
+    "closest_link": "gripper_finger_1",
+    "camera_gap_mm": 102.4897328760603
+   },
+   {
+    "s_mm": 5.0,
+    "plug_gap_mm": 0.08377157805984636,
+    "robot_gap_mm": 13.664172266676378,
+    "closest_link": "gripper_finger_1",
+    "camera_gap_mm": 99.9901357496436
+   },
+   {
+    "s_mm": 7.5,
+    "plug_gap_mm": 0.07987776507120681,
+    "robot_gap_mm": 11.16386049059348,
+    "closest_link": "gripper_finger_1",
+    "camera_gap_mm": 97.4890523307759
+   },
+   {
+    "s_mm": 10.0,
+    "plug_gap_mm": 0.0791842777447399,
+    "robot_gap_mm": 8.664258127685788,
+    "closest_link": "gripper_finger_1",
+    "camera_gap_mm": 94.98963351387174
+   },
+   {
+    "s_mm": 12.5,
+    "plug_gap_mm": 0.08279924994680776,
+    "robot_gap_mm": 6.164311117084043,
+    "closest_link": "gripper_finger_1",
+    "camera_gap_mm": 92.49008025987344
+   },
+   {
+    "s_mm": 15.0,
+    "plug_gap_mm": -0.0005124153955593513,
+    "robot_gap_mm": 3.6639453277418355,
+    "closest_link": "gripper_finger_1",
+    "camera_gap_mm": 89.98919093852778
+   }
+  ],
+  "min_camera_gap_mm": 89.98919093852778,
+  "min_plug_gap_mm": -0.0005124153955593513,
+  "min_robot_gap_mm": 3.6639453277418355,
+  "note": "s = plug tip depth past the jack face (negative = outside). Vertex test for robot meshes (every 3rd vertex); -1000 mm means a vertex inside a fixture box."
+ },
+ "camera_clearance": {
+  "gripper_parts_and_claw_base_min_mm": 12.696633023510143,
+  "closest_gripper_part": "gripper_gear_1",
+  "wrist_links_min_mm": 2.1732642554840447,
+  "closest_wrist_link": "link_3",
+  "at_joint_5_deg": -89.99998127603166,
+  "note": "camera envelope only; the bracket is visual and its real shape is a later hardware design"
+ }
+}

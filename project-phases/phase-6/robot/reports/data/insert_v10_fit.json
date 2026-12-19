@@ -1,0 +1,35 @@
+{
+ "label": "MEASUREMENT: worst v10 action error on a fresh seated teacher collection, not an insertion score",
+ "n_obs": 309,
+ "mae": 0.012993706853356815,
+ "max_abs_err": 0.544540286064148,
+ "n_samples_over_0_05": 56,
+ "worst": {
+  "offset_mm": [
+   -1.0,
+   0.5
+  ],
+  "step": 6,
+  "tip_mm": [
+   0.10006332418750807,
+   -0.034788198733988474,
+   -2.044500281870809
+  ],
+  "correction": false,
+  "teacher": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pred": [
+   -0.04357520118355751,
+   0.03400661051273346,
+   0.45545971393585205
+  ],
+  "abs_err": [
+   0.04357520118355751,
+   0.03400661051273346,
+   0.544540286064148
+  ]
+ }
+}

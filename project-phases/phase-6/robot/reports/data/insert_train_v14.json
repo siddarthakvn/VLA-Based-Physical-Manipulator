@@ -1,0 +1,152 @@
+{
+ "label": "MEASUREMENT: fine-tune of the 5/6 checkpoint on near-face teacher samples",
+ "config": "robot/reports/data/insert_oracle_v14_config.json",
+ "init_checkpoint": "simulation/isaac/output/rl/insert_oracle_v12/model_round_0.pt",
+ "teacher_rollouts": [
+  {
+   "offset_mm": [
+    0.0,
+    0.0
+   ],
+   "success": true,
+   "steps": 21
+  },
+  {
+   "offset_mm": [
+    0.4,
+    0.0
+   ],
+   "success": true,
+   "steps": 22
+  },
+  {
+   "offset_mm": [
+    -0.4,
+    0.0
+   ],
+   "success": true,
+   "steps": 22
+  },
+  {
+   "offset_mm": [
+    0.0,
+    0.4
+   ],
+   "success": true,
+   "steps": 22
+  },
+  {
+   "offset_mm": [
+    0.0,
+    -0.4
+   ],
+   "success": true,
+   "steps": 22
+  },
+  {
+   "offset_mm": [
+    0.6,
+    0.0
+   ],
+   "success": true,
+   "steps": 22
+  },
+  {
+   "offset_mm": [
+    -0.6,
+    0.0
+   ],
+   "success": true,
+   "steps": 22
+  },
+  {
+   "offset_mm": [
+    0.0,
+    0.6
+   ],
+   "success": true,
+   "steps": 22
+  },
+  {
+   "offset_mm": [
+    0.0,
+    -0.6
+   ],
+   "success": true,
+   "steps": 22
+  },
+  {
+   "offset_mm": [
+    0.4,
+    0.4
+   ],
+   "success": true,
+   "steps": 22
+  },
+  {
+   "offset_mm": [
+    0.4,
+    -0.4
+   ],
+   "success": true,
+   "steps": 22
+  },
+  {
+   "offset_mm": [
+    -0.4,
+    0.4
+   ],
+   "success": true,
+   "steps": 22
+  },
+  {
+   "offset_mm": [
+    -0.4,
+    -0.4
+   ],
+   "success": true,
+   "steps": 22
+  },
+  {
+   "offset_mm": [
+    -1.0,
+    0.5
+   ],
+   "success": true,
+   "steps": 24
+  },
+  {
+   "offset_mm": [
+    1.1,
+    0.55
+   ],
+   "success": true,
+   "steps": 24
+  },
+  {
+   "offset_mm": [
+    -1.1,
+    0.55
+   ],
+   "success": true,
+   "steps": 24
+  },
+  {
+   "offset_mm": [
+    1.05,
+    -0.45
+   ],
+   "success": true,
+   "steps": 24
+  }
+ ],
+ "fit": {
+  "n_obs": 381,
+  "n_near": 55,
+  "mae": 0.016831399872899055,
+  "max_abs_err": 0.7532864212989807,
+  "near_mae": 0.04606761038303375,
+  "near_max_abs_err": 0.7532863020896912
+ },
+ "checkpoint": "simulation/isaac/output/rl/insert_oracle_v14/model_final.pt"
+}

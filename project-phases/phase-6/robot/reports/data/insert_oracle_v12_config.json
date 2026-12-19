@@ -1,0 +1,33 @@
+{
+ "label": "DEFINITION: DAgger with every round scored, written before training and evaluation",
+ "oracle": true,
+ "why": "insert_oracle_v11 scored 3/6. During training, DAgger round 2 seated 14/17 training offsets, then round 3 seated 6/17. Only the final checkpoint was saved, so the earlier round was not scored on the frozen offsets.",
+ "teacher_config": "robot/reports/data/insert_oracle_v8_teacher_config.json",
+ "train_offsets_mm": [
+  [0.0, 0.0],
+  [0.4, 0.0],
+  [-0.4, 0.0],
+  [0.0, 0.4],
+  [0.0, -0.4],
+  [0.6, 0.0],
+  [-0.6, 0.0],
+  [0.0, 0.6],
+  [0.0, -0.6],
+  [0.4, 0.4],
+  [0.4, -0.4],
+  [-0.4, 0.4],
+  [-0.4, -0.4],
+  [-1.0, 0.5],
+  [1.1, 0.55],
+  [-1.1, 0.55],
+  [1.05, -0.45]
+ ],
+ "rounds": "One teacher collection, then 3 DAgger rounds. Save a checkpoint after every round.",
+ "updates_per_round": 4000,
+ "eval_offsets": "robot/reports/data/insert_oracle_v3_offset_config.json",
+ "eval_rule": "Score every saved round on the frozen offsets. Report every round. The best frozen score is reported with the other rounds.",
+ "seed": 20261219,
+ "run": "insert_oracle_v12",
+ "success": "ADR 0005",
+ "note": "Oracle true tip. Not the Phase 5 perception 1/8 set."
+}

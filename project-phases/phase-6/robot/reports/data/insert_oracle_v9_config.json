@@ -1,0 +1,32 @@
+{
+ "label": "DEFINITION: correction-weighted clone of the 6/6 teacher, written before training and evaluation",
+ "oracle": true,
+ "why": "The v8 clone missed its stop. The worst fit sample was a correction step where the teacher commanded depth 0 and the network predicted depth 0.635. Three v8 training offsets did not seat and were included in that clone.",
+ "teacher_config": "robot/reports/data/insert_oracle_v8_teacher_config.json",
+ "train_offsets_mm": [
+  [0.0, 0.0],
+  [0.4, 0.0],
+  [-0.4, 0.0],
+  [0.0, 0.4],
+  [0.0, -0.4],
+  [0.6, 0.0],
+  [-0.6, 0.0],
+  [0.0, 0.6],
+  [0.0, -0.6],
+  [0.4, 0.4],
+  [0.4, -0.4],
+  [-0.4, 0.4],
+  [-0.4, -0.4],
+  [-1.0, 0.5]
+ ],
+ "train_offset_note": "These offsets seated in the v8 teacher collection. The three v8 offsets that failed are left out. The frozen eval offsets stay out of training.",
+ "failed_rollout_rule": "Drop a training rollout if the teacher does not seat. Train only if at least one seated rollout used the one-shot.",
+ "oversample": "Repeat every correction sample, depth action 0, 16 times in the training batch.",
+ "clone_stop": "mean absolute action error <= 0.02 and max absolute action error <= 0.05 on the seated unrepeated collection, or 8000 updates",
+ "eval_only_if_stop_met": true,
+ "eval_offsets": "robot/reports/data/insert_oracle_v3_offset_config.json",
+ "seed": 20261219,
+ "run": "insert_oracle_v9",
+ "success": "ADR 0005",
+ "note": "Oracle true tip. Not the Phase 5 perception 1/8 set. Success is reported only from the evaluation run."
+}

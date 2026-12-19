@@ -1,0 +1,16 @@
+{
+ "label": "DEFINITION: near-face recheck teacher, written before the run",
+ "oracle": true,
+ "why": "Deadband 0.05 mm on the whole approach scored 0/6 and broke the aligned seat. The previous 0.2 mm teacher seated 5/6. On the failed 1.2 / 0.6 mm case, the tip reached depth -1.046 mm with up -0.080 mm and lateral -0.084 mm. Logged successful approaches were inside 0.05 mm at that depth.",
+ "offsets": "robot/reports/data/insert_oracle_v3_offset_config.json",
+ "controller": "If depth is outside -1.0 mm and either axis error exceeds 0.2 mm, correct that error. Else if depth is outside -0.2 mm and either axis error exceeds 0.05 mm, correct that error. Otherwise command [0, 0, 1]. Corrections use zero depth and are clipped to the unit action.",
+ "coarse_until_depth_mm": -1.0,
+ "coarse_deadband_mm": 0.2,
+ "fine_until_depth_mm": -0.2,
+ "fine_deadband_mm": 0.05,
+ "threshold_label": "ASSUMPTION, written before the run.",
+ "success": "ADR 0005",
+ "seed": 20261219,
+ "episodes_per_offset": 1,
+ "note": "Oracle true tip. Not a learned policy. Same frozen offsets. Not the Phase 5 perception 1/8 set."
+}

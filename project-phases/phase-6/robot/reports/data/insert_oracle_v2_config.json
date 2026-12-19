@@ -1,0 +1,12 @@
+{
+ "label": "DEFINITION: Phase 6 oracle policy v2, written before training and evaluation",
+ "oracle": true,
+ "start": "aligned align pose, same eval as v0 and v1",
+ "why": "v1 action log: mean action [0.222, 0.165, 0.562]; tip left the axis and stopped outside the face. Scripted [0, 0, 1] already seated.",
+ "method": "behavior clone of the scripted action [0, 0, 1] on observations collected from that scripted rollout",
+ "action_target": [0.0, 0.0, 1.0],
+ "clone_stop": "mean absolute action error on the collected observations <= 0.02, or 2000 updates",
+ "success": "ADR 0005",
+ "eval_episodes": 4,
+ "note": "Oracle aligned only. Not a Phase 5 perception comparison. Success is reported only from the evaluation run."
+}

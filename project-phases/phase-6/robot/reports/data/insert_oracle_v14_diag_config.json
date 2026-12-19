@@ -1,0 +1,12 @@
+{
+ "label": "DEFINITION: aligned closed-loop action log, written before the diagnostic rollouts",
+ "oracle": true,
+ "why": "insert_oracle_v12 round 0 scored 5/6. The aligned trial aborted at the face after first depth 0.179. insert_oracle_v13 predicted aligned first depth 0.993 and still aborted at the face, tip up 0.119 mm. The frozen scores stay unchanged. This diagnostic records every action and tip on the aligned start only.",
+ "checkpoints": [
+  "simulation/isaac/output/rl/insert_oracle_v12/model_round_0.pt",
+  "simulation/isaac/output/rl/insert_oracle_v13/model_final.pt"
+ ],
+ "offset_mm": [0.0, 0.0],
+ "seed": 20261219,
+ "note": "Diagnostic only. Not a new frozen-offset score. Oracle true tip."
+}

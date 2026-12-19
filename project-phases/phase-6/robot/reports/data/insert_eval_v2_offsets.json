@@ -1,0 +1,326 @@
+{
+ "label": "MEASUREMENT: oracle offset evaluation of insert_oracle_v2 and scripted depth, ADR 0005",
+ "oracle": true,
+ "config": "robot/reports/data/insert_oracle_v3_offset_config.json",
+ "checkpoint": "simulation/isaac/output/rl/insert_oracle_v2/model_final.pt",
+ "policy_successes": 1,
+ "scripted_successes": 1,
+ "n": 6,
+ "policy": [
+  {
+   "controller": "insert_oracle_v2",
+   "offset_mm": [
+    0.0,
+    0.0
+   ],
+   "start_tip_mm": [
+    -0.004567310513679866,
+    -0.009686938414719265,
+    -6.0089836606928015
+   ],
+   "first_action": [
+    -0.006516363471746445,
+    -0.03560241311788559,
+    0.7617008090019226
+   ],
+   "tip_mm": [
+    -0.06939166347286516,
+    -0.03547020251062124,
+    14.426791268855377
+   ],
+   "success": true,
+   "aborted": false,
+   "penetration_mm": 0.0018109874112687274,
+   "steps": 21
+  },
+  {
+   "controller": "insert_oracle_v2",
+   "offset_mm": [
+    0.8,
+    0.0
+   ],
+   "start_tip_mm": [
+    0.7956216223619652,
+    -0.009128617438019723,
+    -6.012141073266141
+   ],
+   "first_action": [
+    -0.007428150624036789,
+    -0.03606601804494858,
+    0.767174243927002
+   ],
+   "tip_mm": [
+    0.7491309497861393,
+    -0.038078487217175876,
+    0.04583671509833537
+   ],
+   "success": false,
+   "aborted": true,
+   "penetration_mm": 0.10962537133785144,
+   "steps": 14
+  },
+  {
+   "controller": "insert_oracle_v2",
+   "offset_mm": [
+    -0.8,
+    0.0
+   ],
+   "start_tip_mm": [
+    -0.804658707197202,
+    -0.010204101488545635,
+    -6.005765085178361
+   ],
+   "first_action": [
+    -0.005541887134313583,
+    -0.035104699432849884,
+    0.7561430335044861
+   ],
+   "tip_mm": [
+    -1.2267110816069484,
+    -0.05456088801298383,
+    -1.6587328978264761
+   ],
+   "success": false,
+   "aborted": false,
+   "penetration_mm": 0.006855089055790575,
+   "steps": 79
+  },
+  {
+   "controller": "insert_oracle_v2",
+   "offset_mm": [
+    0.0,
+    0.8
+   ],
+   "start_tip_mm": [
+    -0.002461798765991728,
+    0.7878885599989288,
+    -6.008567655912566
+   ],
+   "first_action": [
+    -0.00498330220580101,
+    -0.03467428684234619,
+    0.7644901871681213
+   ],
+   "tip_mm": [
+    -0.07244796271599316,
+    0.6060099189854861,
+    -1.646816008518126
+   ],
+   "success": false,
+   "aborted": false,
+   "penetration_mm": 0.046451949014703064,
+   "steps": 79
+  },
+  {
+   "controller": "insert_oracle_v2",
+   "offset_mm": [
+    0.0,
+    -0.8
+   ],
+   "start_tip_mm": [
+    -0.007072051275201828,
+    -0.8071442637309538,
+    -6.009398276215105
+   ],
+   "first_action": [
+    -0.00809311494231224,
+    -0.03638819605112076,
+    0.7587170004844666
+   ],
+   "tip_mm": [
+    0.0004748282319975546,
+    -0.7993118207324,
+    -1.6783430074251982
+   ],
+   "success": false,
+   "aborted": false,
+   "penetration_mm": 0.0031947177288604856,
+   "steps": 79
+  },
+  {
+   "controller": "insert_oracle_v2",
+   "offset_mm": [
+    1.2,
+    0.6
+   ],
+   "start_tip_mm": [
+    1.1972874401111762,
+    0.589356710260623,
+    -6.013424339766759
+   ],
+   "first_action": [
+    -0.006883691996335983,
+    -0.03576738387346268,
+    0.7719382047653198
+   ],
+   "tip_mm": [
+    1.1017650885531836,
+    0.40401983107172734,
+    -1.647401937272419
+   ],
+   "success": false,
+   "aborted": false,
+   "penetration_mm": 0.05946351894642321,
+   "steps": 79
+  }
+ ],
+ "scripted": [
+  {
+   "controller": "scripted_depth",
+   "offset_mm": [
+    0.0,
+    0.0
+   ],
+   "start_tip_mm": [
+    -0.004567310513679866,
+    -0.009686938414719265,
+    -6.0089836606928015
+   ],
+   "first_action": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tip_mm": [
+    -0.06921321133255054,
+    0.023331873777779864,
+    14.997328030127433
+   ],
+   "success": true,
+   "aborted": false,
+   "penetration_mm": 0.0011615253605740117,
+   "steps": 21
+  },
+  {
+   "controller": "scripted_depth",
+   "offset_mm": [
+    0.8,
+    0.0
+   ],
+   "start_tip_mm": [
+    0.7956216223619652,
+    -0.009128617438019723,
+    -6.012141073266141
+   ],
+   "first_action": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tip_mm": [
+    0.7807728968159261,
+    -0.01962415429198651,
+    0.04636653092898752
+   ],
+   "success": false,
+   "aborted": true,
+   "penetration_mm": 0.12007727126078782,
+   "steps": 14
+  },
+  {
+   "controller": "scripted_depth",
+   "offset_mm": [
+    -0.8,
+    0.0
+   ],
+   "start_tip_mm": [
+    -0.804658707197202,
+    -0.010204101488545635,
+    -6.005765085178361
+   ],
+   "first_action": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tip_mm": [
+    -1.2052105980180774,
+    -0.04732633549450575,
+    -1.6594843830969876
+   ],
+   "success": false,
+   "aborted": false,
+   "penetration_mm": 0.017490823269017408,
+   "steps": 79
+  },
+  {
+   "controller": "scripted_depth",
+   "offset_mm": [
+    0.0,
+    0.8
+   ],
+   "start_tip_mm": [
+    -0.002461798765991728,
+    0.7878885599989288,
+    -6.008567655912566
+   ],
+   "first_action": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tip_mm": [
+    0.04422001288512147,
+    0.6607278924119151,
+    -1.6014244760675922
+   ],
+   "success": false,
+   "aborted": true,
+   "penetration_mm": 0.10524213266493998,
+   "steps": 79
+  },
+  {
+   "controller": "scripted_depth",
+   "offset_mm": [
+    0.0,
+    -0.8
+   ],
+   "start_tip_mm": [
+    -0.007072051275201828,
+    -0.8071442637309538,
+    -6.009398276215105
+   ],
+   "first_action": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tip_mm": [
+    0.023451644503319866,
+    -0.7761284175183785,
+    -1.6902738266796336
+   ],
+   "success": false,
+   "aborted": false,
+   "penetration_mm": 0.004351670723823364,
+   "steps": 79
+  },
+  {
+   "controller": "scripted_depth",
+   "offset_mm": [
+    1.2,
+    0.6
+   ],
+   "start_tip_mm": [
+    1.1972874401111762,
+    0.589356710260623,
+    -6.013424339766759
+   ],
+   "first_action": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tip_mm": [
+    1.0957093883835065,
+    0.42578306547048395,
+    -1.6510277666655913
+   ],
+   "success": false,
+   "aborted": false,
+   "penetration_mm": 0.06601213168500042,
+   "steps": 79
+  }
+ ],
+ "note": "Frozen Phase 5 near-face offsets, oracle poses. Not the Phase 5 perception 1/8 set."
+}

@@ -1,0 +1,22 @@
+{
+ "label": "DEFINITION: Phase 6 oracle run v1, written before the runs",
+ "oracle": true,
+ "start": "aligned align pose, tip depth -6 mm, reset offset 0",
+ "action": "three port-frame Cartesian deltas, Euclidean cap 1 mm, approach locked",
+ "success": "ADR 0005",
+ "scripted_check": "constant action [0, 0, 1] until success, abort, or timeout",
+ "train": {
+  "run": "insert_oracle_v1",
+  "num_envs": 1,
+  "num_steps_per_env": 32,
+  "max_iterations": 80,
+  "seed": 20261219,
+  "ppo": "same ASSUMPTION settings as insert_oracle_v0; not a trainer study",
+  "reward_weights": "unchanged ASSUMPTION placeholders"
+ },
+ "eval": {
+  "n_episodes": 4,
+  "note": "oracle aligned; not the Phase 5 perception 1/8 set"
+ },
+ "note": "The scripted check runs first. The longer train uses this file and does not change reward weights."
+}

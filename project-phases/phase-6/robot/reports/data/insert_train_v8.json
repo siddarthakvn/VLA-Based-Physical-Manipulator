@@ -1,0 +1,167 @@
+{
+ "label": "MEASUREMENT: behavior clone of the v8 oracle teacher",
+ "config": "robot/reports/data/insert_oracle_v8_config.json",
+ "collection": [
+  {
+   "offset_mm": [
+    0.0,
+    0.0
+   ],
+   "success": true,
+   "steps": 21,
+   "oneshot": false
+  },
+  {
+   "offset_mm": [
+    0.4,
+    0.0
+   ],
+   "success": true,
+   "steps": 22,
+   "oneshot": false
+  },
+  {
+   "offset_mm": [
+    -0.4,
+    0.0
+   ],
+   "success": true,
+   "steps": 22,
+   "oneshot": false
+  },
+  {
+   "offset_mm": [
+    0.0,
+    0.4
+   ],
+   "success": true,
+   "steps": 22,
+   "oneshot": false
+  },
+  {
+   "offset_mm": [
+    0.0,
+    -0.4
+   ],
+   "success": true,
+   "steps": 22,
+   "oneshot": false
+  },
+  {
+   "offset_mm": [
+    0.6,
+    0.0
+   ],
+   "success": true,
+   "steps": 22,
+   "oneshot": false
+  },
+  {
+   "offset_mm": [
+    -0.6,
+    0.0
+   ],
+   "success": true,
+   "steps": 22,
+   "oneshot": false
+  },
+  {
+   "offset_mm": [
+    0.0,
+    0.6
+   ],
+   "success": true,
+   "steps": 22,
+   "oneshot": false
+  },
+  {
+   "offset_mm": [
+    0.0,
+    -0.6
+   ],
+   "success": true,
+   "steps": 22,
+   "oneshot": false
+  },
+  {
+   "offset_mm": [
+    0.4,
+    0.4
+   ],
+   "success": true,
+   "steps": 22,
+   "oneshot": false
+  },
+  {
+   "offset_mm": [
+    0.4,
+    -0.4
+   ],
+   "success": true,
+   "steps": 22,
+   "oneshot": false
+  },
+  {
+   "offset_mm": [
+    -0.4,
+    0.4
+   ],
+   "success": true,
+   "steps": 22,
+   "oneshot": false
+  },
+  {
+   "offset_mm": [
+    -0.4,
+    -0.4
+   ],
+   "success": true,
+   "steps": 22,
+   "oneshot": false
+  },
+  {
+   "offset_mm": [
+    1.0,
+    0.5
+   ],
+   "success": false,
+   "steps": 18,
+   "oneshot": true
+  },
+  {
+   "offset_mm": [
+    1.1,
+    0.4
+   ],
+   "success": false,
+   "steps": 18,
+   "oneshot": true
+  },
+  {
+   "offset_mm": [
+    -1.0,
+    0.5
+   ],
+   "success": true,
+   "steps": 24,
+   "oneshot": true
+  },
+  {
+   "offset_mm": [
+    1.0,
+    -0.4
+   ],
+   "success": false,
+   "steps": 18,
+   "oneshot": true
+  }
+ ],
+ "collection_successes": 14,
+ "n_obs": 363,
+ "n_rare": 21,
+ "updates": 8000,
+ "mae": 0.02252798341214657,
+ "max_abs_err": 0.6349062919616699,
+ "stop_met": false,
+ "checkpoint": "simulation/isaac/output/rl/insert_oracle_v8/model_final.pt"
+}

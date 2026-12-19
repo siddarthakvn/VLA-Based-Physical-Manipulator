@@ -1,0 +1,14 @@
+{
+ "label": "DEFINITION: revised oracle teacher, written before the run",
+ "oracle": true,
+ "why": "The previous teacher corrected 1.2 / 0.6 mm twice, then pushed. At depth -1.046 mm the tip was up -0.080 mm and lateral -0.084 mm, and the next depth steps stayed at the face (insert_teacher_offset_1p2.json).",
+ "offsets": "robot/reports/data/insert_oracle_v3_offset_config.json",
+ "controller": "While tip depth is still outside -1.0 mm and either |up| or |lateral| exceeds 0.05 mm, command the opposite port-frame error, clipped to the unit action. Otherwise command [0, 0, 1].",
+ "correct_until_depth_mm": -1.0,
+ "correct_deadband_mm": 0.05,
+ "threshold_label": "ASSUMPTION, written before the run. 0.05 mm is inside the measured RJ45 clearance of about 0.11 mm.",
+ "success": "ADR 0005",
+ "seed": 20261219,
+ "episodes_per_offset": 1,
+ "note": "Oracle true tip. Not a learned policy. Same frozen offsets, including 1.2 / 0.6 mm. Not the Phase 5 perception 1/8 set."
+}

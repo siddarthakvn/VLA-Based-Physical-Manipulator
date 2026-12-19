@@ -1,0 +1,21 @@
+{
+ "label": "DEFINITION: Phase 6 oracle correct-then-insert check, written before the run",
+ "oracle": true,
+ "why": "On the frozen offsets, insert_oracle_v2 and scripted depth each seated only the aligned start (insert_eval_v2_offsets.json).",
+ "offsets_mm": [
+  [0.0, 0.0],
+  [0.8, 0.0],
+  [-0.8, 0.0],
+  [0.0, 0.8],
+  [0.0, -0.8],
+  [1.2, 0.6]
+ ],
+ "controller": "While tip depth is still outside -1.0 mm and either |up| or |lateral| exceeds 0.2 mm, command the opposite port-frame error, clipped to the unit action. Otherwise command [0, 0, 1].",
+ "correct_until_depth_mm": -1.0,
+ "correct_deadband_mm": 0.2,
+ "threshold_label": "ASSUMPTION, written before the run. Deadband is inside the ADR 0005 0.5 mm centring band.",
+ "success": "ADR 0005",
+ "seed": 20261219,
+ "episodes_per_offset": 1,
+ "note": "Oracle true tip. Not a learned policy. Not the Phase 5 perception 1/8 set. Success is reported only from this run."
+}

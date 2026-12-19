@@ -1,0 +1,196 @@
+{
+ "label": "MEASUREMENT: behavior clone of the scripted correct-then-insert teacher",
+ "config": "robot/reports/data/insert_oracle_v3_config.json",
+ "seed": 20261219,
+ "collection": [
+  {
+   "offset_mm": [
+    0.0,
+    0.0
+   ],
+   "success": true,
+   "aborted": false,
+   "steps": 21,
+   "tip_mm": [
+    -0.06920644024887068,
+    0.023248211515895095,
+    14.997357846537273
+   ]
+  },
+  {
+   "offset_mm": [
+    0.4,
+    0.0
+   ],
+   "success": true,
+   "aborted": false,
+   "steps": 22,
+   "tip_mm": [
+    -0.06907034899345299,
+    0.0330212557064051,
+    14.9971466326973
+   ]
+  },
+  {
+   "offset_mm": [
+    -0.4,
+    0.0
+   ],
+   "success": true,
+   "aborted": false,
+   "steps": 22,
+   "tip_mm": [
+    -0.06904606134378377,
+    0.033538201922878215,
+    14.997088656135304
+   ]
+  },
+  {
+   "offset_mm": [
+    0.0,
+    0.4
+   ],
+   "success": true,
+   "aborted": false,
+   "steps": 22,
+   "tip_mm": [
+    -0.0687455043908608,
+    0.03428231488579372,
+    14.997207897789577
+   ]
+  },
+  {
+   "offset_mm": [
+    0.0,
+    -0.4
+   ],
+   "success": true,
+   "aborted": false,
+   "steps": 22,
+   "tip_mm": [
+    -0.06920146615978562,
+    0.03170140730800273,
+    14.9970870236783
+   ]
+  },
+  {
+   "offset_mm": [
+    0.6,
+    0.0
+   ],
+   "success": true,
+   "aborted": false,
+   "steps": 22,
+   "tip_mm": [
+    -0.06913035217912311,
+    0.0328226418198135,
+    14.997447987548929
+   ]
+  },
+  {
+   "offset_mm": [
+    -0.6,
+    0.0
+   ],
+   "success": true,
+   "aborted": false,
+   "steps": 22,
+   "tip_mm": [
+    -0.06922293667269486,
+    0.03365234336000049,
+    14.997388462152262
+   ]
+  },
+  {
+   "offset_mm": [
+    0.0,
+    0.6
+   ],
+   "success": true,
+   "aborted": false,
+   "steps": 22,
+   "tip_mm": [
+    -0.06884856458007682,
+    0.033602136735913155,
+    14.99738536906664
+   ]
+  },
+  {
+   "offset_mm": [
+    0.0,
+    -0.6
+   ],
+   "success": true,
+   "aborted": false,
+   "steps": 22,
+   "tip_mm": [
+    -0.06924788136432658,
+    0.029580433444205412,
+    14.997474512097709
+   ]
+  },
+  {
+   "offset_mm": [
+    0.4,
+    0.4
+   ],
+   "success": true,
+   "aborted": false,
+   "steps": 22,
+   "tip_mm": [
+    -0.06902217391599796,
+    0.03453892382304473,
+    14.99741833755619
+   ]
+  },
+  {
+   "offset_mm": [
+    0.4,
+    -0.4
+   ],
+   "success": true,
+   "aborted": false,
+   "steps": 22,
+   "tip_mm": [
+    -0.06911308185869935,
+    0.028451491344346803,
+    14.99744622683641
+   ]
+  },
+  {
+   "offset_mm": [
+    -0.4,
+    0.4
+   ],
+   "success": true,
+   "aborted": false,
+   "steps": 22,
+   "tip_mm": [
+    -0.06913804580778782,
+    0.026351506541643678,
+    14.997625503802848
+   ]
+  },
+  {
+   "offset_mm": [
+    -0.4,
+    -0.4
+   ],
+   "success": true,
+   "aborted": false,
+   "steps": 22,
+   "tip_mm": [
+    -0.06925475888042487,
+    0.024610870324623564,
+    14.99771662831889
+   ]
+  }
+ ],
+ "collection_successes": 13,
+ "n_obs": 285,
+ "updates": 526,
+ "mae": 0.01995781995356083,
+ "stop_met": true,
+ "pred_max_abs_err": 0.5871092081069946,
+ "checkpoint": "simulation/isaac/output/rl/insert_oracle_v3/model_final.pt"
+}

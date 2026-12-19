@@ -1,0 +1,8 @@
+{
+ "label": "DEFINITION: replay the logged v3 aligned actions, written before the run",
+ "source": "robot/reports/data/insert_policy_actions_v3.json",
+ "start": "aligned align pose",
+ "question": "Do the logged v3 actions reproduce the face stop without the policy?",
+ "success": "ADR 0005",
+ "note": "Open-loop replay of measured actions. Not a new policy score."
+}

@@ -1,0 +1,166 @@
+{
+ "label": "MEASUREMENT: revised oracle teacher on frozen offsets, ADR 0005",
+ "oracle": true,
+ "config": "robot/reports/data/insert_oracle_v5_teacher_config.json",
+ "successes": 0,
+ "n": 6,
+ "trials": [
+  {
+   "offset_mm": [
+    0.0,
+    0.0
+   ],
+   "start_tip_mm": [
+    -0.004567310513679866,
+    -0.009686938414719265,
+    -6.0089836606928015
+   ],
+   "first_action": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "corrections": 10,
+   "tip_mm": [
+    0.13346225712544676,
+    -0.012574607950753547,
+    0.061771079088501796
+   ],
+   "success": false,
+   "aborted": true,
+   "penetration_mm": 0.13837675380512504,
+   "steps": 24
+  },
+  {
+   "offset_mm": [
+    0.8,
+    0.0
+   ],
+   "start_tip_mm": [
+    0.7956216223619652,
+    -0.009128617438019723,
+    -6.012141073266141
+   ],
+   "first_action": [
+    -0.7956216223619652,
+    0.009128617438019723,
+    0.0
+   ],
+   "corrections": 13,
+   "tip_mm": [
+    0.1337230138300782,
+    -0.012576324328664873,
+    0.06172079225175156
+   ],
+   "success": false,
+   "aborted": true,
+   "penetration_mm": 0.13824710582588384,
+   "steps": 27
+  },
+  {
+   "offset_mm": [
+    -0.8,
+    0.0
+   ],
+   "start_tip_mm": [
+    -0.8047096420354797,
+    -0.010204691007612877,
+    -6.005765085045911
+   ],
+   "first_action": [
+    0.8047096420354797,
+    0.010204691007612877,
+    0.0
+   ],
+   "corrections": 13,
+   "tip_mm": [
+    0.13373300748160952,
+    -0.012603057052085198,
+    0.06175073348058116
+   ],
+   "success": false,
+   "aborted": true,
+   "penetration_mm": 0.13827589936715734,
+   "steps": 27
+  },
+  {
+   "offset_mm": [
+    0.0,
+    0.8
+   ],
+   "start_tip_mm": [
+    -0.002461798765991728,
+    0.7878885599989288,
+    -6.008567655912566
+   ],
+   "first_action": [
+    0.002461798765991728,
+    -0.7878885599989288,
+    0.0
+   ],
+   "corrections": 13,
+   "tip_mm": [
+    0.13351721979720785,
+    -0.012569456481514515,
+    0.06169056937449516
+   ],
+   "success": false,
+   "aborted": true,
+   "penetration_mm": 0.138224559609601,
+   "steps": 27
+  },
+  {
+   "offset_mm": [
+    0.0,
+    -0.8
+   ],
+   "start_tip_mm": [
+    -0.007072051275201828,
+    -0.8071442637309538,
+    -6.009398276215105
+   ],
+   "first_action": [
+    0.007072051275201828,
+    0.8071442637309538,
+    0.0
+   ],
+   "corrections": 13,
+   "tip_mm": [
+    0.13378413438111522,
+    -0.012593369686831474,
+    0.061751661370901295
+   ],
+   "success": false,
+   "aborted": true,
+   "penetration_mm": 0.13828721516201403,
+   "steps": 27
+  },
+  {
+   "offset_mm": [
+    1.2,
+    0.6
+   ],
+   "start_tip_mm": [
+    1.1972874401111762,
+    0.589356710260623,
+    -6.013424339766759
+   ],
+   "first_action": [
+    -1.0,
+    -0.589356710260623,
+    0.0
+   ],
+   "corrections": 12,
+   "tip_mm": [
+    0.133647964259867,
+    -0.01262779186822667,
+    0.0616399290477854
+   ],
+   "success": false,
+   "aborted": true,
+   "penetration_mm": 0.13810032054417665,
+   "steps": 26
+  }
+ ],
+ "note": "Scripted oracle teacher. Not a learned policy. Not the Phase 5 perception 1/8 set."
+}

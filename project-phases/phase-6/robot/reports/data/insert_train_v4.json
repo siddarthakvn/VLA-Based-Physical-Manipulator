@@ -1,0 +1,12 @@
+{
+ "label": "MEASUREMENT: v4 behavior clone of the scripted correct-then-insert teacher",
+ "config": "robot/reports/data/insert_oracle_v4_config.json",
+ "collection_successes": 13,
+ "collection_n": 13,
+ "n_obs": 285,
+ "updates": 8000,
+ "mae": 0.0034959539771080017,
+ "max_abs_err": 0.3634955883026123,
+ "stop_met": false,
+ "checkpoint": "simulation/isaac/output/rl/insert_oracle_v4/model_final.pt"
+}

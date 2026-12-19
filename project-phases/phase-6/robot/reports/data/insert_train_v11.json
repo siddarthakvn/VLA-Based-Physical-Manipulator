@@ -1,0 +1,587 @@
+{
+ "label": "MEASUREMENT: DAgger clone of the v8 oracle teacher",
+ "config": "robot/reports/data/insert_oracle_v11_config.json",
+ "rounds": [
+  {
+   "round": 0,
+   "kind": "teacher",
+   "n_obs": 381,
+   "mae": 0.029601307585835457,
+   "max_abs_err": 0.8211130499839783,
+   "rollouts": [
+    {
+     "offset_mm": [
+      0.0,
+      0.0
+     ],
+     "success": true,
+     "steps": 21
+    },
+    {
+     "offset_mm": [
+      0.4,
+      0.0
+     ],
+     "success": true,
+     "steps": 22
+    },
+    {
+     "offset_mm": [
+      -0.4,
+      0.0
+     ],
+     "success": true,
+     "steps": 22
+    },
+    {
+     "offset_mm": [
+      0.0,
+      0.4
+     ],
+     "success": true,
+     "steps": 22
+    },
+    {
+     "offset_mm": [
+      0.0,
+      -0.4
+     ],
+     "success": true,
+     "steps": 22
+    },
+    {
+     "offset_mm": [
+      0.6,
+      0.0
+     ],
+     "success": true,
+     "steps": 22
+    },
+    {
+     "offset_mm": [
+      -0.6,
+      0.0
+     ],
+     "success": true,
+     "steps": 22
+    },
+    {
+     "offset_mm": [
+      0.0,
+      0.6
+     ],
+     "success": true,
+     "steps": 22
+    },
+    {
+     "offset_mm": [
+      0.0,
+      -0.6
+     ],
+     "success": true,
+     "steps": 22
+    },
+    {
+     "offset_mm": [
+      0.4,
+      0.4
+     ],
+     "success": true,
+     "steps": 22
+    },
+    {
+     "offset_mm": [
+      0.4,
+      -0.4
+     ],
+     "success": true,
+     "steps": 22
+    },
+    {
+     "offset_mm": [
+      -0.4,
+      0.4
+     ],
+     "success": true,
+     "steps": 22
+    },
+    {
+     "offset_mm": [
+      -0.4,
+      -0.4
+     ],
+     "success": true,
+     "steps": 22
+    },
+    {
+     "offset_mm": [
+      -1.0,
+      0.5
+     ],
+     "success": true,
+     "steps": 24
+    },
+    {
+     "offset_mm": [
+      1.1,
+      0.55
+     ],
+     "success": true,
+     "steps": 24
+    },
+    {
+     "offset_mm": [
+      -1.1,
+      0.55
+     ],
+     "success": true,
+     "steps": 24
+    },
+    {
+     "offset_mm": [
+      1.05,
+      -0.45
+     ],
+     "success": true,
+     "steps": 24
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "kind": "dagger",
+   "n_obs": 1006,
+   "mae": 0.04052756726741791,
+   "max_abs_err": 0.8249022364616394,
+   "rollouts": [
+    {
+     "offset_mm": [
+      0.0,
+      0.0
+     ],
+     "success": false,
+     "steps": 16
+    },
+    {
+     "offset_mm": [
+      0.4,
+      0.0
+     ],
+     "success": false,
+     "steps": 17
+    },
+    {
+     "offset_mm": [
+      -0.4,
+      0.0
+     ],
+     "success": true,
+     "steps": 23
+    },
+    {
+     "offset_mm": [
+      0.0,
+      0.4
+     ],
+     "success": true,
+     "steps": 23
+    },
+    {
+     "offset_mm": [
+      0.0,
+      -0.4
+     ],
+     "success": true,
+     "steps": 23
+    },
+    {
+     "offset_mm": [
+      0.6,
+      0.0
+     ],
+     "success": false,
+     "steps": 79
+    },
+    {
+     "offset_mm": [
+      -0.6,
+      0.0
+     ],
+     "success": false,
+     "steps": 15
+    },
+    {
+     "offset_mm": [
+      0.0,
+      0.6
+     ],
+     "success": false,
+     "steps": 79
+    },
+    {
+     "offset_mm": [
+      0.0,
+      -0.6
+     ],
+     "success": false,
+     "steps": 79
+    },
+    {
+     "offset_mm": [
+      0.4,
+      0.4
+     ],
+     "success": false,
+     "steps": 79
+    },
+    {
+     "offset_mm": [
+      0.4,
+      -0.4
+     ],
+     "success": true,
+     "steps": 22
+    },
+    {
+     "offset_mm": [
+      -0.4,
+      0.4
+     ],
+     "success": false,
+     "steps": 17
+    },
+    {
+     "offset_mm": [
+      -0.4,
+      -0.4
+     ],
+     "success": true,
+     "steps": 23
+    },
+    {
+     "offset_mm": [
+      -1.0,
+      0.5
+     ],
+     "success": false,
+     "steps": 16
+    },
+    {
+     "offset_mm": [
+      1.1,
+      0.55
+     ],
+     "success": false,
+     "steps": 17
+    },
+    {
+     "offset_mm": [
+      -1.1,
+      0.55
+     ],
+     "success": false,
+     "steps": 18
+    },
+    {
+     "offset_mm": [
+      1.05,
+      -0.45
+     ],
+     "success": false,
+     "steps": 79
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "kind": "dagger",
+   "n_obs": 1443,
+   "mae": 0.0377301387488842,
+   "max_abs_err": 0.8698053359985352,
+   "rollouts": [
+    {
+     "offset_mm": [
+      0.0,
+      0.0
+     ],
+     "success": true,
+     "steps": 26
+    },
+    {
+     "offset_mm": [
+      0.4,
+      0.0
+     ],
+     "success": false,
+     "steps": 26
+    },
+    {
+     "offset_mm": [
+      -0.4,
+      0.0
+     ],
+     "success": false,
+     "steps": 25
+    },
+    {
+     "offset_mm": [
+      0.0,
+      0.4
+     ],
+     "success": true,
+     "steps": 27
+    },
+    {
+     "offset_mm": [
+      0.0,
+      -0.4
+     ],
+     "success": true,
+     "steps": 25
+    },
+    {
+     "offset_mm": [
+      0.6,
+      0.0
+     ],
+     "success": false,
+     "steps": 20
+    },
+    {
+     "offset_mm": [
+      -0.6,
+      0.0
+     ],
+     "success": true,
+     "steps": 26
+    },
+    {
+     "offset_mm": [
+      0.0,
+      0.6
+     ],
+     "success": true,
+     "steps": 25
+    },
+    {
+     "offset_mm": [
+      0.0,
+      -0.6
+     ],
+     "success": true,
+     "steps": 26
+    },
+    {
+     "offset_mm": [
+      0.4,
+      0.4
+     ],
+     "success": true,
+     "steps": 27
+    },
+    {
+     "offset_mm": [
+      0.4,
+      -0.4
+     ],
+     "success": true,
+     "steps": 27
+    },
+    {
+     "offset_mm": [
+      -0.4,
+      0.4
+     ],
+     "success": true,
+     "steps": 25
+    },
+    {
+     "offset_mm": [
+      -0.4,
+      -0.4
+     ],
+     "success": true,
+     "steps": 27
+    },
+    {
+     "offset_mm": [
+      -1.0,
+      0.5
+     ],
+     "success": true,
+     "steps": 25
+    },
+    {
+     "offset_mm": [
+      1.1,
+      0.55
+     ],
+     "success": true,
+     "steps": 26
+    },
+    {
+     "offset_mm": [
+      -1.1,
+      0.55
+     ],
+     "success": true,
+     "steps": 28
+    },
+    {
+     "offset_mm": [
+      1.05,
+      -0.45
+     ],
+     "success": true,
+     "steps": 26
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "kind": "dagger",
+   "n_obs": 2321,
+   "mae": 0.0397428497672081,
+   "max_abs_err": 1.0249398946762085,
+   "rollouts": [
+    {
+     "offset_mm": [
+      0.0,
+      0.0
+     ],
+     "success": false,
+     "steps": 79
+    },
+    {
+     "offset_mm": [
+      0.4,
+      0.0
+     ],
+     "success": false,
+     "steps": 16
+    },
+    {
+     "offset_mm": [
+      -0.4,
+      0.0
+     ],
+     "success": false,
+     "steps": 79
+    },
+    {
+     "offset_mm": [
+      0.0,
+      0.4
+     ],
+     "success": true,
+     "steps": 22
+    },
+    {
+     "offset_mm": [
+      0.0,
+      -0.4
+     ],
+     "success": true,
+     "steps": 22
+    },
+    {
+     "offset_mm": [
+      0.6,
+      0.0
+     ],
+     "success": false,
+     "steps": 79
+    },
+    {
+     "offset_mm": [
+      -0.6,
+      0.0
+     ],
+     "success": false,
+     "steps": 79
+    },
+    {
+     "offset_mm": [
+      0.0,
+      0.6
+     ],
+     "success": true,
+     "steps": 23
+    },
+    {
+     "offset_mm": [
+      0.0,
+      -0.6
+     ],
+     "success": true,
+     "steps": 22
+    },
+    {
+     "offset_mm": [
+      0.4,
+      0.4
+     ],
+     "success": false,
+     "steps": 79
+    },
+    {
+     "offset_mm": [
+      0.4,
+      -0.4
+     ],
+     "success": false,
+     "steps": 79
+    },
+    {
+     "offset_mm": [
+      -0.4,
+      0.4
+     ],
+     "success": true,
+     "steps": 22
+    },
+    {
+     "offset_mm": [
+      -0.4,
+      -0.4
+     ],
+     "success": false,
+     "steps": 79
+    },
+    {
+     "offset_mm": [
+      -1.0,
+      0.5
+     ],
+     "success": false,
+     "steps": 79
+    },
+    {
+     "offset_mm": [
+      1.1,
+      0.55
+     ],
+     "success": true,
+     "steps": 23
+    },
+    {
+     "offset_mm": [
+      -1.1,
+      0.55
+     ],
+     "success": false,
+     "steps": 79
+    },
+    {
+     "offset_mm": [
+      1.05,
+      -0.45
+     ],
+     "success": false,
+     "steps": 17
+    }
+   ]
+  }
+ ],
+ "checkpoint": "simulation/isaac/output/rl/insert_oracle_v11/model_final.pt"
+}

@@ -1,0 +1,31 @@
+{
+ "label": "DEFINITION: clone weighted for both first depth and corrections, written before training and evaluation",
+ "oracle": true,
+ "why": "v8 missed a correction step. v9 weighted corrections and then predicted depth 0.002 on the aligned first step, where the teacher commands depth 1.0. The aligned first sample was not weighted in v9.",
+ "teacher_config": "robot/reports/data/insert_oracle_v8_teacher_config.json",
+ "train_offsets_mm": [
+  [0.0, 0.0],
+  [0.4, 0.0],
+  [-0.4, 0.0],
+  [0.0, 0.4],
+  [0.0, -0.4],
+  [0.6, 0.0],
+  [-0.6, 0.0],
+  [0.0, 0.6],
+  [0.0, -0.6],
+  [0.4, 0.4],
+  [0.4, -0.4],
+  [-0.4, 0.4],
+  [-0.4, -0.4],
+  [-1.0, 0.5]
+ ],
+ "failed_rollout_rule": "Drop a training rollout if the teacher does not seat. Train only if at least one seated rollout used the one-shot.",
+ "oversample": "Repeat every correction sample 8 times and every episode-start sample 8 times in the training batch.",
+ "clone_stop": "mean absolute action error <= 0.02 and max absolute action error <= 0.05 on the seated unrepeated collection, or 8000 updates",
+ "eval_only_if_stop_met": true,
+ "eval_offsets": "robot/reports/data/insert_oracle_v3_offset_config.json",
+ "seed": 20261219,
+ "run": "insert_oracle_v10",
+ "success": "ADR 0005",
+ "note": "Oracle true tip. Not the Phase 5 perception 1/8 set. Success is reported only from the evaluation run."
+}

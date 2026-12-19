@@ -1,0 +1,156 @@
+{
+ "label": "MEASUREMENT: clone weighted for corrections and episode starts",
+ "config": "robot/reports/data/insert_oracle_v10_config.json",
+ "collection": [
+  {
+   "offset_mm": [
+    0.0,
+    0.0
+   ],
+   "success": true,
+   "steps": 21,
+   "oneshot": false,
+   "kept": true
+  },
+  {
+   "offset_mm": [
+    0.4,
+    0.0
+   ],
+   "success": true,
+   "steps": 22,
+   "oneshot": false,
+   "kept": true
+  },
+  {
+   "offset_mm": [
+    -0.4,
+    0.0
+   ],
+   "success": true,
+   "steps": 22,
+   "oneshot": false,
+   "kept": true
+  },
+  {
+   "offset_mm": [
+    0.0,
+    0.4
+   ],
+   "success": true,
+   "steps": 22,
+   "oneshot": false,
+   "kept": true
+  },
+  {
+   "offset_mm": [
+    0.0,
+    -0.4
+   ],
+   "success": true,
+   "steps": 22,
+   "oneshot": false,
+   "kept": true
+  },
+  {
+   "offset_mm": [
+    0.6,
+    0.0
+   ],
+   "success": true,
+   "steps": 22,
+   "oneshot": false,
+   "kept": true
+  },
+  {
+   "offset_mm": [
+    -0.6,
+    0.0
+   ],
+   "success": true,
+   "steps": 22,
+   "oneshot": false,
+   "kept": true
+  },
+  {
+   "offset_mm": [
+    0.0,
+    0.6
+   ],
+   "success": true,
+   "steps": 22,
+   "oneshot": false,
+   "kept": true
+  },
+  {
+   "offset_mm": [
+    0.0,
+    -0.6
+   ],
+   "success": true,
+   "steps": 22,
+   "oneshot": false,
+   "kept": true
+  },
+  {
+   "offset_mm": [
+    0.4,
+    0.4
+   ],
+   "success": true,
+   "steps": 22,
+   "oneshot": false,
+   "kept": true
+  },
+  {
+   "offset_mm": [
+    0.4,
+    -0.4
+   ],
+   "success": true,
+   "steps": 22,
+   "oneshot": false,
+   "kept": true
+  },
+  {
+   "offset_mm": [
+    -0.4,
+    0.4
+   ],
+   "success": true,
+   "steps": 22,
+   "oneshot": false,
+   "kept": true
+  },
+  {
+   "offset_mm": [
+    -0.4,
+    -0.4
+   ],
+   "success": true,
+   "steps": 22,
+   "oneshot": false,
+   "kept": true
+  },
+  {
+   "offset_mm": [
+    -1.0,
+    0.5
+   ],
+   "success": true,
+   "steps": 24,
+   "oneshot": true,
+   "kept": true
+  }
+ ],
+ "kept_rollouts": 14,
+ "seated_oneshot_rollouts": 1,
+ "n_obs": 309,
+ "n_correction": 15,
+ "n_start": 14,
+ "updates": 8000,
+ "mae": 0.01299370639026165,
+ "max_abs_err": 0.544540286064148,
+ "stop_met": false,
+ "checkpoint": "simulation/isaac/output/rl/insert_oracle_v10/model_final.pt"
+}

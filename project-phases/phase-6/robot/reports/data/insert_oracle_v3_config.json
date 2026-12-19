@@ -1,0 +1,34 @@
+{
+ "label": "DEFINITION: Phase 6 oracle correction policy v3, written before training and evaluation",
+ "oracle": true,
+ "why": "insert_oracle_v2 scored 1/6 on the frozen offsets. The scripted correct-then-insert teacher scored 5/6 on that same list.",
+ "method": "behavior clone of the scripted correct-then-insert teacher",
+ "teacher": {
+  "correct_until_depth_mm": -1.0,
+  "correct_deadband_mm": 0.2,
+  "source": "robot/reports/data/insert_oracle_v3_correct_config.json"
+ },
+ "train_offsets_mm": [
+  [0.0, 0.0],
+  [0.4, 0.0],
+  [-0.4, 0.0],
+  [0.0, 0.4],
+  [0.0, -0.4],
+  [0.6, 0.0],
+  [-0.6, 0.0],
+  [0.0, 0.6],
+  [0.0, -0.6],
+  [0.4, 0.4],
+  [0.4, -0.4],
+  [-0.4, 0.4],
+  [-0.4, -0.4]
+ ],
+ "train_offset_note": "Written before collection. These starts are separate from the frozen eval offsets.",
+ "eval_offsets": "robot/reports/data/insert_oracle_v3_offset_config.json",
+ "eval_note": "Score the frozen six offsets, including 1.2 / 0.6 mm. One episode each. ADR 0005.",
+ "clone_stop": "mean absolute action error on the collected teacher actions <= 0.02, or 4000 updates",
+ "seed": 20261219,
+ "run": "insert_oracle_v3",
+ "success": "ADR 0005",
+ "note": "Oracle true tip. Not the Phase 5 perception 1/8 set. Success is reported only from the evaluation run."
+}

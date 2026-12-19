@@ -1,0 +1,18 @@
+{
+ "label": "DEFINITION: Phase 6 perception-in-the-loop evaluation of the learned policy, written before the run",
+ "checkpoint": "simulation/isaac/output/rl/insert_oracle_v12/model_round_0.pt",
+ "oracle_offset_score": "insert_oracle_v12 round 0 scored 5/6 on the frozen oracle offsets. That score used the true tip.",
+ "trials": "robot/reports/data/insertion_trial_config.json",
+ "trial_source": "The same frozen Phase 5 jack shifts, reused so the comparison with 1/8 uses the same fixture placements.",
+ "approach": "Phase 5 scripted path: M1 jack estimate, same-image P1b correction when both are valid, move to align depth -6 mm. Invalid M1 at pre-insert aborts the trial.",
+ "handoff": "After the perceived align at -6 mm, the learned policy commands the remaining near-face motion. The Phase 5 N1 search is not used.",
+ "observation": "Perceived tip in the estimated port: FK tip from measured joints, plus the frozen same-image correction. True Isaac poses score ADR 0005 only.",
+ "ik_frame": "Estimated port from M1. The true port pose does not aim the policy.",
+ "action": "Three bounded Cartesian deltas, Euclidean cap 1 mm, then the Phase 5 safety supervisor.",
+ "max_policy_steps": 80,
+ "step_hold_s": 0.1,
+ "success": "ADR 0005",
+ "baseline": "Phase 5 perception-in-the-loop N1: 1/8",
+ "seed": 20261219,
+ "note": "This is the Phase 6 comparison set. It is not a Phase 7 randomization study. The GUI playback is separate and is not a score."
+}

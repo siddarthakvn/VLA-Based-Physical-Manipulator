@@ -1,0 +1,31 @@
+{
+ "label": "MEASUREMENT: rsl_rl PPO run insert_oracle_v1, oracle insertion env, not a Phase 5 comparison",
+ "run": "insert_oracle_v1",
+ "oracle": true,
+ "num_envs": 1,
+ "num_steps_per_env": 32,
+ "max_iterations": 80,
+ "seed": 20261219,
+ "elapsed_s": 203.05084776878357,
+ "gpu_this_process_mib": 2214,
+ "checkpoint": "simulation/isaac/output/rl/insert_oracle_v1/model_final.pt",
+ "checkpoint_exists": true,
+ "log_dir": "simulation/isaac/output/rl/insert_oracle_v1",
+ "reward_weights": "ASSUMPTION placeholders in InsertEnvCfg; not tuned",
+ "ppo": "ASSUMPTION first-run settings; not a trainer selection study",
+ "total_timesteps": 2560,
+ "mean_reward_printed": {
+  "iteration_2": -15.52,
+  "iteration_10": -0.9,
+  "iteration_20": 1.52,
+  "iteration_30": 2.63,
+  "iteration_40": 3.19,
+  "iteration_50": 3.34,
+  "iteration_60": 3.52,
+  "iteration_70": 3.64,
+  "iteration_79": 3.63
+ },
+ "max_mean_reward_printed": 3.7,
+ "mean_episode_length_printed": 79.0,
+ "note": "Every printed episode length is 79, the timeout. No seated episode appears in the training log."
+}

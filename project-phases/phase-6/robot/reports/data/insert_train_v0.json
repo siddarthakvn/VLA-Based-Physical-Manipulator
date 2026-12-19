@@ -1,0 +1,26 @@
+{
+ "label": "MEASUREMENT: first rsl_rl PPO run, oracle insertion env, not a Phase 5 comparison",
+ "oracle": true,
+ "num_envs": 1,
+ "num_steps_per_env": 32,
+ "max_iterations": 8,
+ "seed": 20261219,
+ "elapsed_s": 19.529250621795654,
+ "gpu_this_process_mib": 2214,
+ "checkpoint": "simulation/isaac/output/rl/insert_oracle_v0/model_final.pt",
+ "checkpoint_exists": true,
+ "log_dir": "simulation/isaac/output/rl/insert_oracle_v0",
+ "reward_weights": "ASSUMPTION placeholders in InsertEnvCfg; not tuned",
+ "ppo": "ASSUMPTION first-run settings; not a trainer selection study",
+ "total_timesteps": 256,
+ "mean_reward_printed": {
+  "iteration_2": -15.52,
+  "iteration_3": -15.52,
+  "iteration_4": -7.34,
+  "iteration_5": -7.34,
+  "iteration_6": -7.34,
+  "iteration_7": -2.94
+ },
+ "mean_episode_length_printed": 79.0,
+ "note": "Iterations 0 and 1 printed no mean reward. Episode length 79 matches the timeout. No ADR 0005 success is claimed from this training log."
+}

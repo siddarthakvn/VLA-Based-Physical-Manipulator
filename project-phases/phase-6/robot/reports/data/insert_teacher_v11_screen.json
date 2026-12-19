@@ -1,0 +1,85 @@
+{
+ "label": "MEASUREMENT: teacher screen of extra training offsets, ADR 0005",
+ "successes": 3,
+ "n": 4,
+ "trials": [
+  {
+   "offset_mm": [
+    1.1,
+    0.55
+   ],
+   "success": true,
+   "aborted": false,
+   "steps": 24,
+   "tip_mm": [
+    -0.0678892870673331,
+    0.03245351705338708,
+    14.99702685037535
+   ],
+   "penetration_mm": 0.001221941187748432,
+   "oneshot": true
+  },
+  {
+   "offset_mm": [
+    1.15,
+    0.5
+   ],
+   "success": false,
+   "aborted": true,
+   "steps": 18,
+   "tip_mm": [
+    0.153650806099595,
+    -0.0004434143672663385,
+    0.061408689779385336
+   ],
+   "penetration_mm": 0.13778758356108867,
+   "oneshot": true
+  },
+  {
+   "offset_mm": [
+    -1.1,
+    0.55
+   ],
+   "success": true,
+   "aborted": false,
+   "steps": 24,
+   "tip_mm": [
+    -0.06757611789552975,
+    0.03258504859420669,
+    14.996819598046052
+   ],
+   "penetration_mm": 0.0010991828890000166,
+   "oneshot": true
+  },
+  {
+   "offset_mm": [
+    1.05,
+    -0.45
+   ],
+   "success": true,
+   "aborted": false,
+   "steps": 24,
+   "tip_mm": [
+    -0.0681262274586264,
+    0.03241178462196591,
+    14.997058313540478
+   ],
+   "penetration_mm": 0.0013876439800830642,
+   "oneshot": true
+  }
+ ],
+ "seated_offsets_mm": [
+  [
+   1.1,
+   0.55
+  ],
+  [
+   -1.1,
+   0.55
+  ],
+  [
+   1.05,
+   -0.45
+  ]
+ ]
+}

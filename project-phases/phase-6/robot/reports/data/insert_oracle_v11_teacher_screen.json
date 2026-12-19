@@ -1,0 +1,15 @@
+{
+ "label": "DEFINITION: teacher screen of extra training offsets, written before the run",
+ "oracle": true,
+ "why": "insert_oracle_v10 scored 0/6 on the frozen offsets. The 1.2 / 0.6 mm policy output was outside the training starts. Extra training offsets must be seated by the teacher before they are used.",
+ "teacher_config": "robot/reports/data/insert_oracle_v8_teacher_config.json",
+ "candidate_offsets_mm": [
+  [1.1, 0.55],
+  [1.15, 0.5],
+  [-1.1, 0.55],
+  [1.05, -0.45]
+ ],
+ "success": "ADR 0005",
+ "seed": 20261219,
+ "note": "These candidates are not the frozen eval offsets. Only seated candidates may enter the next clone."
+}

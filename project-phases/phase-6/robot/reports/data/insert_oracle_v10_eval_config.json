@@ -1,0 +1,11 @@
+{
+ "label": "DEFINITION: score insert_oracle_v10 even though its fit stop was not met, written before this evaluation",
+ "oracle": true,
+ "why": "The user asked for a frozen-offset score of at least 5/6. The v10 fit stop was not met, and that checkpoint has no insertion score yet.",
+ "checkpoint": "simulation/isaac/output/rl/insert_oracle_v10/model_final.pt",
+ "fit_stop_met": false,
+ "eval_offsets": "robot/reports/data/insert_oracle_v3_offset_config.json",
+ "success": "ADR 0005",
+ "seed": 20261219,
+ "note": "Oracle true tip. Same frozen offsets. Not the Phase 5 perception 1/8 set. This score does not revise the unmet fit stop."
+}

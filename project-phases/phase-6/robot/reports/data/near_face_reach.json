@@ -1,0 +1,242 @@
+{
+ "label": "MEASUREMENT (model): near-face IK reachability, no simulator",
+ "urdf": "simulation/isaac/output/rj45_arm.urdf",
+ "port_z_vs_scene_check": 2.220446049250313e-16,
+ "align_s_mm": -6.0,
+ "near_s_mm": -1.0,
+ "supervisor_tip_step_cap_mm": 1.0,
+ "joint_step_cap_deg": 3.0,
+ "q_near_deg": [
+  -0.017240940859902455,
+  25.18828863655755,
+  12.744385056840901,
+  0.07521001237735252,
+  -37.93270519275224
+ ],
+ "position_deltas": [
+  {
+   "axis": "up",
+   "delta_mm": -0.25,
+   "solved": true,
+   "max_joint_step_deg": 0.11010409411856428,
+   "within_joint_step_cap": true
+  },
+  {
+   "axis": "up",
+   "delta_mm": 0.25,
+   "solved": true,
+   "max_joint_step_deg": 0.11013943565265653,
+   "within_joint_step_cap": true
+  },
+  {
+   "axis": "up",
+   "delta_mm": -0.5,
+   "solved": true,
+   "max_joint_step_deg": 0.22022585900417468,
+   "within_joint_step_cap": true
+  },
+  {
+   "axis": "up",
+   "delta_mm": 0.5,
+   "solved": true,
+   "max_joint_step_deg": 0.22026120053826695,
+   "within_joint_step_cap": true
+  },
+  {
+   "axis": "up",
+   "delta_mm": -1.0,
+   "solved": true,
+   "max_joint_step_deg": 0.44046938877540187,
+   "within_joint_step_cap": true
+  },
+  {
+   "axis": "up",
+   "delta_mm": 1.0,
+   "solved": true,
+   "max_joint_step_deg": 0.4405047303094941,
+   "within_joint_step_cap": true
+  },
+  {
+   "axis": "lateral",
+   "delta_mm": -0.25,
+   "solved": true,
+   "max_joint_step_deg": 0.1400799652655936,
+   "within_joint_step_cap": true
+  },
+  {
+   "axis": "lateral",
+   "delta_mm": 0.25,
+   "solved": true,
+   "max_joint_step_deg": 0.1400712750207503,
+   "within_joint_step_cap": true
+  },
+  {
+   "axis": "lateral",
+   "delta_mm": -0.5,
+   "solved": true,
+   "max_joint_step_deg": 0.2801555854087656,
+   "within_joint_step_cap": true
+  },
+  {
+   "axis": "lateral",
+   "delta_mm": 0.5,
+   "solved": true,
+   "max_joint_step_deg": 0.2801468951639223,
+   "within_joint_step_cap": true
+  },
+  {
+   "axis": "lateral",
+   "delta_mm": -1.0,
+   "solved": true,
+   "max_joint_step_deg": 0.5603068256951093,
+   "within_joint_step_cap": true
+  },
+  {
+   "axis": "lateral",
+   "delta_mm": 1.0,
+   "solved": true,
+   "max_joint_step_deg": 0.5602981354502657,
+   "within_joint_step_cap": true
+  },
+  {
+   "axis": "depth",
+   "delta_mm": -0.25,
+   "solved": true,
+   "max_joint_step_deg": 0.14829799593163379,
+   "within_joint_step_cap": true
+  },
+  {
+   "axis": "depth",
+   "delta_mm": 0.25,
+   "solved": true,
+   "max_joint_step_deg": 0.14832903878599196,
+   "within_joint_step_cap": true
+  },
+  {
+   "axis": "depth",
+   "delta_mm": -0.5,
+   "solved": true,
+   "max_joint_step_deg": 0.29661151329046176,
+   "within_joint_step_cap": true
+  },
+  {
+   "axis": "depth",
+   "delta_mm": 0.5,
+   "solved": true,
+   "max_joint_step_deg": 0.2966425561447881,
+   "within_joint_step_cap": true
+  },
+  {
+   "axis": "depth",
+   "delta_mm": -1.0,
+   "solved": true,
+   "max_joint_step_deg": 0.5932385480080875,
+   "within_joint_step_cap": true
+  },
+  {
+   "axis": "depth",
+   "delta_mm": 1.0,
+   "solved": true,
+   "max_joint_step_deg": 0.5932695908624123,
+   "within_joint_step_cap": true
+  }
+ ],
+ "diagonal_1mm": {
+  "delta_mm": [
+   0.5773502691896258,
+   0.5773502691896258,
+   0.5773502691896258
+  ],
+  "solved": true,
+  "max_joint_step_deg": 0.393005271983989,
+  "within_joint_step_cap": true
+ },
+ "approach_tilts": [
+  {
+   "axis": "pitch_about_lateral",
+   "tilt_deg": -0.5,
+   "solved": true,
+   "max_joint_step_deg": 1.0838713267664835,
+   "within_joint_step_cap": true
+  },
+  {
+   "axis": "pitch_about_lateral",
+   "tilt_deg": 0.5,
+   "solved": true,
+   "max_joint_step_deg": 1.0804862421479655,
+   "within_joint_step_cap": true
+  },
+  {
+   "axis": "yaw_about_up",
+   "tilt_deg": -0.5,
+   "solved": true,
+   "max_joint_step_deg": 1.514014867894551,
+   "within_joint_step_cap": true
+  },
+  {
+   "axis": "yaw_about_up",
+   "tilt_deg": 0.5,
+   "solved": true,
+   "max_joint_step_deg": 1.510612782833957,
+   "within_joint_step_cap": true
+  },
+  {
+   "axis": "pitch_about_lateral",
+   "tilt_deg": -1.0,
+   "solved": true,
+   "max_joint_step_deg": 2.170865494370862,
+   "within_joint_step_cap": true
+  },
+  {
+   "axis": "pitch_about_lateral",
+   "tilt_deg": 1.0,
+   "solved": true,
+   "max_joint_step_deg": 2.1574312373594338,
+   "within_joint_step_cap": true
+  },
+  {
+   "axis": "yaw_about_up",
+   "tilt_deg": -1.0,
+   "solved": true,
+   "max_joint_step_deg": 3.030265100734399,
+   "within_joint_step_cap": false
+  },
+  {
+   "axis": "yaw_about_up",
+   "tilt_deg": 1.0,
+   "solved": true,
+   "max_joint_step_deg": 3.0167087044611742,
+   "within_joint_step_cap": false
+  },
+  {
+   "axis": "pitch_about_lateral",
+   "tilt_deg": -2.0,
+   "solved": true,
+   "max_joint_step_deg": 4.35343916511961,
+   "within_joint_step_cap": false
+  },
+  {
+   "axis": "pitch_about_lateral",
+   "tilt_deg": 2.0,
+   "solved": true,
+   "max_joint_step_deg": 4.299808175624254,
+   "within_joint_step_cap": false
+  },
+  {
+   "axis": "yaw_about_up",
+   "tilt_deg": -2.0,
+   "solved": true,
+   "max_joint_step_deg": 6.064760889646485,
+   "within_joint_step_cap": false
+  },
+  {
+   "axis": "yaw_about_up",
+   "tilt_deg": 2.0,
+   "solved": true,
+   "max_joint_step_deg": 6.010973696872705,
+   "within_joint_step_cap": false
+  }
+ ],
+ "position_deltas_solvable_within_caps": true,
+ "roll_command": "not available: 5-DOF chain, IK constrains approach direction only"
+}

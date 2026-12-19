@@ -1,0 +1,21 @@
+{
+ "label": "MEASUREMENT: behavior clone of scripted action [0, 0, 1], oracle aligned observations",
+ "config": "robot/reports/data/insert_oracle_v2_config.json",
+ "seed": 20261219,
+ "collection_seated": true,
+ "n_obs": 21,
+ "updates": 35,
+ "mae": 0.017463302239775658,
+ "pred_mean": [
+  -0.0004497358459047973,
+  -0.001502589089795947,
+  0.986677348613739
+ ],
+ "pred_max_abs_err": 0.23829913139343262,
+ "checkpoint": "simulation/isaac/output/rl/insert_oracle_v2/model_final.pt",
+ "target": [
+  0.0,
+  0.0,
+  1.0
+ ]
+}

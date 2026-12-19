@@ -1,0 +1,33 @@
+{
+ "label": "DEFINITION: Phase 6 oracle correction policy v4, written before training and evaluation",
+ "oracle": true,
+ "why": "v3 met mean action error 0.02, but the worst collected error was 0.587. Replaying the logged aligned actions reproduced the face stop. The teacher crosses the face with 1 mm depth steps.",
+ "method": "behavior clone of the same scripted correct-then-insert teacher, with a max-error stop",
+ "teacher": {
+  "correct_until_depth_mm": -1.0,
+  "correct_deadband_mm": 0.2,
+  "source": "robot/reports/data/insert_oracle_v3_correct_config.json"
+ },
+ "train_offsets_mm": [
+  [0.0, 0.0],
+  [0.4, 0.0],
+  [-0.4, 0.0],
+  [0.0, 0.4],
+  [0.0, -0.4],
+  [0.6, 0.0],
+  [-0.6, 0.0],
+  [0.0, 0.6],
+  [0.0, -0.6],
+  [0.4, 0.4],
+  [0.4, -0.4],
+  [-0.4, 0.4],
+  [-0.4, -0.4]
+ ],
+ "eval_offsets": "robot/reports/data/insert_oracle_v3_offset_config.json",
+ "clone_stop": "mean absolute action error <= 0.02 and max absolute action error <= 0.05, or 8000 updates",
+ "eval_only_if_stop_met": true,
+ "seed": 20261219,
+ "run": "insert_oracle_v4",
+ "success": "ADR 0005",
+ "note": "Oracle true tip. Same frozen eval offsets as v3, including 1.2 / 0.6 mm. Not the Phase 5 perception 1/8 set."
+}

@@ -1,0 +1,16 @@
+{
+ "label": "DEFINITION: one near-face correction teacher, written before the run",
+ "oracle": true,
+ "why": "A 0.05 mm correction on every approach step oscillated and scored 0/6. The 0.2 mm teacher seated 5/6. The failed 1.2 / 0.6 mm approach reached depth -1.046 mm with axis error above 0.05 mm. Logged 5/6 approaches were inside 0.05 mm at that depth.",
+ "offsets": "robot/reports/data/insert_oracle_v3_offset_config.json",
+ "controller": "Use the 0.2 mm teacher while depth is outside -1.0 mm. The first time depth is at or inside -1.2 mm and either axis error exceeds 0.05 mm, issue one correction with zero depth. After that, do not use the 0.05 mm rule again in the episode. Otherwise command [0, 0, 1].",
+ "coarse_until_depth_mm": -1.0,
+ "coarse_deadband_mm": 0.2,
+ "oneshot_from_depth_mm": -1.2,
+ "oneshot_deadband_mm": 0.05,
+ "threshold_label": "ASSUMPTION, written before the run.",
+ "success": "ADR 0005",
+ "seed": 20261219,
+ "episodes_per_offset": 1,
+ "note": "Oracle true tip. Not a learned policy. Same frozen offsets. Not the Phase 5 perception 1/8 set."
+}

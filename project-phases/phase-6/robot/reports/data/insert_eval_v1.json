@@ -1,0 +1,54 @@
+{
+ "label": "MEASUREMENT: oracle aligned evaluation of insert_oracle_v1, ADR 0005 scoring",
+ "oracle": true,
+ "checkpoint": "simulation/isaac/output/rl/insert_oracle_v1/model_final.pt",
+ "n": 4,
+ "successes": 0,
+ "episodes": [
+  {
+   "tip_mm": [
+    1.2463804790769641,
+    2.5101252843065343,
+    -0.9798782699132478
+   ],
+   "success": false,
+   "aborted": false,
+   "penetration_mm": 0.0006169169531333729,
+   "steps": 79
+  },
+  {
+   "tip_mm": [
+    1.2461860695364564,
+    2.5092201070376663,
+    -0.9798896478527828
+   ],
+   "success": false,
+   "aborted": false,
+   "penetration_mm": 0.000610814500034973,
+   "steps": 79
+  },
+  {
+   "tip_mm": [
+    1.2460072812061769,
+    2.5098658722818468,
+    -0.9799085063682542
+   ],
+   "success": false,
+   "aborted": false,
+   "penetration_mm": 0.0005571911966262277,
+   "steps": 79
+  },
+  {
+   "tip_mm": [
+    1.2427528566585495,
+    2.5292087143304203,
+    -0.9792932236168392
+   ],
+   "success": false,
+   "aborted": false,
+   "penetration_mm": 0.0006591695630997485,
+   "steps": 79
+  }
+ ],
+ "note": "Aligned oracle start. Not the Phase 5 perception-in-the-loop 1/8 set."
+}
