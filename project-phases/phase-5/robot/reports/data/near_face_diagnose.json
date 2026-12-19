@@ -1,0 +1,11 @@
+{
+ "label": "MEASUREMENT (simulation): goto seat from near hold",
+ "status": "ok",
+ "reason": null,
+ "tip_mm": [
+  -0.0773580437454513,
+  0.05630302907570946,
+  14.99739237922909
+ ],
+ "penetration_mm": 0.00019847507674863873
+}

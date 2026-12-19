@@ -1,0 +1,361 @@
+{
+ "label": "MEASUREMENT (simulation): near-face N1 vs N2 on written offsets, oracle jack pose",
+ "smoke": false,
+ "config": {
+  "search_radius_mm": 1.6,
+  "search_pitch_mm": 0.1,
+  "probe_budget": 856,
+  "spiral_points": 856,
+  "n2_gain_scale": 0.5,
+  "n2_effort_scale": 0.5,
+  "near_s_mm": -1.0,
+  "seat_speed_mm_s": 1.0,
+  "stall_lag_mm": 0.45,
+  "offsets_mm": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.8,
+    0.0
+   ],
+   [
+    -0.8,
+    0.0
+   ],
+   [
+    0.0,
+    0.8
+   ],
+   [
+    0.0,
+    -0.8
+   ],
+   [
+    1.2,
+    0.6
+   ]
+  ],
+  "clearance_per_side_mm": 0.11430000000000007,
+  "success": "ADR 0005: depth>=14 mm, |up|,|lat|<=0.5 mm, held 1 s, penetration<=0.1 mm"
+ },
+ "bias_align_deg": [
+  -0.000675216583594776,
+  -0.7556112529865935,
+  -0.41550394101747834,
+  0.06780449502593833,
+  -0.40827694243988333
+ ],
+ "bias_near_deg": [
+  -0.0005932373776416228,
+  -0.7862559177136887,
+  -0.42063774626524086,
+  0.06903554913967465,
+  -0.4089549232768519
+ ],
+ "trials": [
+  {
+   "method": "N1",
+   "offset_mm": [
+    0.0,
+    0.0
+   ],
+   "probes": 1,
+   "entered": true,
+   "stalls": 0,
+   "tip_before_hold_mm": [
+    -0.07732497155886475,
+    0.056429174510906795,
+    14.997273031796487
+   ],
+   "tip_after_hold_mm": [
+    -0.07737156991097227,
+    0.056448485215854216,
+    14.997273033278358
+   ],
+   "penetration_mm": 0.00024297240178161594,
+   "aborted": false,
+   "abort_reason": null,
+   "depth_ok": true,
+   "centre_ok": true,
+   "held_ok": true,
+   "safe_ok": true,
+   "success": true
+  },
+  {
+   "method": "N1",
+   "offset_mm": [
+    0.8,
+    0.0
+   ],
+   "success": false,
+   "reason": "penetration_0.100_mm",
+   "tip_mm": [
+    0.08821450594539981,
+    0.10748966037369465,
+    2.0245409546030824
+   ],
+   "aborted": true,
+   "abort_reason": "penetration_0.100_mm"
+  },
+  {
+   "method": "N1",
+   "offset_mm": [
+    -0.8,
+    0.0
+   ],
+   "probes": 65,
+   "entered": true,
+   "stalls": 128,
+   "tip_before_hold_mm": [
+    -0.054877634055178204,
+    0.077472965285319,
+    14.991761833049788
+   ],
+   "tip_after_hold_mm": [
+    -0.054937236016849855,
+    0.07748727962790178,
+    14.991761832651774
+   ],
+   "penetration_mm": 0.0024597603233561527,
+   "aborted": false,
+   "abort_reason": null,
+   "depth_ok": true,
+   "centre_ok": true,
+   "held_ok": true,
+   "safe_ok": true,
+   "success": true
+  },
+  {
+   "method": "N1",
+   "offset_mm": [
+    0.0,
+    0.8
+   ],
+   "success": false,
+   "reason": "penetration_0.100_mm",
+   "tip_mm": [
+    0.013668570702562999,
+    0.14020446545422605,
+    1.9825846541866587
+   ],
+   "aborted": true,
+   "abort_reason": "penetration_0.100_mm"
+  },
+  {
+   "method": "N1",
+   "offset_mm": [
+    0.0,
+    -0.8
+   ],
+   "success": false,
+   "reason": "penetration_0.100_mm",
+   "tip_mm": [
+    -0.01977015556361983,
+    -0.06360084218622314,
+    1.959623586193393
+   ],
+   "aborted": true,
+   "abort_reason": "penetration_0.100_mm"
+  },
+  {
+   "method": "N1",
+   "offset_mm": [
+    1.2,
+    0.6
+   ],
+   "success": false,
+   "reason": "penetration_0.100_mm",
+   "tip_mm": [
+    0.07945436727224697,
+    0.13291993729951967,
+    2.0267418078036004
+   ],
+   "aborted": true,
+   "abort_reason": "penetration_0.100_mm"
+  },
+  {
+   "method": "N2",
+   "offset_mm": [
+    0.0,
+    0.0
+   ],
+   "probes": 1,
+   "entered": false,
+   "stalls": 0,
+   "tip_before_hold_mm": [
+    -0.11076747972779688,
+    0.08824986294661899,
+    2.003680947560038
+   ],
+   "tip_after_hold_mm": [
+    0.09861323387422294,
+    0.10853031889109487,
+    2.334342570331549
+   ],
+   "penetration_mm": 0.11673232531743405,
+   "aborted": false,
+   "abort_reason": null,
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": false,
+   "success": false
+  },
+  {
+   "method": "N2",
+   "offset_mm": [
+    0.8,
+    0.0
+   ],
+   "probes": 1,
+   "entered": true,
+   "stalls": 0,
+   "tip_before_hold_mm": [
+    -0.08627337538606727,
+    0.08862460322493337,
+    14.988172470602523
+   ],
+   "tip_after_hold_mm": [
+    -0.08625865290387558,
+    0.08864845636386617,
+    14.988202142192264
+   ],
+   "penetration_mm": 0.0002839534438692226,
+   "aborted": false,
+   "abort_reason": null,
+   "depth_ok": true,
+   "centre_ok": true,
+   "held_ok": true,
+   "safe_ok": true,
+   "success": true
+  },
+  {
+   "method": "N2",
+   "offset_mm": [
+    -0.8,
+    0.0
+   ],
+   "probes": 1,
+   "entered": false,
+   "stalls": 0,
+   "tip_before_hold_mm": [
+    -2.4297869972997876,
+    0.09795263267077005,
+    0.00466950622940443
+   ],
+   "tip_after_hold_mm": [
+    -0.3013543633364618,
+    -0.11204974577260027,
+    0.011304886377017098
+   ],
+   "penetration_mm": 0.025187772060064617,
+   "aborted": false,
+   "abort_reason": null,
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": true,
+   "success": false
+  },
+  {
+   "method": "N2",
+   "offset_mm": [
+    0.0,
+    0.8
+   ],
+   "probes": 1,
+   "entered": false,
+   "stalls": 0,
+   "tip_before_hold_mm": [
+    -0.11755828654455569,
+    0.8003219379428584,
+    -0.0003388361847211918
+   ],
+   "tip_after_hold_mm": [
+    0.07328071058278207,
+    0.7622106105310642,
+    -0.017268601781583737
+   ],
+   "penetration_mm": 0.0029404813505218286,
+   "aborted": false,
+   "abort_reason": null,
+   "depth_ok": false,
+   "centre_ok": false,
+   "held_ok": false,
+   "safe_ok": true,
+   "success": false
+  },
+  {
+   "method": "N2",
+   "offset_mm": [
+    0.0,
+    -0.8
+   ],
+   "probes": 1,
+   "entered": false,
+   "stalls": 0,
+   "tip_before_hold_mm": [
+    -1.2925782508769745,
+    -0.7815065697165122,
+    -0.02336822822829321
+   ],
+   "tip_after_hold_mm": [
+    0.09087512875935455,
+    -0.9485435970951784,
+    -0.01381424462620906
+   ],
+   "penetration_mm": 0.010376363719311055,
+   "aborted": false,
+   "abort_reason": null,
+   "depth_ok": false,
+   "centre_ok": false,
+   "held_ok": false,
+   "safe_ok": true,
+   "success": false
+  },
+  {
+   "method": "N2",
+   "offset_mm": [
+    1.2,
+    0.6
+   ],
+   "probes": 1,
+   "entered": false,
+   "stalls": 0,
+   "tip_before_hold_mm": [
+    -0.00733082093305748,
+    0.6306078319102049,
+    -0.015584641743338068
+   ],
+   "tip_after_hold_mm": [
+    2.0427180911038874,
+    0.26928633862988943,
+    -0.012388516571426589
+   ],
+   "penetration_mm": 0.0013878595693239681,
+   "aborted": false,
+   "abort_reason": null,
+   "depth_ok": false,
+   "centre_ok": false,
+   "held_ok": false,
+   "safe_ok": true,
+   "success": false
+  }
+ ],
+ "rates": {
+  "N1": {
+   "n": 6,
+   "successes": 2,
+   "success_fraction": 0.3333333333333333
+  },
+  "N2": {
+   "n": 6,
+   "successes": 1,
+   "success_fraction": 0.16666666666666666
+  }
+ },
+ "choice": "N1",
+ "gpu_this_process_mib": 1784
+}

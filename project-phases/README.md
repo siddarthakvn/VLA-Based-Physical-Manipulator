@@ -8,3 +8,4 @@ Each phase is published here when it is complete.
 | [Phase 2](phase-2/README.md) | URDF/Xacro and kinematics | Complete (2026-12-17) |
 | [Phase 3](phase-3/README.md) | Isaac Sim robot and unpowered RJ45 fixture | Complete (2026-12-17) |
 | [Phase 4](phase-4/README.md) | Camera calibration, socket and held-plug localization | Complete (2026-12-18) |
+| [Phase 5](phase-5/README.md) | Conventional IK and baseline insertion | Complete (2026-12-19) |

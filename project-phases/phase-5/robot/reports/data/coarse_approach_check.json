@@ -1,0 +1,215 @@
+{
+ "label": "MEASUREMENT (simulation): coarse approach to pre-insert, gravity on, drives",
+ "pre_insert_mm": 25.0,
+ "jack_shift_mm": [
+  0.0,
+  8.0,
+  6.0
+ ],
+ "step3_accept": " |up|,|lateral|,|depth+25| <= 2 mm; no supervisor abort; penetration <= 0.1 mm",
+ "bias_home_deg": [
+  0.000408248946769163,
+  -0.5495467185974121,
+  -0.5171706080436707,
+  0.08486244827508926,
+  -0.40581586956977844
+ ],
+ "bias_preinsert_deg": [
+  -0.0010747938087023179,
+  -0.6384046615938193,
+  -0.39869871917019495,
+  0.06344954175801705,
+  -0.40513258686559084
+ ],
+ "cases": [
+  {
+   "case": "nominal_open_loop",
+   "shift_mm": [
+    0,
+    0,
+    0
+   ],
+   "perceive": false,
+   "move_to_look": {
+    "ok": true,
+    "aborted": false,
+    "rejects": 0,
+    "q_meas": [
+     -0.025351358577609062,
+     15.870051383972168,
+     26.309165954589844,
+     0.0803765133023262,
+     -42.177127838134766
+    ],
+    "tip_world_mm": [
+     -284.99134245639016,
+     -5.073520288074944,
+     99.99354916337744
+    ],
+    "penetration_mm": 0.0
+   },
+   "look_tip_in_true_port_mm": [
+    -0.006450836485108469,
+    3.936063721829419e-05,
+    -25.008647609504386
+   ],
+   "final_tip_in_true_port_mm": [
+    -0.006450836485108469,
+    3.936063721829419e-05,
+    -25.008647609504386
+   ],
+   "final_err_mm": {
+    "up": -0.006450836485108469,
+    "lateral": 3.936063721829419e-05,
+    "depth": -0.008647609504386367,
+    "norm": 0.01078869736148541
+   },
+   "supervisor_aborted": false,
+   "penetration_mm": 0.0,
+   "success_step3": true
+  },
+  {
+   "case": "displaced_open_loop",
+   "shift_mm": [
+    0.0,
+    8.0,
+    6.0
+   ],
+   "perceive": false,
+   "move_to_look": {
+    "ok": true,
+    "aborted": false,
+    "rejects": 0,
+    "q_meas": [
+     -0.025351358577609062,
+     15.870051383972168,
+     26.309165954589844,
+     0.0803765133023262,
+     -42.177127838134766
+    ],
+    "tip_world_mm": [
+     -284.99134245639016,
+     -5.073520288074944,
+     99.99354916337744
+    ],
+    "penetration_mm": 0.0
+   },
+   "look_tip_in_true_port_mm": [
+    -6.006450836485114,
+    -7.999960639362782,
+    -25.008647609504386
+   ],
+   "final_tip_in_true_port_mm": [
+    -6.006450836485114,
+    -7.999960639362782,
+    -25.008647609504386
+   ],
+   "final_err_mm": {
+    "up": -6.006450836485114,
+    "lateral": -7.999960639362782,
+    "depth": -0.008647609504386367,
+    "norm": 10.003844094327773
+   },
+   "supervisor_aborted": false,
+   "penetration_mm": 0.0,
+   "success_step3": false
+  },
+  {
+   "case": "displaced_perception",
+   "shift_mm": [
+    0.0,
+    8.0,
+    6.0
+   ],
+   "perceive": true,
+   "move_to_look": {
+    "ok": true,
+    "aborted": false,
+    "rejects": 0,
+    "q_meas": [
+     -0.025351358577609062,
+     15.870051383972168,
+     26.309165954589844,
+     0.0803765133023262,
+     -42.177127838134766
+    ],
+    "tip_world_mm": [
+     -284.99134245639016,
+     -5.073520288074944,
+     99.99354916337744
+    ],
+    "penetration_mm": 0.0
+   },
+   "look_tip_in_true_port_mm": [
+    -6.006450836485114,
+    -7.999960639362782,
+    -25.008647609504386
+   ],
+   "perception": {
+    "m1_valid": true,
+    "p1b_valid": true,
+    "m1_quality": 0.007556245196610689,
+    "p1b_quality": 0.021291442370410748,
+    "tip_in_port_est_mm": [
+     -6.599428591003192,
+     -8.85828091209439,
+     -24.787771306554532
+    ]
+   },
+   "port_est_err_mm": {
+    "up": -0.08424672009244025,
+    "lateral": 0.07659483268220979,
+    "depth": 0.35562580097175944,
+    "rot_deg": 2.8275632860959847
+   },
+   "tilt_lever_mm_at_25mm": 1.2332564971972133,
+   "move_corrected": {
+    "ok": true,
+    "aborted": false,
+    "rejects": 0,
+    "q_meas": [
+     -5.933226108551025,
+     12.495464324951172,
+     24.77610969543457,
+     13.936665534973145,
+     -36.341552734375
+    ],
+    "tip_world_mm": [
+     -285.3391374536583,
+     3.900747787908976,
+     106.68917247570346
+    ],
+    "penetration_mm": 0.0
+   },
+   "final_tip_in_true_port_mm": [
+    0.6891723850068338,
+    0.9743017092380072,
+    -24.66086253803651
+   ],
+   "final_err_mm": {
+    "up": 0.6891723850068338,
+    "lateral": 0.9743017092380072,
+    "depth": 0.3391374619634888,
+    "norm": 1.2406597498859817
+   },
+   "supervisor_aborted": false,
+   "penetration_mm": 0.0,
+   "success_step3": true
+  }
+ ],
+ "summary": {
+  "nominal_open_loop": {
+   "ok": true,
+   "err_norm_mm": 0.01078869736148541
+  },
+  "displaced_open_loop": {
+   "ok": false,
+   "err_norm_mm": 10.003844094327773
+  },
+  "displaced_perception": {
+   "ok": true,
+   "err_norm_mm": 1.2406597498859817
+  }
+ },
+ "gpu_this_process_mib": 1710
+}
