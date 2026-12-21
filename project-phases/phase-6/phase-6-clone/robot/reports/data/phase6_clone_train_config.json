@@ -1,0 +1,22 @@
+{
+ "label": "DEFINITION: phase 6-clone train config, written before training",
+ "seed": 20261221,
+ "num_envs": 8,
+ "max_iterations": 400,
+ "num_steps_per_env": 32,
+ "reset_span_mm": 1.2,
+ "vram": {
+  "procedure": "largest tested count that completed and stayed at or below 4500 MiB",
+  "counts": [1, 2, 4, 8],
+  "chosen": 8,
+  "reports": [
+   "robot/reports/data/phase6_clone_vram_1.json",
+   "robot/reports/data/phase6_clone_vram_2.json",
+   "robot/reports/data/phase6_clone_vram_4.json",
+   "robot/reports/data/phase6_clone_vram_8.json"
+  ]
+ },
+ "ppo": "Phase 6 ASSUMPTION settings from train_insertion.agent_cfg; not a trainer study",
+ "reward_weights": "unchanged ASSUMPTION placeholders",
+ "note": "Training resets are uniform near-face offsets. Frozen evaluation lists are not training starts."
+}

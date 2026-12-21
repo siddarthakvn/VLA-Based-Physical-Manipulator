@@ -1,0 +1,11 @@
+{
+ "label": "MEASUREMENT: phase 6-clone parallel PPO training. Not an insertion score.",
+ "num_envs": 8,
+ "max_iterations": 400,
+ "num_steps_per_env": 32,
+ "seed": 20261221,
+ "elapsed_s": 2598.2422008514404,
+ "gpu_this_process_mib": 2214,
+ "checkpoint": "simulation/isaac/output/rl/phase6_clone/model_final.pt",
+ "checkpoint_exists": true
+}

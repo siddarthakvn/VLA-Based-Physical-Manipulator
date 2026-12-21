@@ -1,0 +1,17 @@
+{
+ "label": "DEFINITION: outside-only one-shot teacher, written before the run",
+ "oracle": true,
+ "why": "The v7 one-shot used depth >= -1.2 mm. On the five cases that the 0.2 mm teacher already seated, that test fired after entry, at depth about 1.96 mm, and those trials aborted. The 1.2 / 0.6 mm case fired at depth -1.046 mm and seated.",
+ "offsets": "robot/reports/data/insert_oracle_v3_offset_config.json",
+ "controller": "Use the 0.2 mm teacher while depth is outside -1.0 mm. The first time depth is between -1.2 mm and -0.2 mm, still outside the face, and either axis error exceeds 0.05 mm, issue one correction with zero depth. Otherwise command [0, 0, 1].",
+ "coarse_until_depth_mm": -1.0,
+ "coarse_deadband_mm": 0.2,
+ "oneshot_from_depth_mm": -1.2,
+ "oneshot_until_depth_mm": -0.2,
+ "oneshot_deadband_mm": 0.05,
+ "threshold_label": "ASSUMPTION, written before the run. The upper bound keeps the one-shot outside the face.",
+ "success": "ADR 0005",
+ "seed": 20261219,
+ "episodes_per_offset": 1,
+ "note": "Oracle true tip. Not a learned policy. Same frozen offsets. Not the Phase 5 perception 1/8 set."
+}

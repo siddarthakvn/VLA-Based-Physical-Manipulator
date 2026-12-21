@@ -21,6 +21,8 @@ Every number below is a **simulation** result (Isaac Sim 5.1.0, Isaac Lab 2.3.0,
 
 **Conclusion:** Phase 6 is closed. The best learned oracle offset score is **5 / 6**. The learned perception-in-the-loop score is **0 / 8**. The Phase 5 baseline remains **1 / 8**. No sim-to-real claim is made. Phase 7 stays closed.
 
+Later trial, kept in this folder: [phase 6-clone](phase-6-clone/README.md). Parallel PPO scored **0 / 6** on the same frozen offsets and **0 / 16** on frozen set-1 oracle aiming. That checkpoint is not kept. The recorded Phase 6 scores above stay unchanged.
+
 ## Contents
 
 | Path | What |
@@ -35,6 +37,7 @@ Every number below is a **simulation** result (Isaac Sim 5.1.0, Isaac Lab 2.3.0,
 | `scripts/ik_solver.py`, `scripts/check_fk.py` | IK and URDF FK used by the runners |
 | `perception/` | M1 and P1b code used by the perception evaluation. Weights are kept local. |
 | `robot/reports/data/` | Measured JSON, configs written before runs, the frozen trial list, the Phase 5 **1 / 8** trial record, and the calibration / fixture / scene-check JSON the runners read |
+| `phase-6-clone/` | Later parallel-environment trial. Offsets **0 / 6**. Set-1 oracle **0 / 16**. Checkpoint not kept. |
 
 ## Kept local
 
