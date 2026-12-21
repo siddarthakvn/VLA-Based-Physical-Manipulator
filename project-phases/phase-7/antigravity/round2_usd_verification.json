@@ -1,0 +1,201 @@
+{
+  "free_space_fk_pos_diff_mm": 0.005853,
+  "free_space_fk_rot_diff_deg": 9.1e-05,
+  "authored_port_pos_err_mm": 0.0,
+  "authored_port_rot_err_deg": 0.0,
+  "authored_tip_pos_err_mm": 1.2e-05,
+  "authored_tip_rot_err_deg": 8e-06,
+  "usd_cubes_count": 40,
+  "py_cubes_count": 7,
+  "rows": [
+    {
+      "case": "zero",
+      "port_pos_diff_mm": 0.0,
+      "port_rot_diff_deg": 0.0,
+      "tip_in_tool_pos_diff_mm": 1.2e-05,
+      "tip_in_tool_rot_diff_deg": 8e-06,
+      "py_tip_mm": [
+        -0.0,
+        0.0,
+        14.05
+      ],
+      "py_rpy_deg": [
+        -0.0613,
+        -0.0,
+        -0.0
+      ],
+      "py_overlap_mm": 0.0,
+      "usd_exact_pen_mm": 0.0,
+      "pen_diff_mm": 0.0,
+      "usd_pen_detail": null,
+      "q_deg": [
+        -0.013,
+        31.045,
+        3.483,
+        0.074,
+        -34.528
+      ],
+      "min_joint_margin_deg": 40.155
+    },
+    {
+      "case": "set1_id0",
+      "port_pos_diff_mm": 0.0,
+      "port_rot_diff_deg": 0.0,
+      "tip_in_tool_pos_diff_mm": 1.2e-05,
+      "tip_in_tool_rot_diff_deg": 8e-06,
+      "py_tip_mm": [
+        -0.0,
+        0.12,
+        14.05
+      ],
+      "py_rpy_deg": [
+        -3.3499,
+        0.0467,
+        0.7986
+      ],
+      "py_overlap_mm": 0.261709,
+      "usd_exact_pen_mm": 0.261709,
+      "pen_diff_mm": -0.0,
+      "usd_pen_detail": {
+        "plug": "latch",
+        "cube": "/World/rj45_fixture/jack/ledge_left"
+      },
+      "q_deg": [
+        -0.398,
+        32.192,
+        1.947,
+        3.392,
+        -36.067
+      ],
+      "min_joint_margin_deg": 39.008
+    },
+    {
+      "case": "set1_id5",
+      "port_pos_diff_mm": 0.0,
+      "port_rot_diff_deg": 0.0,
+      "tip_in_tool_pos_diff_mm": 1.2e-05,
+      "tip_in_tool_rot_diff_deg": 8e-06,
+      "py_tip_mm": [
+        -0.0,
+        -0.12,
+        14.05
+      ],
+      "py_rpy_deg": [
+        0.5036,
+        0.0053,
+        -0.6
+      ],
+      "py_overlap_mm": 0.040487,
+      "usd_exact_pen_mm": 0.040487,
+      "pen_diff_mm": -0.0,
+      "usd_pen_detail": {
+        "plug": "latch",
+        "cube": "/World/rj45_fixture/jack/ledge_right"
+      },
+      "q_deg": [
+        -0.763,
+        31.367,
+        3.128,
+        3.253,
+        -35.32
+      ],
+      "min_joint_margin_deg": 39.833
+    },
+    {
+      "case": "set1_id10",
+      "port_pos_diff_mm": 0.0,
+      "port_rot_diff_deg": 0.0,
+      "tip_in_tool_pos_diff_mm": 1.2e-05,
+      "tip_in_tool_rot_diff_deg": 8e-06,
+      "py_tip_mm": [
+        0.0,
+        -0.18,
+        14.05
+      ],
+      "py_rpy_deg": [
+        -0.0859,
+        -0.0014,
+        -0.9
+      ],
+      "py_overlap_mm": 0.069921,
+      "usd_exact_pen_mm": 0.069921,
+      "pen_diff_mm": -0.0,
+      "usd_pen_detail": {
+        "plug": "body",
+        "cube": "/World/rj45_fixture/jack/right"
+      },
+      "q_deg": [
+        -0.658,
+        28.081,
+        -0.212,
+        -1.088,
+        -23.076
+      ],
+      "min_joint_margin_deg": 43.119
+    },
+    {
+      "case": "set1_id14",
+      "port_pos_diff_mm": 0.0,
+      "port_rot_diff_deg": 0.0,
+      "tip_in_tool_pos_diff_mm": 1.2e-05,
+      "tip_in_tool_rot_diff_deg": 8e-06,
+      "py_tip_mm": [
+        -0.0,
+        0.24,
+        14.05
+      ],
+      "py_rpy_deg": [
+        -0.2717,
+        0.0057,
+        1.2
+      ],
+      "py_overlap_mm": 0.140008,
+      "usd_exact_pen_mm": 0.140008,
+      "pen_diff_mm": -0.0,
+      "usd_pen_detail": {
+        "plug": "body",
+        "cube": "/World/rj45_fixture/jack/left"
+      },
+      "q_deg": [
+        -1.051,
+        29.064,
+        1.754,
+        3.18,
+        -24.878
+      ],
+      "min_joint_margin_deg": 42.136
+    },
+    {
+      "case": "set1_id15",
+      "port_pos_diff_mm": 0.0,
+      "port_rot_diff_deg": 0.0,
+      "tip_in_tool_pos_diff_mm": 1.2e-05,
+      "tip_in_tool_rot_diff_deg": 8e-06,
+      "py_tip_mm": [
+        -0.0,
+        -0.06,
+        14.05
+      ],
+      "py_rpy_deg": [
+        2.7872,
+        0.0243,
+        -0.4994
+      ],
+      "py_overlap_mm": 0.174965,
+      "usd_exact_pen_mm": 0.174965,
+      "pen_diff_mm": -0.0,
+      "usd_pen_detail": {
+        "plug": "body",
+        "cube": "/World/rj45_fixture/jack/left"
+      },
+      "q_deg": [
+        1.48,
+        34.975,
+        2.015,
+        -1.566,
+        -39.609
+      ],
+      "min_joint_margin_deg": 36.225
+    }
+  ]
+}

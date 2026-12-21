@@ -1,0 +1,5291 @@
+{
+ "label": "MEASUREMENT/COMPUTED: Phase 7 Y-only face-corner clearance from USD geometry and existing traces",
+ "note": "No new insertion trial. Geometric clearance is not a PhysX contact force and is not the supervisor overlap.",
+ "nominal_aligned_clearance": {
+  "label": "COMPUTED from USD half-extents and USD opening bounds, aligned and centred",
+  "body_half_up_mm": 3.2999999821186066,
+  "body_half_lat_mm": 5.841999780386686,
+  "body_half_depth_mm": 11.239999905228617,
+  "latch_half_mm": [
+   0.7004999788478017,
+   3.0499999411404137,
+   7.302499841898681
+  ],
+  "side_clearance_mm": 0.11430017211586119,
+  "vertical_clearance_mm": 0.11629997038393824,
+  "aligned_body_corner_clearance_mm": 0.11430017211586119
+ },
+ "scene": "simulation/isaac/usd/rj45_scene.usd",
+ "authored_port_origin_m": [
+  -0.31,
+  -0.0050735530000000015,
+  0.1
+ ],
+ "authored_port_axes": [
+  [
+   2.220446049250313e-16,
+   0.0,
+   -1.0
+  ],
+  [
+   0.0,
+   1.0,
+   0.0
+  ],
+  [
+   1.0,
+   0.0,
+   2.220446049250313e-16
+  ]
+ ],
+ "tip_in_tool": [
+  [
+   0.9999999999999905,
+   -3.5118510009085064e-11,
+   1.3858460112814688e-07,
+   1.2128929943733269e-08
+  ],
+  [
+   3.511851971225761e-11,
+   1.0,
+   -6.937392945048286e-11,
+   -5.084083327944189e-11
+  ],
+  [
+   -1.3858460112814441e-07,
+   6.937393421289445e-11,
+   0.9999999999999907,
+   0.018480001532383272
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "body_in_tip": [
+  [
+   0.006599999964237213,
+   -5.727413080600362e-32,
+   8.077935669463161e-28,
+   -2.7755575615628914e-17
+  ],
+  [
+   -7.74790929310084e-33,
+   0.011683999560773373,
+   -1.6203343672084595e-21,
+   8.673617379884035e-19
+  ],
+  [
+   -6.785494157963441e-29,
+   3.0533894245486874e-22,
+   0.022479999810457233,
+   -0.011240000000000028
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "latch_in_tip": [
+  [
+   0.0014009999576956034,
+   -2.2458704570587637e-32,
+   4.0389678347315804e-28,
+   -0.004000500000000018
+  ],
+  [
+   -2.563595714810449e-32,
+   0.0060999998822808274,
+   -1.0020775950879825e-21,
+   8.673617379884035e-19
+  ],
+  [
+   -1.1099417140464222e-29,
+   2.3162403511091234e-22,
+   0.014604999683797361,
+   -0.009302500000000102
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "jack_cubes": {
+  "top": {
+   "path": "/World/rj45_fixture/jack/top",
+   "center_m": [
+    -0.3185,
+    -0.0050735530000000015,
+    0.1044163
+   ],
+   "half_m": [
+    0.008500000461935997,
+    0.007956299930810928,
+    0.0010000000474974513
+   ],
+   "axes": [
+    [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.015912599861621857,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0020000000949949026
+    ]
+   ],
+   "collision_api": true,
+   "contact_offset_m": 0.0010000000474974513,
+   "approximation": null,
+   "rest_offset_m": 0.0
+  },
+  "bottom": {
+   "path": "/World/rj45_fixture/jack/bottom",
+   "center_m": [
+    -0.3185,
+    -0.0050735530000000015,
+    0.0942163
+   ],
+   "half_m": [
+    0.008500000461935997,
+    0.007956299930810928,
+    0.0010000000474974513
+   ],
+   "axes": [
+    [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.015912599861621857,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0020000000949949026
+    ]
+   ],
+   "collision_api": true,
+   "contact_offset_m": 0.0010000000474974513,
+   "approximation": null,
+   "rest_offset_m": 0.0
+  },
+  "left": {
+   "path": "/World/rj45_fixture/jack/left",
+   "center_m": [
+    -0.3185,
+    0.001882746999999998,
+    0.0993163
+   ],
+   "half_m": [
+    0.008500000461935997,
+    0.0010000000474974513,
+    0.004100000020116568
+   ],
+   "axes": [
+    [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0020000000949949026,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.008200000040233135
+    ]
+   ],
+   "collision_api": true,
+   "contact_offset_m": 0.0010000000474974513,
+   "approximation": null,
+   "rest_offset_m": 0.0
+  },
+  "right": {
+   "path": "/World/rj45_fixture/jack/right",
+   "center_m": [
+    -0.3185,
+    -0.012029853,
+    0.0993163
+   ],
+   "half_m": [
+    0.008500000461935997,
+    0.0010000000474974513,
+    0.004100000020116568
+   ],
+   "axes": [
+    [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0020000000949949026,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.008200000040233135
+    ]
+   ],
+   "collision_api": true,
+   "contact_offset_m": 0.0010000000474974513,
+   "approximation": null,
+   "rest_offset_m": 0.0
+  },
+  "ledge_left": {
+   "path": "/World/rj45_fixture/jack/ledge_left",
+   "center_m": [
+    -0.3185,
+    -0.0005206030000000014,
+    0.09590000000000001
+   ],
+   "half_m": [
+    0.008500000461935997,
+    0.0014033500337973237,
+    0.0006837000255472958
+   ],
+   "axes": [
+    [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0028067000675946474,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0013674000510945916
+    ]
+   ],
+   "collision_api": true,
+   "contact_offset_m": 0.0010000000474974513,
+   "approximation": null,
+   "rest_offset_m": 0.0
+  },
+  "ledge_right": {
+   "path": "/World/rj45_fixture/jack/ledge_right",
+   "center_m": [
+    -0.3185,
+    -0.009626503000000002,
+    0.09590000000000001
+   ],
+   "half_m": [
+    0.008500000461935997,
+    0.0014033500337973237,
+    0.0006837000255472958
+   ],
+   "axes": [
+    [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0028067000675946474,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0013674000510945916
+    ]
+   ],
+   "collision_api": true,
+   "contact_offset_m": 0.0010000000474974513,
+   "approximation": null,
+   "rest_offset_m": 0.0
+  },
+  "back": {
+   "path": "/World/rj45_fixture/jack/back",
+   "center_m": [
+    -0.326,
+    -0.0050735530000000015,
+    0.0993163
+   ],
+   "half_m": [
+    0.0010000000474974513,
+    0.005956300068646669,
+    0.004100000020116568
+   ],
+   "axes": [
+    [
+     0.0020000000949949026,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.011912600137293339,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.008200000040233135
+    ]
+   ],
+   "collision_api": true,
+   "contact_offset_m": 0.0010000000474974513,
+   "approximation": null,
+   "rest_offset_m": 0.0
+  }
+ },
+ "plug_cubes": {
+  "body": {
+   "path": "/World/rj45_arm/tool0/held_plug/body",
+   "center_m": [
+    -0.27219087207290055,
+    -0.005069889067836394,
+    0.185529330998515
+   ],
+   "half_m": [
+    0.0032999999821186066,
+    0.005841999780386686,
+    0.011239999905228617
+   ],
+   "axes": [
+    [
+     -1.3536828516571346e-12,
+     5.912898037334504e-06,
+     -0.022479996931839136
+    ],
+    [
+     6.850556318544301e-16,
+     0.011683998064609099,
+     1.1376408058486299e-05
+    ],
+    [
+     0.006599999964237213,
+     1.3289607820743615e-28,
+     -4.6107264106523584e-12
+    ]
+   ],
+   "collision_api": true,
+   "contact_offset_m": 0.0010000000474974513,
+   "approximation": null,
+   "rest_offset_m": 0.0
+  },
+  "latch": {
+   "path": "/World/rj45_arm/tool0/held_plug/latch",
+   "center_m": [
+    -0.2741283718239785,
+    -0.005068908561128661,
+    0.18152883099811762
+   ],
+   "half_m": [
+    0.0007004999788478017,
+    0.0030499999411404137,
+    0.007302499841898681
+   ],
+   "axes": [
+    [
+     -2.8734994366384003e-13,
+     3.087014608659536e-06,
+     -0.014604997813591989
+    ],
+    [
+     1.4541862370420705e-16,
+     0.006099999101161156,
+     7.3911226644962625e-06
+    ],
+    [
+     0.0014009999576956034,
+     6.93825823258834e-29,
+     -2.995536402910858e-12
+    ]
+   ],
+   "collision_api": true,
+   "contact_offset_m": 0.0010000000474974513,
+   "approximation": null,
+   "rest_offset_m": 0.0
+  }
+ },
+ "opening_bounds_port_mm": {
+  "up_max": 3.416299952502545,
+  "main_up_min": -3.4162999744526985,
+  "slot_up_min": -4.783699952502553,
+  "lat_max": 5.956299952502548,
+  "lat_min": -5.9562999525025475,
+  "slot_lat_max": 3.1495999662026763,
+  "slot_lat_min": -3.1495999662026763,
+  "source": "USD inner faces of jack collision cubes, expressed in the authored port frame"
+ },
+ "trials": [
+  {
+   "id": 3,
+   "source_id": 0,
+   "jack_shift_mm": [
+    0.0,
+    -1.2775,
+    0.0
+   ],
+   "success": false,
+   "result_reason": "penetration_0.113_mm",
+   "port_origin_mm": [
+    -310.0,
+    -6.351053000000001,
+    100.0
+   ],
+   "first_loaded_step": 7,
+   "tip_mm": [
+    -0.013984011902834492,
+    -0.0016005702068826178,
+    0.002082319304430591
+   ],
+   "tip_world_mm": [
+    -310.0020823193044,
+    -6.3526535702068845,
+    99.98601598809717
+   ],
+   "tilt_deg": 0.04162092410327943,
+   "penetration_mm": 0.0,
+   "overlap": null,
+   "pose_check": {
+    "tip_fk_world_mm": [
+     -310.00222724042476,
+     -6.339129456141215,
+     99.9868433869902
+    ],
+    "tip_meas_world_mm": [
+     -310.0020823193044,
+     -6.3526535702068845,
+     99.98601598809717
+    ],
+    "tip_fk_vs_meas_mm": 0.013550175361247361,
+    "plug_axis_fk_vs_meas_deg": 0.0002908036259569008,
+    "tool_axis_fk_vs_meas_deg": 0.0002908036259569008
+   },
+   "prev_step": 6,
+   "prev_tip_mm": [
+    -0.013352421247253554,
+    0.0012774013897981842,
+    -0.03603001284968599
+   ],
+   "prev_pose_check": {
+    "tip_fk_world_mm": [
+     -309.9640937503083,
+     -6.336260413195062,
+     99.98737888566369
+    ],
+    "tip_meas_world_mm": [
+     -309.96396998715034,
+     -6.349775598610203,
+     99.98664757875275
+    ],
+    "tip_fk_vs_meas_mm": 0.013535522299596932,
+    "plug_axis_fk_vs_meas_deg": 0.00026303850178969096,
+    "tool_axis_fk_vs_meas_deg": 0.0002630343449731387
+   },
+   "plug_rpy_port_deg": {
+    "pitch_deg": -0.023114111358612164,
+    "yaw_deg": 0.034612706324540346,
+    "roll_deg": 0.5840099774381853
+   },
+   "plug_axes_port": [
+    [
+     0.9999479690125996,
+     -0.010192964342605717,
+     0.0004034172623257155
+    ],
+    [
+     0.01019271961811855,
+     0.9999478704028564,
+     0.0006041056024872659
+    ],
+    [
+     -0.0004095538592116707,
+     -0.0005999622512322793,
+     0.9999997361554319
+    ]
+   ],
+   "body_leading": {
+    "min_signed_clearance_mm": 0.04294038719950155,
+    "max_depth_mm": 0.006938731601013159,
+    "min_depth_mm": -0.002774282534977862,
+    "corners": [
+     {
+      "up_mm": -3.2542649963512167,
+      "lat_mm": -5.876931784113285,
+      "depth_mm": 0.006938731601013159,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.0793681683892622,
+      "nearest_lip": "right_lip",
+      "nearest_lip_distance_mm": 0.0793681683892622
+     },
+     {
+      "up_mm": 3.3453915633710194,
+      "lat_mm": -5.809659834998224,
+      "depth_mm": 0.004235676144882149,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.07090838913152542,
+      "nearest_lip": "top_lip",
+      "nearest_lip_distance_mm": 0.07090838913152542
+     },
+     {
+      "up_mm": -3.373359587253197,
+      "lat_mm": 5.806458694469957,
+      "depth_mm": -7.12270788468524e-05,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.04294038719950155,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.04294038719950155
+     },
+     {
+      "up_mm": 3.226296972469039,
+      "lat_mm": 5.873730643585018,
+      "depth_mm": -0.002774282534977862,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.08256930891753012,
+      "nearest_lip": "left_lip",
+      "nearest_lip_distance_mm": 0.08256930891753012
+     }
+    ]
+   },
+   "latch_leading": {
+    "min_signed_clearance_mm": 0.0370651841891414,
+    "max_depth_mm": -1.9941621135933794,
+    "min_depth_mm": -1.9983956681946533,
+    "corners": [
+     {
+      "up_mm": -4.684457687023427,
+      "lat_mm": -3.1005657020887365,
+      "depth_mm": -1.9941621135933794,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.04903426411393985,
+      "nearest_lip": "ledge_right_inner",
+      "nearest_lip_distance_mm": 0.04903426411393985
+     },
+     {
+      "up_mm": -3.283530624738975,
+      "lat_mm": -3.086285702334949,
+      "depth_mm": -1.9947358985327743,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.13276934971372345,
+      "nearest_lip": "ledge_right_inner",
+      "nearest_lip_distance_mm": 0.06331426386772732
+     },
+     {
+      "up_mm": -4.746634768313411,
+      "lat_mm": 2.9991161896556506,
+      "depth_mm": -1.9978218832552583,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.0370651841891414,
+      "nearest_lip": "slot_bottom",
+      "nearest_lip_distance_mm": 0.0370651841891414
+     },
+     {
+      "up_mm": -3.3457077060289606,
+      "lat_mm": 3.013396189409438,
+      "depth_mm": -1.9983956681946533,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.07059226842373789,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.07059226842373789
+     }
+    ]
+   },
+   "prev_body_leading": {
+    "min_signed_clearance_mm": 0.051399825246908115,
+    "max_depth_mm": -0.03559775912348388,
+    "min_depth_mm": -0.03646245611871398,
+    "corners": [
+     {
+      "up_mm": 3.3381953067205954,
+      "lat_mm": -5.8113028308591295,
+      "depth_mm": -0.03559775912348388,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.07810464578194942,
+      "nearest_lip": "top_lip",
+      "nearest_lip_distance_mm": 0.07810464578194942
+     },
+     {
+      "up_mm": -3.261546428426229,
+      "lat_mm": -5.869684785163411,
+      "depth_mm": -0.03592133905150413,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.08661516733913643,
+      "nearest_lip": "right_lip",
+      "nearest_lip_distance_mm": 0.08661516733913643
+     },
+     {
+      "up_mm": 3.234841585941048,
+      "lat_mm": 5.872239587934313,
+      "depth_mm": -0.036138876190638214,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.08406036456823518,
+      "nearest_lip": "left_lip",
+      "nearest_lip_distance_mm": 0.08406036456823518
+     },
+     {
+      "up_mm": -3.3649001492057904,
+      "lat_mm": 5.813857633630031,
+      "depth_mm": -0.03646245611871398,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.051399825246908115,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.051399825246908115
+     }
+    ]
+   },
+   "physx_loaded_contacts": [
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.012163669802248478,
+      0.10341630131006241
+     ],
+     "normal": [
+      0.9708631634712219,
+      -2.8834152544732206e-05,
+      -0.23963439464569092
+     ],
+     "impulse_norm": 0.020284750105375587,
+     "separation_m": 3.564000871847384e-05,
+     "port_mm": [
+      3.416301310062403,
+      -5.812616802248477,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.009314360097050667,
+      0.10341630131006241
+     ],
+     "normal": [
+      0.9708631634712219,
+      -2.8834152544732206e-05,
+      -0.23963439464569092
+     ],
+     "impulse_norm": 0.003816650423921741,
+     "separation_m": 3.577039751689881e-05,
+     "port_mm": [
+      3.416301310062403,
+      -2.963307097050665,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.012163669802248478,
+      0.10341630131006241
+     ],
+     "normal": [
+      0.9708631634712219,
+      -2.8834152544732206e-05,
+      -0.23963439464569092
+     ],
+     "impulse_norm": 0.021569231585874482,
+     "separation_m": -2.0437769308045972e-06,
+     "port_mm": [
+      3.416301310062403,
+      -5.812616802248477,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.009314360097050667,
+      0.10341630131006241
+     ],
+     "normal": [
+      0.9708631634712219,
+      -2.8834152544732206e-05,
+      -0.23963439464569092
+     ],
+     "impulse_norm": 0.004183957631255646,
+     "separation_m": -1.635644707675965e-06,
+     "port_mm": [
+      3.416301310062403,
+      -2.963307097050665,
+      2.384185793236071e-06
+     ]
+    }
+   ],
+   "physx_pairs": [
+    [
+     "/World/rj45_arm/tool0/held_plug/body",
+     "/World/rj45_fixture/jack/top"
+    ]
+   ],
+   "contact_log": {
+    "n_headers": 83,
+    "stored_headers": 12,
+    "n_plug_fixture_points": 272,
+    "max_impulse_norm": 0.023655622894616982,
+    "stored_max_impulse_norm": 0.021569231585874482,
+    "stored_impulse_covers_step_max": false
+   },
+   "body_nose_perimeter": {
+    "label": "COMPUTED nose-rectangle clearance from USD body corners",
+    "nose_depth_span_mm": 0.00971301413599102,
+    "nose_depth_min_mm": -0.002774282534977862,
+    "nose_depth_max_mm": 0.006938731601013159,
+    "min_signed_clearance_mm": 0.04294038719950155,
+    "n_outside": 0,
+    "samples": [
+     {
+      "up_mm": -3.2542649963512167,
+      "lat_mm": -5.876931784113285,
+      "signed_clearance_mm": 0.0793681683892622,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -1.6043508564206577,
+      "lat_mm": -5.86011379683452,
+      "signed_clearance_mm": 0.09618615566802724,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 0.04556328350990135,
+      "lat_mm": -5.843295809555755,
+      "signed_clearance_mm": 0.11300414294679229,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 1.6954774234404608,
+      "lat_mm": -5.826477822276989,
+      "signed_clearance_mm": 0.12982213022555822,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.3453915633710194,
+      "lat_mm": -5.809659834998224,
+      "signed_clearance_mm": 0.07090838913152542,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.3156179156455243,
+      "lat_mm": -2.888812215352414,
+      "signed_clearance_mm": 0.10068203685702048,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.2858442679200293,
+      "lat_mm": 0.032035404293396574,
+      "signed_clearance_mm": 0.13045568458251555,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.256070620194534,
+      "lat_mm": 2.952883023939207,
+      "signed_clearance_mm": 0.16022933230801062,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.226296972469039,
+      "lat_mm": 5.873730643585018,
+      "signed_clearance_mm": 0.08256930891753012,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 1.57638283253848,
+      "lat_mm": 5.856912656306253,
+      "signed_clearance_mm": 0.09938729619629516,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -0.07353130739207892,
+      "lat_mm": 5.840094669027488,
+      "signed_clearance_mm": 0.1162052834750602,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -1.7234454473226384,
+      "lat_mm": 5.823276681748722,
+      "signed_clearance_mm": 0.13302327075382614,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.373359587253197,
+      "lat_mm": 5.806458694469957,
+      "signed_clearance_mm": 0.04294038719950155,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.343585939527702,
+      "lat_mm": 2.885611074824147,
+      "signed_clearance_mm": 0.07271403492499662,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.313812291802207,
+      "lat_mm": -0.03523654482166361,
+      "signed_clearance_mm": 0.10248768265049168,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.2840386440767118,
+      "lat_mm": -2.956084164467474,
+      "signed_clearance_mm": 0.13226133037598675,
+      "inside_opening": true
+     }
+    ]
+   },
+   "latch_crosses_face": false,
+   "latch_depth_range_mm": [
+    -16.603391498542173,
+    -1.9941621135933794
+   ],
+   "body_leading_roll_zero": {
+    "min_signed_clearance_mm": 0.10231624892306979,
+    "max_depth_mm": 0.006942686332777433,
+    "min_depth_mm": -0.002778237266742137,
+    "corners": [
+     {
+      "up_mm": -3.3139837255296287,
+      "lat_mm": -5.84359848041846,
+      "depth_mm": 0.006942686332777433,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.10231624892306979,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.10231624892306979
+     },
+     {
+      "up_mm": 3.2860157016474516,
+      "lat_mm": -5.8436000888823285,
+      "depth_mm": 0.004280132901713537,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.112699863620219,
+      "nearest_lip": "right_lip",
+      "nearest_lip_distance_mm": 0.112699863620219
+     },
+     {
+      "up_mm": -3.3139837255296287,
+      "lat_mm": 5.8403989483540615,
+      "depth_mm": -0.00011568383567824058,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.10231624892306979,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.10231624892306979
+     },
+     {
+      "up_mm": 3.2860157016474516,
+      "lat_mm": 5.840397339890192,
+      "depth_mm": -0.002778237266742137,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.11590261261235657,
+      "nearest_lip": "left_lip",
+      "nearest_lip_distance_mm": 0.11590261261235657
+     }
+    ]
+   },
+   "contact_corner_matches": [
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": -5.812616802248477,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.3453915633710194,
+     "nearest_leading_corner_lat_mm": -5.809659834998224,
+     "corner_distance_mm": 0.07097137332160955
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": -2.963307097050665,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.3453915633710194,
+     "nearest_leading_corner_lat_mm": -5.809659834998224,
+     "corner_distance_mm": 2.847235870277944
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": -5.812616802248477,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.3453915633710194,
+     "nearest_leading_corner_lat_mm": -5.809659834998224,
+     "corner_distance_mm": 0.07097137332160955
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": -2.963307097050665,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.3453915633710194,
+     "nearest_leading_corner_lat_mm": -5.809659834998224,
+     "corner_distance_mm": 2.847235870277944
+    }
+   ],
+   "joint_deg": [
+    0.445989191532135,
+    25.614587783813477,
+    12.0828275680542,
+    -0.738122820854187,
+    -37.723114013671875
+   ]
+  },
+  {
+   "id": 4,
+   "source_id": 0,
+   "jack_shift_mm": [
+    0.0,
+    -2.555,
+    0.0
+   ],
+   "success": false,
+   "result_reason": "success_definition",
+   "port_origin_mm": [
+    -310.0,
+    -7.628553000000001,
+    100.0
+   ],
+   "first_loaded_step": 7,
+   "tip_mm": [
+    0.00814572333170116,
+    0.0009374635469962603,
+    -0.0016149046371816134
+   ],
+   "tip_world_mm": [
+    -309.99838509536283,
+    -7.627615536453005,
+    100.00814572333171
+   ],
+   "tilt_deg": 0.04846453022415582,
+   "penetration_mm": 0.004036068781005858,
+   "overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/top",
+    "overlap_mm": 0.004036068781005858,
+    "cube_axis": 0,
+    "approx_normal_world": [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ]
+   },
+   "pose_check": {
+    "tip_fk_world_mm": [
+     -309.99879633056196,
+     -7.614032659513266,
+     100.00994878905256
+    ],
+    "tip_meas_world_mm": [
+     -309.99838509536283,
+     -7.627615536453005,
+     100.00814572333171
+    ],
+    "tip_fk_vs_meas_mm": 0.013708198508294103,
+    "plug_axis_fk_vs_meas_deg": 0.0005918055678022377,
+    "tool_axis_fk_vs_meas_deg": 0.0005918049519497871
+   },
+   "prev_step": 6,
+   "prev_tip_mm": [
+    0.014542789886606844,
+    0.007022873812883787,
+    -0.028579460576438898
+   ],
+   "prev_pose_check": {
+    "tip_fk_world_mm": [
+     -309.97175155290535,
+     -7.607924550799736,
+     100.01615391113833
+    ],
+    "tip_meas_world_mm": [
+     -309.97142053942355,
+     -7.621530126187118,
+     100.01454278988662
+    ],
+    "tip_fk_vs_meas_mm": 0.013704632911339578,
+    "plug_axis_fk_vs_meas_deg": 0.0005493792932126832,
+    "tool_axis_fk_vs_meas_deg": 0.0005493792932126832
+   },
+   "plug_rpy_port_deg": {
+    "pitch_deg": -0.026860990860028702,
+    "yaw_deg": 0.04033978603314738,
+    "roll_deg": 1.1638068466239246
+   },
+   "plug_axes_port": [
+    [
+     0.9997935964843594,
+     -0.020311195031769785,
+     0.0004688125974865714
+    ],
+    [
+     0.02031086222459995,
+     0.9997934652579321,
+     0.0007040619502895525
+    ],
+    [
+     -0.0004830161109844505,
+     -0.0006943946413510774,
+     0.9999996422556954
+    ]
+   ],
+   "body_leading": {
+    "min_signed_clearance_mm": -0.009822618220372448,
+    "max_depth_mm": 0.0040356070913342874,
+    "min_depth_mm": -0.0072656059084123675,
+    "corners": [
+     {
+      "up_mm": -3.1725151303184513,
+      "lat_mm": -5.906881585966604,
+      "depth_mm": 0.0040356070913342874,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.049418366535943115,
+      "nearest_lip": "right_lip",
+      "nearest_lip_distance_mm": 0.049418366535943115
+     },
+     {
+      "up_mm": 3.4261225707229173,
+      "lat_mm": -5.772829896010618,
+      "depth_mm": 0.0008477007761305946,
+      "inside_opening": false,
+      "signed_clearance_mm": -0.009822618220372448,
+      "nearest_lip": "top_lip",
+      "nearest_lip_distance_mm": 0.009822618220372448
+     },
+     {
+      "up_mm": -3.40983112414843,
+      "lat_mm": 5.774704822971162,
+      "depth_mm": -0.004077699593208675,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.006468850304268692,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.006468850304268692
+     },
+     {
+      "up_mm": 3.1888065768929383,
+      "lat_mm": 5.908756512927148,
+      "depth_mm": -0.0072656059084123675,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.04754343957540019,
+      "nearest_lip": "left_lip",
+      "nearest_lip_distance_mm": 0.04754343957540019
+     }
+    ]
+   },
+   "latch_leading": {
+    "min_signed_clearance_mm": 0.004277932660293082,
+    "max_depth_mm": -1.9972257849071315,
+    "min_depth_mm": -2.0021382976886946,
+    "corners": [
+     {
+      "up_mm": -4.6308724342111605,
+      "lat_mm": -3.1453220335423833,
+      "depth_mm": -1.9972257849071315,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.004277932660293082,
+      "nearest_lip": "ledge_right_inner",
+      "nearest_lip_distance_mm": 0.004277932660293082
+     },
+     {
+      "up_mm": -3.230161647832241,
+      "lat_mm": -3.116866516424958,
+      "depth_mm": -1.9979024904582263,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.18613832662045748,
+      "nearest_lip": "ledge_right_inner",
+      "nearest_lip_distance_mm": 0.032733449777718526
+     },
+     {
+      "up_mm": -4.754770721513936,
+      "lat_mm": 2.953417986836143,
+      "depth_mm": -2.0014615921376553,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.02892923098861644,
+      "nearest_lip": "slot_bottom",
+      "nearest_lip_distance_mm": 0.02892923098861644
+     },
+     {
+      "up_mm": -3.3540599351350173,
+      "lat_mm": 2.9818735039535684,
+      "depth_mm": -2.0021382976886946,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.062240039317681184,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.062240039317681184
+     }
+    ]
+   },
+   "prev_body_leading": {
+    "min_signed_clearance_mm": -0.007306808611178717,
+    "max_depth_mm": -0.02800376875294956,
+    "min_depth_mm": -0.02915534194275411,
+    "corners": [
+     {
+      "up_mm": -3.175230651811703,
+      "lat_mm": -5.895883730160804,
+      "depth_mm": -0.02800376875294956,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.060416222341743264,
+      "nearest_lip": "right_lip",
+      "nearest_lip_distance_mm": 0.060416222341743264
+     },
+     {
+      "up_mm": 3.4236067611137235,
+      "lat_mm": -5.772012002711846,
+      "depth_mm": -0.028351397595160272,
+      "inside_opening": false,
+      "signed_clearance_mm": -0.007306808611178717,
+      "nearest_lip": "top_lip",
+      "nearest_lip_distance_mm": 0.007306808611178717
+     },
+     {
+      "up_mm": -3.3945211813503073,
+      "lat_mm": 5.786057750324388,
+      "depth_mm": -0.028807713100487884,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.02177879310239117,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.02177879310239117
+     },
+     {
+      "up_mm": 3.204316231575119,
+      "lat_mm": 5.909929477773346,
+      "depth_mm": -0.02915534194275411,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.046370474729202193,
+      "nearest_lip": "left_lip",
+      "nearest_lip_distance_mm": 0.046370474729202193
+     }
+    ]
+   },
+   "physx_loaded_contacts": [
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.01340114139020443,
+      0.10342395305633545
+     ],
+     "normal": [
+      1.0,
+      -6.978370220167562e-05,
+      -5.1661623729160056e-05
+     ],
+     "impulse_norm": 0.016532285201280524,
+     "separation_m": 2.836191197275184e-05,
+     "port_mm": [
+      3.423953056335444,
+      -5.772588390204429,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.01340138167142868,
+      0.10341630131006241
+     ],
+     "normal": [
+      1.0,
+      -6.978370220167562e-05,
+      -5.1661623729160056e-05
+     ],
+     "impulse_norm": 0.00686674381400625,
+     "separation_m": 2.8361528165987693e-05,
+     "port_mm": [
+      3.416301310062403,
+      -5.772828671428679,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.01299390010535717,
+      0.10341630131006241
+     ],
+     "normal": [
+      1.0,
+      -6.978370220167562e-05,
+      -5.1661623729160056e-05
+     ],
+     "impulse_norm": 0.002344590620593417,
+     "separation_m": 2.8389964427333325e-05,
+     "port_mm": [
+      3.416301310062403,
+      -5.365347105357169,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.01340114139020443,
+      0.10342395305633545
+     ],
+     "normal": [
+      1.0,
+      -6.978370220167562e-05,
+      -5.1661623729160056e-05
+     ],
+     "impulse_norm": 0.01744885376712381,
+     "separation_m": -2.385103812230227e-07,
+     "port_mm": [
+      3.423953056335444,
+      -5.772588390204429,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.01340138167142868,
+      0.10341630131006241
+     ],
+     "normal": [
+      1.0,
+      -6.978370220167562e-05,
+      -5.1661623729160056e-05
+     ],
+     "impulse_norm": 0.007239812546690655,
+     "separation_m": -2.394415332673816e-07,
+     "port_mm": [
+      3.416301310062403,
+      -5.772828671428679,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.01299390010535717,
+      0.10341630131006241
+     ],
+     "normal": [
+      1.0,
+      -6.978370220167562e-05,
+      -5.1661623729160056e-05
+     ],
+     "impulse_norm": 0.0025296800399556576,
+     "separation_m": -1.649297161065988e-07,
+     "port_mm": [
+      3.416301310062403,
+      -5.365347105357169,
+      2.384185793236071e-06
+     ]
+    }
+   ],
+   "physx_pairs": [
+    [
+     "/World/rj45_arm/tool0/held_plug/body",
+     "/World/rj45_fixture/jack/top"
+    ]
+   ],
+   "contact_log": {
+    "n_headers": 93,
+    "stored_headers": 12,
+    "n_plug_fixture_points": 214,
+    "max_impulse_norm": 0.018044168197578012,
+    "stored_max_impulse_norm": 0.01744885376712381,
+    "stored_impulse_covers_step_max": false
+   },
+   "body_nose_perimeter": {
+    "label": "COMPUTED nose-rectangle clearance from USD body corners",
+    "nose_depth_span_mm": 0.011301212999746655,
+    "nose_depth_min_mm": -0.0072656059084123675,
+    "nose_depth_max_mm": 0.0040356070913342874,
+    "min_signed_clearance_mm": -0.009822618220372448,
+    "n_outside": 1,
+    "samples": [
+     {
+      "up_mm": -3.1725151303184513,
+      "lat_mm": -5.906881585966604,
+      "signed_clearance_mm": 0.049418366535943115,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -1.522855705058109,
+      "lat_mm": -5.873368663477608,
+      "signed_clearance_mm": 0.0829312890249394,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 0.12680372020223318,
+      "lat_mm": -5.839855740988611,
+      "signed_clearance_mm": 0.11644421151393658,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 1.7764631454625754,
+      "lat_mm": -5.806342818499615,
+      "signed_clearance_mm": 0.14995713400293287,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.4261225707229173,
+      "lat_mm": -5.772829896010618,
+      "signed_clearance_mm": -0.009822618220372448,
+      "inside_opening": false
+     },
+     {
+      "up_mm": 3.3667935722654225,
+      "lat_mm": -2.8524332937761767,
+      "signed_clearance_mm": 0.04950638023712228,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.307464573807928,
+      "lat_mm": 0.06796330845826493,
+      "signed_clearance_mm": 0.10883537869461701,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.248135575350433,
+      "lat_mm": 2.988359910692706,
+      "signed_clearance_mm": 0.16816437715211174,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.1888065768929383,
+      "lat_mm": 5.908756512927148,
+      "signed_clearance_mm": 0.04754343957540019,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 1.5391471516325963,
+      "lat_mm": 5.875243590438152,
+      "signed_clearance_mm": 0.08105636206439648,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -0.11051227362774574,
+      "lat_mm": 5.841730667949156,
+      "signed_clearance_mm": 0.11456928455339277,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -1.7601716988880876,
+      "lat_mm": 5.8082177454601585,
+      "signed_clearance_mm": 0.14808220704238995,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.40983112414843,
+      "lat_mm": 5.774704822971162,
+      "signed_clearance_mm": 0.006468850304268692,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.350502125690935,
+      "lat_mm": 2.8543082207367205,
+      "signed_clearance_mm": 0.06579784876176342,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.2911731272334404,
+      "lat_mm": -0.06608838149772112,
+      "signed_clearance_mm": 0.12512684721925815,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.231844128775946,
+      "lat_mm": -2.9864849837321623,
+      "signed_clearance_mm": 0.18445584567675244,
+      "inside_opening": true
+     }
+    ]
+   },
+   "latch_crosses_face": false,
+   "latch_depth_range_mm": [
+    -16.607132756630616,
+    -1.9972257849071315
+   ],
+   "body_leading_roll_zero": {
+    "min_signed_clearance_mm": 0.10815460974237912,
+    "max_depth_mm": 0.004045211982327925,
+    "min_depth_mm": -0.007275210799406005,
+    "corners": [
+     {
+      "up_mm": -3.2918538961856787,
+      "lat_mm": -5.841059779715453,
+      "depth_mm": 0.004045211982327925,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.11524017278709486,
+      "nearest_lip": "right_lip",
+      "nearest_lip_distance_mm": 0.11524017278709486
+     },
+     {
+      "up_mm": 3.3081453427601657,
+      "lat_mm": -5.841061958198218,
+      "depth_mm": 0.0009510496225558347,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.10815460974237912,
+      "nearest_lip": "top_lip",
+      "nearest_lip_distance_mm": 0.10815460974237912
+     },
+     {
+      "up_mm": -3.2918538961856787,
+      "lat_mm": 5.842936885158764,
+      "depth_mm": -0.004181048439633915,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.11336306734378443,
+      "nearest_lip": "left_lip",
+      "nearest_lip_distance_mm": 0.11336306734378443
+     },
+     {
+      "up_mm": 3.3081453427601657,
+      "lat_mm": 5.842934706675998,
+      "depth_mm": -0.007275210799406005,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.10815460974237912,
+      "nearest_lip": "top_lip",
+      "nearest_lip_distance_mm": 0.10815460974237912
+     }
+    ]
+   },
+   "contact_corner_matches": [
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.423953056335444,
+     "contact_lat_mm": -5.772588390204429,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.4261225707229173,
+     "nearest_leading_corner_lat_mm": -5.772829896010618,
+     "corner_distance_mm": 0.0021829149621268615
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": -5.772828671428679,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.4261225707229173,
+     "nearest_leading_corner_lat_mm": -5.772829896010618,
+     "corner_distance_mm": 0.009821260736858767
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": -5.365347105357169,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.4261225707229173,
+     "nearest_leading_corner_lat_mm": -5.772829896010618,
+     "corner_distance_mm": 0.40760113081256844
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.423953056335444,
+     "contact_lat_mm": -5.772588390204429,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.4261225707229173,
+     "nearest_leading_corner_lat_mm": -5.772829896010618,
+     "corner_distance_mm": 0.0021829149621268615
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": -5.772828671428679,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.4261225707229173,
+     "nearest_leading_corner_lat_mm": -5.772829896010618,
+     "corner_distance_mm": 0.009821260736858767
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": -5.365347105357169,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.4261225707229173,
+     "nearest_leading_corner_lat_mm": -5.772829896010618,
+     "corner_distance_mm": 0.40760113081256844
+    }
+   ],
+   "joint_deg": [
+    0.8868484497070312,
+    25.63031768798828,
+    12.006885528564453,
+    -1.4697483777999878,
+    -37.673770904541016
+   ]
+  },
+  {
+   "id": 9,
+   "source_id": 1,
+   "jack_shift_mm": [
+    0.0,
+    1.657,
+    0.0
+   ],
+   "success": true,
+   "result_reason": null,
+   "port_origin_mm": [
+    -310.0,
+    -3.4165530000000013,
+    100.0
+   ],
+   "first_loaded_step": 7,
+   "tip_mm": [
+    0.02994368140596393,
+    -0.012807673507586603,
+    0.009491390037252856
+   ],
+   "tip_world_mm": [
+    -310.0094913900372,
+    -3.429360673507588,
+    100.02994368140597
+   ],
+   "tilt_deg": 0.07675345229513793,
+   "penetration_mm": 0.0,
+   "overlap": null,
+   "pose_check": {
+    "tip_fk_world_mm": [
+     -310.0091130512129,
+     -3.4159270654051697,
+     100.02886921250253
+    ],
+    "tip_meas_world_mm": [
+     -310.0094913900372,
+     -3.429360673507588,
+     100.02994368140597
+    ],
+    "tip_fk_vs_meas_mm": 0.01348181925185885,
+    "plug_axis_fk_vs_meas_deg": 0.00030256008263031855,
+    "tool_axis_fk_vs_meas_deg": 0.00030256128723071005
+   },
+   "prev_step": 6,
+   "prev_tip_mm": [
+    0.01213450201660582,
+    -0.0038750667663970707,
+    -0.02816217334200566
+   ],
+   "prev_pose_check": {
+    "tip_fk_world_mm": [
+     -309.97140483226474,
+     -3.4070103517657317,
+     100.01078365402029
+    ],
+    "tip_meas_world_mm": [
+     -309.971837826658,
+     -3.4204280667663984,
+     100.01213450201661
+    ],
+    "tip_fk_vs_meas_mm": 0.013492492367715216,
+    "plug_axis_fk_vs_meas_deg": 0.000402657248049984,
+    "tool_axis_fk_vs_meas_deg": 0.000402657248049984
+   },
+   "plug_rpy_port_deg": {
+    "pitch_deg": -0.036001017927264414,
+    "yaw_deg": 0.06778658839474401,
+    "roll_deg": -0.6293617718944069
+   },
+   "plug_axes_port": [
+    [
+     0.9999394824118482,
+     0.010983474314972045,
+     0.0006283358158067379
+    ],
+    [
+     -0.010984212134787131,
+     0.9999389718184657,
+     0.0011830986466332782
+    ],
+    [
+     -0.0006153029360171315,
+     -0.001189928822249344,
+     0.9999991027354449
+    ]
+   ],
+   "body_leading": {
+    "min_signed_clearance_mm": 0.022390542541409708,
+    "max_depth_mm": 0.01847335886201377,
+    "min_depth_mm": 0.000509231669777098,
+    "corners": [
+     {
+      "up_mm": -3.334022047268348,
+      "lat_mm": -5.81820302753489,
+      "depth_mm": 0.01847335886201377,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.08227792718435056,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.08227792718435056
+     },
+     {
+      "up_mm": 3.265578500889238,
+      "lat_mm": -5.89069882723166,
+      "depth_mm": 0.01441235950633352,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.0656011252708879,
+      "nearest_lip": "right_lip",
+      "nearest_lip_distance_mm": 0.0656011252708879
+     },
+     {
+      "up_mm": -3.205691138196451,
+      "lat_mm": 5.865083479992241,
+      "depth_mm": 0.00457023102551286,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.09121647251030751,
+      "nearest_lip": "left_lip",
+      "nearest_lip_distance_mm": 0.09121647251030751
+     },
+     {
+      "up_mm": 3.393909409961135,
+      "lat_mm": 5.792587680295471,
+      "depth_mm": 0.000509231669777098,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.022390542541409708,
+      "nearest_lip": "top_lip",
+      "nearest_lip_distance_mm": 0.022390542541409708
+     }
+    ]
+   },
+   "latch_leading": {
+    "min_signed_clearance_mm": 0.06332325098695746,
+    "max_depth_mm": -1.9839851516079152,
+    "min_depth_mm": -1.9921057566708598,
+    "corners": [
+     {
+      "up_mm": -4.705528072006373,
+      "lat_mm": -3.013350895164933,
+      "depth_mm": -1.9839851516079152,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.07817188049618018,
+      "nearest_lip": "slot_bottom",
+      "nearest_lip_distance_mm": 0.07817188049618018
+     },
+     {
+      "up_mm": -3.3046128994492077,
+      "lat_mm": -3.0287397759010903,
+      "depth_mm": -1.9848471909952323,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.11168707500349084,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.11168707500349084
+     },
+     {
+      "up_mm": -4.6385288799780096,
+      "lat_mm": 3.086276715215719,
+      "depth_mm": -1.9912437172835427,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.06332325098695746,
+      "nearest_lip": "ledge_left_inner",
+      "nearest_lip_distance_mm": 0.06332325098695746
+     },
+     {
+      "up_mm": -3.237613707420844,
+      "lat_mm": 3.0708878344795623,
+      "depth_mm": -1.9921057566708598,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.1786862670318543,
+      "nearest_lip": "ledge_left_inner",
+      "nearest_lip_distance_mm": 0.07871213172311409
+     }
+    ]
+   },
+   "prev_body_leading": {
+    "min_signed_clearance_mm": 0.023213478318446334,
+    "max_depth_mm": -0.02800120331320004,
+    "min_depth_mm": -0.028323332913637148,
+    "corners": [
+     {
+      "up_mm": -3.206274799954209,
+      "lat_mm": 5.883467530288539,
+      "depth_mm": -0.02800120331320004,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.07283242221400954,
+      "nearest_lip": "left_lip",
+      "nearest_lip_distance_mm": 0.07283242221400954
+     },
+     {
+      "up_mm": -3.368817470158464,
+      "lat_mm": -5.799401364502239,
+      "depth_mm": -0.028061580326200403,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.047482504294234396,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.047482504294234396
+     },
+     {
+      "up_mm": 3.3930864741840985,
+      "lat_mm": 5.791651230970531,
+      "depth_mm": -0.02826295590058128,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.023213478318446334,
+      "nearest_lip": "top_lip",
+      "nearest_lip_distance_mm": 0.023213478318446334
+     },
+     {
+      "up_mm": 3.2305438039798435,
+      "lat_mm": -5.891217663820246,
+      "depth_mm": -0.028323332913637148,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.06508228868230148,
+      "nearest_lip": "right_lip",
+      "nearest_lip_distance_mm": 0.06508228868230148
+     }
+    ]
+   },
+   "physx_loaded_contacts": [
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      0.0023772448766976595,
+      0.10342004150152206
+     ],
+     "normal": [
+      1.0,
+      8.290827580026416e-09,
+      -9.941627649823204e-05
+     ],
+     "impulse_norm": 0.015927197490365374,
+     "separation_m": 2.827666867233347e-05,
+     "port_mm": [
+      3.420041501522059,
+      5.793797876697661,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      0.0021081354934722185,
+      0.10341630131006241
+     ],
+     "normal": [
+      1.0,
+      8.290827580026416e-09,
+      -9.941627649823204e-05
+     ],
+     "impulse_norm": 0.006999746930917879,
+     "separation_m": 2.8277599994908087e-05,
+     "port_mm": [
+      3.416301310062403,
+      5.52468849347222,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      0.002377778524532914,
+      0.10341630131006241
+     ],
+     "normal": [
+      1.0,
+      8.290827580026416e-09,
+      -9.941627649823204e-05
+     ],
+     "impulse_norm": 0.0025377790569011127,
+     "separation_m": 2.8275737349758856e-05,
+     "port_mm": [
+      3.416301310062403,
+      5.7943315245329154,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      0.0023772448766976595,
+      0.10342004150152206
+     ],
+     "normal": [
+      1.0,
+      8.290827580026416e-09,
+      -9.941627649823204e-05
+     ],
+     "impulse_norm": 0.01668891318939157,
+     "separation_m": -2.1554564000325627e-07,
+     "port_mm": [
+      3.420041501522059,
+      5.793797876697661,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      0.0021081354934722185,
+      0.10341630131006241
+     ],
+     "normal": [
+      1.0,
+      8.290827580026416e-09,
+      -9.941627649823204e-05
+     ],
+     "impulse_norm": 0.007449509612776992,
+     "separation_m": -2.7609664243755105e-07,
+     "port_mm": [
+      3.416301310062403,
+      5.52468849347222,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      0.002377778524532914,
+      0.10341630131006241
+     ],
+     "normal": [
+      1.0,
+      8.290827580026416e-09,
+      -9.941627649823204e-05
+     ],
+     "impulse_norm": 0.0025745816656027767,
+     "separation_m": -2.1554561158154684e-07,
+     "port_mm": [
+      3.416301310062403,
+      5.7943315245329154,
+      2.384185793236071e-06
+     ]
+    }
+   ],
+   "physx_pairs": [
+    [
+     "/World/rj45_arm/tool0/held_plug/body",
+     "/World/rj45_fixture/jack/top"
+    ]
+   ],
+   "contact_log": {
+    "n_headers": 95,
+    "stored_headers": 12,
+    "n_plug_fixture_points": 282,
+    "max_impulse_norm": 0.01669244290196681,
+    "stored_max_impulse_norm": 0.01668891318939157,
+    "stored_impulse_covers_step_max": false
+   },
+   "body_nose_perimeter": {
+    "label": "COMPUTED nose-rectangle clearance from USD body corners",
+    "nose_depth_span_mm": 0.017964127192236674,
+    "nose_depth_min_mm": 0.000509231669777098,
+    "nose_depth_max_mm": 0.01847335886201377,
+    "min_signed_clearance_mm": 0.022390542541409708,
+    "n_outside": 0,
+    "samples": [
+     {
+      "up_mm": -3.334022047268348,
+      "lat_mm": -5.81820302753489,
+      "signed_clearance_mm": 0.08227792718435056,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -1.6841219102289515,
+      "lat_mm": -5.836326977459082,
+      "signed_clearance_mm": 0.11997297504346527,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -0.034221773189555105,
+      "lat_mm": -5.854450927383275,
+      "signed_clearance_mm": 0.10184902511927252,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 1.6156783638498413,
+      "lat_mm": -5.872574877307468,
+      "signed_clearance_mm": 0.08372507519507977,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.265578500889238,
+      "lat_mm": -5.89069882723166,
+      "signed_clearance_mm": 0.0656011252708879,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.2976612281572124,
+      "lat_mm": -2.969877200349877,
+      "signed_clearance_mm": 0.1186387243453324,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.3297439554251866,
+      "lat_mm": -0.049055573468094416,
+      "signed_clearance_mm": 0.08655599707735817,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.361826682693161,
+      "lat_mm": 2.8717660534136886,
+      "signed_clearance_mm": 0.05447326980938394,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.393909409961135,
+      "lat_mm": 5.792587680295471,
+      "signed_clearance_mm": 0.022390542541409708,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 1.7440092729217387,
+      "lat_mm": 5.8107116302196635,
+      "signed_clearance_mm": 0.14558832228288487,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 0.09410913588234227,
+      "lat_mm": 5.828835580143856,
+      "signed_clearance_mm": 0.12746437235869212,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -1.5557910011570542,
+      "lat_mm": 5.846959530068048,
+      "signed_clearance_mm": 0.10934042243450026,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.205691138196451,
+      "lat_mm": 5.865083479992241,
+      "signed_clearance_mm": 0.09121647251030751,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.2377738654644252,
+      "lat_mm": 2.944261853110458,
+      "signed_clearance_mm": 0.17852610898827326,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.2698565927323995,
+      "lat_mm": 0.02344022622867481,
+      "signed_clearance_mm": 0.14644338172029903,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.3019393200003737,
+      "lat_mm": -2.897381400653109,
+      "signed_clearance_mm": 0.1143606544523248,
+      "inside_opening": true
+     }
+    ]
+   },
+   "latch_crosses_face": false,
+   "latch_depth_range_mm": [
+    -16.597092335919662,
+    -1.9839851516079152
+   ],
+   "body_leading_roll_zero": {
+    "min_signed_clearance_mm": 0.08635694046733677,
+    "max_depth_mm": 0.018476465393878868,
+    "min_depth_mm": 0.0005061251379675124,
+    "corners": [
+     {
+      "up_mm": -3.270055649342421,
+      "lat_mm": -5.8548009122491464,
+      "depth_mm": 0.018476465393878868,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.10149904025340106,
+      "nearest_lip": "right_lip",
+      "nearest_lip_distance_mm": 0.10149904025340106
+     },
+     {
+      "up_mm": 3.329943012035208,
+      "lat_mm": -5.854805818579558,
+      "depth_mm": 0.014329451934359156,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.08635694046733677,
+      "nearest_lip": "top_lip",
+      "nearest_lip_distance_mm": 0.08635694046733677
+     },
+     {
+      "up_mm": -3.270055649342421,
+      "lat_mm": 5.829190471340138,
+      "depth_mm": 0.004653138597487223,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.12710948116241028,
+      "nearest_lip": "left_lip",
+      "nearest_lip_distance_mm": 0.12710948116241028
+     },
+     {
+      "up_mm": 3.329943012035208,
+      "lat_mm": 5.829185565009725,
+      "depth_mm": 0.0005061251379675124,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.08635694046733677,
+      "nearest_lip": "top_lip",
+      "nearest_lip_distance_mm": 0.08635694046733677
+     }
+    ]
+   },
+   "contact_corner_matches": [
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.420041501522059,
+     "contact_lat_mm": 5.793797876697661,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.393909409961135,
+     "nearest_leading_corner_lat_mm": 5.792587680295471,
+     "corner_distance_mm": 0.026160099095385272
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": 5.52468849347222,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.393909409961135,
+     "nearest_leading_corner_lat_mm": 5.792587680295471,
+     "corner_distance_mm": 0.26883335263821767
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": 5.7943315245329154,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.393909409961135,
+     "nearest_leading_corner_lat_mm": 5.792587680295471,
+     "corner_distance_mm": 0.02245970130855786
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.420041501522059,
+     "contact_lat_mm": 5.793797876697661,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.393909409961135,
+     "nearest_leading_corner_lat_mm": 5.792587680295471,
+     "corner_distance_mm": 0.026160099095385272
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": 5.52468849347222,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.393909409961135,
+     "nearest_leading_corner_lat_mm": 5.792587680295471,
+     "corner_distance_mm": 0.26883335263821767
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": 5.7943315245329154,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.393909409961135,
+     "nearest_leading_corner_lat_mm": 5.792587680295471,
+     "corner_distance_mm": 0.02245970130855786
+    }
+   ],
+   "joint_deg": [
+    -0.5274060964584351,
+    25.58108139038086,
+    12.221918106079102,
+    0.7964791655540466,
+    -37.841373443603516
+   ]
+  },
+  {
+   "id": 10,
+   "source_id": 1,
+   "jack_shift_mm": [
+    0.0,
+    3.314,
+    0.0
+   ],
+   "success": false,
+   "result_reason": "penetration_0.118_mm",
+   "port_origin_mm": [
+    -310.0,
+    -1.7595530000000015,
+    100.0
+   ],
+   "first_loaded_step": 7,
+   "tip_mm": [
+    0.0579629830664008,
+    -0.014169182608251727,
+    0.0072001708789071195
+   ],
+   "tip_world_mm": [
+    -310.0072001708789,
+    -1.7737221826082532,
+    100.0579629830664
+   ],
+   "tilt_deg": 0.06801498604259097,
+   "penetration_mm": 0.015087409064513843,
+   "overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/top",
+    "overlap_mm": 0.015087409064513843,
+    "cube_axis": 0,
+    "approx_normal_world": [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ]
+   },
+   "pose_check": {
+    "tip_fk_world_mm": [
+     -310.00646654804393,
+     -1.76031549467863,
+     100.05570524401215
+    ],
+    "tip_meas_world_mm": [
+     -310.0072001708789,
+     -1.7737221826082532,
+     100.0579629830664
+    ],
+    "tip_fk_vs_meas_mm": 0.013615244006017643,
+    "plug_axis_fk_vs_meas_deg": 0.0006914570393682194,
+    "tool_axis_fk_vs_meas_deg": 0.0006914575664647126
+   },
+   "prev_step": 6,
+   "prev_tip_mm": [
+    0.04730581196540906,
+    -0.006335249861834889,
+    -0.023960374741782697
+   ],
+   "prev_pose_check": {
+    "tip_fk_world_mm": [
+     -309.97528479082644,
+     -1.7525005178011899,
+     100.04478297953541
+    ],
+    "tip_meas_world_mm": [
+     -309.97603962525824,
+     -1.7658882498618362,
+     100.04730581196542
+    ],
+    "tip_fk_vs_meas_mm": 0.013644259899934778,
+    "plug_axis_fk_vs_meas_deg": 0.0007773514106720659,
+    "tool_axis_fk_vs_meas_deg": 0.0007773514106720659
+   },
+   "plug_rpy_port_deg": {
+    "pitch_deg": -0.04269277248106583,
+    "yaw_deg": 0.0529468373032942,
+    "roll_deg": -1.3934886994194127
+   },
+   "plug_axes_port": [
+    [
+     0.999703999007197,
+     0.024317877203884276,
+     0.0007451290594947656
+    ],
+    [
+     -0.02431856193909184,
+     0.9997038329382023,
+     0.0009240962514002558
+    ],
+    [
+     -0.0007224363176444338,
+     -0.0009419431851783364,
+     0.9999992954141533
+    ]
+   ],
+   "body_leading": {
+    "min_signed_clearance_mm": -0.08275124262542732,
+    "max_depth_mm": 0.01508694782381617,
+    "min_depth_mm": -0.0006867956087167617,
+    "corners": [
+     {
+      "up_mm": -3.3831252291364464,
+      "lat_mm": -5.77418750120838,
+      "depth_mm": 0.01508694782381617,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.033174745316252086,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.033174745316252086
+     },
+     {
+      "up_mm": 3.2149211285588537,
+      "lat_mm": -5.934690009136688,
+      "depth_mm": 0.010318868153170338,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.021609943365859863,
+      "nearest_lip": "right_lip",
+      "nearest_lip_distance_mm": 0.021609943365859863
+     },
+     {
+      "up_mm": -3.098995162567328,
+      "lat_mm": 5.906351643745032,
+      "depth_mm": 0.00408128406192907,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.0499483087575161,
+      "nearest_lip": "left_lip",
+      "nearest_lip_distance_mm": 0.0499483087575161
+     },
+     {
+      "up_mm": 3.499051195127972,
+      "lat_mm": 5.745849135816725,
+      "depth_mm": -0.0006867956087167617,
+      "inside_opening": false,
+      "signed_clearance_mm": -0.08275124262542732,
+      "nearest_lip": "top_lip",
+      "nearest_lip_distance_mm": 0.08275124262542732
+     }
+    ]
+   },
+   "latch_leading": {
+    "min_signed_clearance_mm": 0.0021991506791856352,
+    "max_depth_mm": -1.9865294782773777,
+    "min_depth_mm": -1.9932874648465613,
+    "corners": [
+     {
+      "up_mm": -4.717305277397817,
+      "lat_mm": -2.9507924477152354,
+      "depth_mm": -1.9865294782773777,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.06639467510473551,
+      "nearest_lip": "slot_bottom",
+      "nearest_lip_distance_mm": 0.06639467510473551
+     },
+     {
+      "up_mm": -3.3167200170806095,
+      "lat_mm": -2.984862751963121,
+      "depth_mm": -1.9875416115278663,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.09957995737208902,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.09957995737208902
+     },
+     {
+      "up_mm": -4.568966229316809,
+      "lat_mm": 3.1474008155234907,
+      "depth_mm": -1.9922753315960726,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.0021991506791856352,
+      "nearest_lip": "ledge_left_inner",
+      "nearest_lip_distance_mm": 0.0021991506791856352
+     },
+     {
+      "up_mm": -3.168380968999601,
+      "lat_mm": 3.1133305112756053,
+      "depth_mm": -1.9932874648465613,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.24791900545309753,
+      "nearest_lip": "ledge_left_inner",
+      "nearest_lip_distance_mm": 0.03626945492707101
+     }
+    ]
+   },
+   "prev_body_leading": {
+    "min_signed_clearance_mm": -0.08574668437169786,
+    "max_depth_mm": -0.02318959775343756,
+    "min_depth_mm": -0.02473134127295369,
+    "corners": [
+     {
+      "up_mm": -3.095602212295101,
+      "lat_mm": 5.921656810942804,
+      "depth_mm": -0.02318959775343756,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.03464314155974435,
+      "nearest_lip": "left_lip",
+      "nearest_lip_distance_mm": 0.03464314155974435
+     },
+     {
+      "up_mm": -3.4074350129795485,
+      "lat_mm": -5.758180771885523,
+      "depth_mm": -0.023471236882178427,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.008864961473149968,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.008864961473149968
+     },
+     {
+      "up_mm": 3.5020466368742427,
+      "lat_mm": 5.74551027216739,
+      "depth_mm": -0.024449702144212822,
+      "inside_opening": false,
+      "signed_clearance_mm": -0.08574668437169786,
+      "nearest_lip": "top_lip",
+      "nearest_lip_distance_mm": 0.08574668437169786
+     },
+     {
+      "up_mm": 3.190213836189809,
+      "lat_mm": -5.934327310660937,
+      "depth_mm": -0.02473134127295369,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.02197264184161085,
+      "nearest_lip": "right_lip",
+      "nearest_lip_distance_mm": 0.02197264184161085
+     }
+    ]
+   },
+   "physx_loaded_contacts": [
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      0.003986532799899578,
+      0.10350239276885986
+     ],
+     "normal": [
+      1.0,
+      2.919296639447566e-05,
+      -0.00019050133414566517
+     ],
+     "impulse_norm": 0.011375485199353122,
+     "separation_m": 2.446112921461463e-05,
+     "port_mm": [
+      3.502392768859858,
+      5.746085799899579,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      0.0007610624888911843,
+      0.10341630131006241
+     ],
+     "normal": [
+      1.0,
+      2.919296639447566e-05,
+      -0.00019050133414566517
+     ],
+     "impulse_norm": 0.008196466754605664,
+     "separation_m": 2.453889283060562e-05,
+     "port_mm": [
+      3.416301310062403,
+      2.5206154888911856,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      0.003992568235844374,
+      0.10341630131006241
+     ],
+     "normal": [
+      1.0,
+      2.919296639447566e-05,
+      -0.00019050133414566517
+     ],
+     "impulse_norm": 0.0005069497950459645,
+     "separation_m": 2.4444547307211906e-05,
+     "port_mm": [
+      3.416301310062403,
+      5.752121235844375,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/ledge_right",
+     "position_m": [
+      -0.3100000023841858,
+      -0.007517735939472914,
+      0.09658370167016983
+     ],
+     "normal": [
+      0.9355056285858154,
+      -9.274553121940698e-06,
+      0.35331177711486816
+     ],
+     "impulse_norm": 0.0055818096671882735,
+     "separation_m": 2.510424383217469e-05,
+     "port_mm": [
+      -3.416298329830175,
+      -5.7581829394729125,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      0.003986532799899578,
+      0.10350239276885986
+     ],
+     "normal": [
+      1.0,
+      2.919296639447566e-05,
+      -0.00019050133414566517
+     ],
+     "impulse_norm": 0.015409726004381832,
+     "separation_m": -2.2494860729693755e-07,
+     "port_mm": [
+      3.502392768859858,
+      5.746085799899579,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      0.0007610624888911843,
+      0.10341630131006241
+     ],
+     "normal": [
+      1.0,
+      2.919296639447566e-05,
+      -0.00019050133414566517
+     ],
+     "impulse_norm": 0.011623868934615917,
+     "separation_m": -7.728494324510393e-07,
+     "port_mm": [
+      3.416301310062403,
+      2.5206154888911856,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      0.003992568235844374,
+      0.10341630131006241
+     ],
+     "normal": [
+      1.0,
+      2.919296639447566e-05,
+      -0.00019050133414566517
+     ],
+     "impulse_norm": 7.818084995635173e-05,
+     "separation_m": -2.3705642604454624e-07,
+     "port_mm": [
+      3.416301310062403,
+      5.752121235844375,
+      2.384185793236071e-06
+     ]
+    }
+   ],
+   "physx_pairs": [
+    [
+     "/World/rj45_arm/tool0/held_plug/body",
+     "/World/rj45_fixture/jack/ledge_right"
+    ],
+    [
+     "/World/rj45_arm/tool0/held_plug/body",
+     "/World/rj45_fixture/jack/top"
+    ]
+   ],
+   "contact_log": {
+    "n_headers": 106,
+    "stored_headers": 12,
+    "n_plug_fixture_points": 339,
+    "max_impulse_norm": 0.02294402239613843,
+    "stored_max_impulse_norm": 0.015409726004381832,
+    "stored_impulse_covers_step_max": false
+   },
+   "body_nose_perimeter": {
+    "label": "COMPUTED nose-rectangle clearance from USD body corners",
+    "nose_depth_span_mm": 0.015773743432532933,
+    "nose_depth_min_mm": -0.0006867956087167617,
+    "nose_depth_max_mm": 0.01508694782381617,
+    "min_signed_clearance_mm": -0.08275124262542732,
+    "n_outside": 2,
+    "samples": [
+     {
+      "up_mm": -3.3831252291364464,
+      "lat_mm": -5.77418750120838,
+      "signed_clearance_mm": 0.033174745316252086,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -1.7336136397126214,
+      "lat_mm": -5.814313128190457,
+      "signed_clearance_mm": 0.14198682431209075,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -0.08410205028879636,
+      "lat_mm": -5.854438755172534,
+      "signed_clearance_mm": 0.1018611973300132,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 1.565409539135029,
+      "lat_mm": -5.894564382154611,
+      "signed_clearance_mm": 0.06173557034793653,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.2149211285588537,
+      "lat_mm": -5.934690009136688,
+      "signed_clearance_mm": 0.021609943365859863,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.2859536452011335,
+      "lat_mm": -3.0145552228983346,
+      "signed_clearance_mm": 0.13034630730141128,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.356986161843413,
+      "lat_mm": -0.09442043665998145,
+      "signed_clearance_mm": 0.05931379065913189,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.4280186784856923,
+      "lat_mm": 2.825714349578371,
+      "signed_clearance_mm": -0.011718725983147493,
+      "inside_opening": false
+     },
+     {
+      "up_mm": 3.499051195127972,
+      "lat_mm": 5.745849135816725,
+      "signed_clearance_mm": -0.08275124262542732,
+      "inside_opening": false
+     },
+     {
+      "up_mm": 1.849539605704147,
+      "lat_mm": 5.785974762798801,
+      "signed_clearance_mm": 0.170325189703747,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 0.20002801628032207,
+      "lat_mm": 5.826100389780878,
+      "signed_clearance_mm": 0.13019956272167033,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -1.4494835731435032,
+      "lat_mm": 5.866226016762956,
+      "signed_clearance_mm": 0.09007393573959277,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.098995162567328,
+      "lat_mm": 5.906351643745032,
+      "signed_clearance_mm": 0.0499483087575161,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.170027679209608,
+      "lat_mm": 2.986216857506679,
+      "signed_clearance_mm": 0.2462722952430907,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.241060195851887,
+      "lat_mm": 0.0660820712683261,
+      "signed_clearance_mm": 0.1752397786008113,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.3120927124941666,
+      "lat_mm": -2.8540527149700265,
+      "signed_clearance_mm": 0.10420726195853192,
+      "inside_opening": true
+     }
+    ]
+   },
+   "latch_crosses_face": false,
+   "latch_depth_range_mm": [
+    -16.598276858167836,
+    -1.9865294782773777
+   ],
+   "body_leading_roll_zero": {
+    "min_signed_clearance_mm": 0.058337903496864296,
+    "max_depth_mm": 0.015057572537113097,
+    "min_depth_mm": -0.000657420321958178,
+    "corners": [
+     {
+      "up_mm": -3.242036083014155,
+      "lat_mm": -5.856164196396581,
+      "depth_mm": 0.015057572537113097,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.10013575610596614,
+      "nearest_lip": "right_lip",
+      "nearest_lip_distance_mm": 0.10013575610596614
+     },
+     {
+      "up_mm": 3.3579620490056805,
+      "lat_mm": -5.8561687409662255,
+      "depth_mm": 0.01013972287089512,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.058337903496864296,
+      "nearest_lip": "top_lip",
+      "nearest_lip_distance_mm": 0.058337903496864296
+     },
+     {
+      "up_mm": -3.242036083014155,
+      "lat_mm": 5.827830375574568,
+      "depth_mm": 0.004260429344259799,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.12846957692798,
+      "nearest_lip": "left_lip",
+      "nearest_lip_distance_mm": 0.12846957692798
+     },
+     {
+      "up_mm": 3.3579620490056805,
+      "lat_mm": 5.827825831004923,
+      "depth_mm": -0.000657420321958178,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.058337903496864296,
+      "nearest_lip": "top_lip",
+      "nearest_lip_distance_mm": 0.058337903496864296
+     }
+    ]
+   },
+   "contact_corner_matches": [
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.502392768859858,
+     "contact_lat_mm": 5.746085799899579,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.499051195127972,
+     "nearest_leading_corner_lat_mm": 5.745849135816725,
+     "corner_distance_mm": 0.0033499440135236164
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": 2.5206154888911856,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.499051195127972,
+     "nearest_leading_corner_lat_mm": 5.745849135816725,
+     "corner_distance_mm": 3.2262950300211197
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": 5.752121235844375,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.499051195127972,
+     "nearest_leading_corner_lat_mm": 5.745849135816725,
+     "corner_distance_mm": 0.08298724430369846
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/ledge_right",
+     "contact_up_mm": -3.416298329830175,
+     "contact_lat_mm": -5.7581829394729125,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": -3.3831252291364464,
+     "nearest_leading_corner_lat_mm": -5.77418750120838,
+     "corner_distance_mm": 0.03683205948600553
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.502392768859858,
+     "contact_lat_mm": 5.746085799899579,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.499051195127972,
+     "nearest_leading_corner_lat_mm": 5.745849135816725,
+     "corner_distance_mm": 0.0033499440135236164
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": 2.5206154888911856,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.499051195127972,
+     "nearest_leading_corner_lat_mm": 5.745849135816725,
+     "corner_distance_mm": 3.2262950300211197
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": 5.752121235844375,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.499051195127972,
+     "nearest_leading_corner_lat_mm": 5.745849135816725,
+     "corner_distance_mm": 0.08298724430369846
+    }
+   ],
+   "joint_deg": [
+    -1.108643651008606,
+    25.565916061401367,
+    12.298604011535645,
+    1.7651482820510864,
+    -37.91970443725586
+   ]
+  },
+  {
+   "id": 15,
+   "source_id": 2,
+   "jack_shift_mm": [
+    0.0,
+    -2.992,
+    0.0
+   ],
+   "success": false,
+   "result_reason": "penetration_1.117_mm",
+   "port_origin_mm": [
+    -310.0,
+    -8.065553000000001,
+    100.0
+   ],
+   "first_loaded_step": 7,
+   "tip_mm": [
+    0.014626507442230818,
+    0.0016258963471006,
+    -0.001198154240100724
+   ],
+   "tip_world_mm": [
+    -309.9988018457599,
+    -8.063927103652901,
+    100.01462650744223
+   ],
+   "tilt_deg": 0.05019891393837117,
+   "penetration_mm": 0.00462438817021989,
+   "overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/top",
+    "overlap_mm": 0.00462438817021989,
+    "cube_axis": 0,
+    "approx_normal_world": [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ]
+   },
+   "pose_check": {
+    "tip_fk_world_mm": [
+     -309.9992971107612,
+     -8.05028985394791,
+     100.01664123083346
+    ],
+    "tip_meas_world_mm": [
+     -309.9988018457599,
+     -8.063927103652901,
+     100.01462650744223
+    ],
+    "tip_fk_vs_meas_mm": 0.013794164609751263,
+    "plug_axis_fk_vs_meas_deg": 0.0006785175032846091,
+    "tool_axis_fk_vs_meas_deg": 0.0006785169661358074
+   },
+   "prev_step": 6,
+   "prev_tip_mm": [
+    0.019879034632810932,
+    0.008638742692976611,
+    -0.028281481184444512
+   ],
+   "prev_pose_check": {
+    "tip_fk_world_mm": [
+     -309.97219384816015,
+     -8.043328390108153,
+     100.02186694029555
+    ],
+    "tip_meas_world_mm": [
+     -309.9717185188156,
+     -8.056914257307024,
+     100.01987903463282
+    ],
+    "tip_fk_vs_meas_mm": 0.0137387588396879,
+    "plug_axis_fk_vs_meas_deg": 0.0006521047993687652,
+    "tool_axis_fk_vs_meas_deg": 0.0006521053582736585
+   },
+   "plug_rpy_port_deg": {
+    "pitch_deg": -0.02953680038343776,
+    "yaw_deg": 0.040589517945758276,
+    "roll_deg": 1.3582942760380514
+   },
+   "plug_axes_port": [
+    [
+     0.9997188676155581,
+     -0.02370485137074203,
+     0.0005155142650039113
+    ],
+    [
+     0.023704483473985405,
+     0.999718758253299,
+     0.0007084205765629866
+    ],
+    [
+     -0.0005321622853469735,
+     -0.0006960014172217207,
+     0.9999996161925909
+    ]
+   ],
+   "body_leading": {
+    "min_signed_clearance_mm": -0.0358825366477431,
+    "max_depth_mm": 0.004623926647184107,
+    "min_depth_mm": -0.007020424670155918,
+    "corners": [
+     {
+      "up_mm": -3.1459620013596643,
+      "lat_mm": -5.916955664924544,
+      "depth_mm": 0.004623926647184107,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.0393442875780039,
+      "nearest_lip": "right_lip",
+      "nearest_lip_distance_mm": 0.0393442875780039
+     },
+     {
+      "up_mm": 3.452182489150288,
+      "lat_mm": -5.7605060748439785,
+      "depth_mm": 0.0011116555829756463,
+      "inside_opening": false,
+      "signed_clearance_mm": -0.0358825366477431,
+      "nearest_lip": "top_lip",
+      "nearest_lip_distance_mm": 0.0358825366477431
+     },
+     {
+      "up_mm": -3.422929474363609,
+      "lat_mm": 5.763757867403903,
+      "depth_mm": -0.0035081536058919447,
+      "inside_opening": false,
+      "signed_clearance_mm": -0.006629499910910663,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.006629499910910663
+     },
+     {
+      "up_mm": 3.1752150161463435,
+      "lat_mm": 5.9202074574844685,
+      "depth_mm": -0.007020424670155918,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.03609249501807987,
+      "nearest_lip": "left_lip",
+      "nearest_lip_distance_mm": 0.03609249501807987
+     }
+    ]
+   },
+   "latch_leading": {
+    "min_signed_clearance_mm": -0.010767908854682595,
+    "max_depth_mm": -1.9965730455529527,
+    "min_depth_mm": -2.001564213455321,
+    "corners": [
+     {
+      "up_mm": -4.613783101398288,
+      "lat_mm": -3.160367875057359,
+      "depth_mm": -1.9965730455529527,
+      "inside_opening": false,
+      "signed_clearance_mm": -0.010767908854682595,
+      "nearest_lip": "ledge_right_inner",
+      "nearest_lip_distance_mm": 0.010767908854682595
+     },
+     {
+      "up_mm": -3.2131770101613966,
+      "lat_mm": -3.1271578947131093,
+      "depth_mm": -1.9973186048922185,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.20312296429130194,
+      "nearest_lip": "ledge_right_inner",
+      "nearest_lip_distance_mm": 0.022442071489567006
+     },
+     {
+      "up_mm": -4.758382691969292,
+      "lat_mm": 2.9379164326016998,
+      "depth_mm": -2.0008186541160553,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.025317260533261,
+      "nearest_lip": "slot_bottom",
+      "nearest_lip_distance_mm": 0.025317260533261
+     },
+     {
+      "up_mm": -3.3577766007324006,
+      "lat_mm": 2.9711264129459494,
+      "depth_mm": -2.001564213455321,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.05852337372029792,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.05852337372029792
+     }
+    ]
+   },
+   "prev_body_leading": {
+    "min_signed_clearance_mm": -0.03230980371241232,
+    "max_depth_mm": -0.027566858142425574,
+    "min_depth_mm": -0.02899629376928932,
+    "corners": [
+     {
+      "up_mm": -3.1497673832152766,
+      "lat_mm": -5.905099701908521,
+      "depth_mm": -0.027566858142425574,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.05120025059402611,
+      "nearest_lip": "right_lip",
+      "nearest_lip_distance_mm": 0.05120025059402611
+     },
+     {
+      "up_mm": 3.448609756214957,
+      "lat_mm": -5.758749480369159,
+      "depth_mm": -0.028083027787228276,
+      "inside_opening": false,
+      "signed_clearance_mm": -0.03230980371241232,
+      "nearest_lip": "top_lip",
+      "nearest_lip_distance_mm": 0.03230980371241232
+     },
+     {
+      "up_mm": -3.408851686963865,
+      "lat_mm": 5.7760269657399705,
+      "depth_mm": -0.02848012412454213,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.007448287488833305,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.007448287488833305
+     },
+     {
+      "up_mm": 3.1895254524663685,
+      "lat_mm": 5.922377187279334,
+      "depth_mm": -0.02899629376928932,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.033922765223214135,
+      "nearest_lip": "left_lip",
+      "nearest_lip_distance_mm": 0.033922765223214135
+     }
+    ]
+   },
+   "physx_loaded_contacts": [
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.01382487639784813,
+      0.10344894975423813
+     ],
+     "normal": [
+      1.0,
+      -7.987836579559371e-05,
+      -7.65305376262404e-05
+     ],
+     "impulse_norm": 0.016429701920544958,
+     "separation_m": 2.8092912543797866e-05,
+     "port_mm": [
+      3.4489497542381233,
+      -5.759323397848128,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.013825850561261177,
+      0.10341630131006241
+     ],
+     "normal": [
+      1.0,
+      -7.987836579559371e-05,
+      -7.65305376262404e-05
+     ],
+     "impulse_norm": 0.006911693648816503,
+     "separation_m": 2.8090338673791848e-05,
+     "port_mm": [
+      3.416301310062403,
+      -5.760297561261176,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.012352386489510536,
+      0.10341630131006241
+     ],
+     "normal": [
+      1.0,
+      -7.987836579559371e-05,
+      -7.65305376262404e-05
+     ],
+     "impulse_norm": 0.0009092746823782889,
+     "separation_m": 2.8208036383148283e-05,
+     "port_mm": [
+      3.416301310062403,
+      -4.286833489510535,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/ledge_left",
+     "position_m": [
+      -0.3100000023841858,
+      -0.0022895270958542824,
+      0.09658370167016983
+     ],
+     "normal": [
+      0.9675314426422119,
+      7.905443453637417e-06,
+      0.25275087356567383
+     ],
+     "impulse_norm": 0.0011109618659141285,
+     "separation_m": 2.9451939553837292e-05,
+     "port_mm": [
+      -3.416298329830175,
+      5.776025904145719,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.01382487639784813,
+      0.10344894975423813
+     ],
+     "normal": [
+      1.0,
+      -7.987836579559371e-05,
+      -7.65305376262404e-05
+     ],
+     "impulse_norm": 0.017462393375790655,
+     "separation_m": -1.3109677183820168e-06,
+     "port_mm": [
+      3.4489497542381233,
+      -5.759323397848128,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.013825850561261177,
+      0.10341630131006241
+     ],
+     "normal": [
+      1.0,
+      -7.987836579559371e-05,
+      -7.65305376262404e-05
+     ],
+     "impulse_norm": 0.007287601053602194,
+     "separation_m": -1.3118981314619305e-06,
+     "port_mm": [
+      3.416301310062403,
+      -5.760297561261176,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.012352386489510536,
+      0.10341630131006241
+     ],
+     "normal": [
+      1.0,
+      -7.987836579559371e-05,
+      -7.65305376262404e-05
+     ],
+     "impulse_norm": 0.0010041972916550197,
+     "separation_m": -1.0017311069532298e-06,
+     "port_mm": [
+      3.416301310062403,
+      -4.286833489510535,
+      2.384185793236071e-06
+     ]
+    }
+   ],
+   "physx_pairs": [
+    [
+     "/World/rj45_arm/tool0/held_plug/body",
+     "/World/rj45_fixture/jack/ledge_left"
+    ],
+    [
+     "/World/rj45_arm/tool0/held_plug/body",
+     "/World/rj45_fixture/jack/top"
+    ]
+   ],
+   "contact_log": {
+    "n_headers": 95,
+    "stored_headers": 12,
+    "n_plug_fixture_points": 262,
+    "max_impulse_norm": 0.019387722134009255,
+    "stored_max_impulse_norm": 0.017462393375790655,
+    "stored_impulse_covers_step_max": false
+   },
+   "body_nose_perimeter": {
+    "label": "COMPUTED nose-rectangle clearance from USD body corners",
+    "nose_depth_span_mm": 0.011644351317340025,
+    "nose_depth_min_mm": -0.007020424670155918,
+    "nose_depth_max_mm": 0.004623926647184107,
+    "min_signed_clearance_mm": -0.0358825366477431,
+    "n_outside": 2,
+    "samples": [
+     {
+      "up_mm": -3.1459620013596643,
+      "lat_mm": -5.916955664924544,
+      "signed_clearance_mm": 0.0393442875780039,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -1.4964258787321763,
+      "lat_mm": -5.877843267404402,
+      "signed_clearance_mm": 0.0784566850981454,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 0.1531102438953118,
+      "lat_mm": -5.838730869884261,
+      "signed_clearance_mm": 0.11756908261828691,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 1.8026463665227999,
+      "lat_mm": -5.79961847236412,
+      "signed_clearance_mm": 0.15668148013842753,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.452182489150288,
+      "lat_mm": -5.7605060748439785,
+      "signed_clearance_mm": -0.0358825366477431,
+      "inside_opening": false
+     },
+     {
+      "up_mm": 3.382940620899302,
+      "lat_mm": -2.8403276917618667,
+      "signed_clearance_mm": 0.033359331603243,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.3136987526483157,
+      "lat_mm": 0.07985069132024503,
+      "signed_clearance_mm": 0.10260119985422911,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.2444568843973296,
+      "lat_mm": 3.0000290744023568,
+      "signed_clearance_mm": 0.1718430681052152,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.1752150161463435,
+      "lat_mm": 5.9202074574844685,
+      "signed_clearance_mm": 0.03609249501807987,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 1.5256788935188554,
+      "lat_mm": 5.881095059964327,
+      "signed_clearance_mm": 0.07520489253822138,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -0.12385722910863262,
+      "lat_mm": 5.841982662444186,
+      "signed_clearance_mm": 0.114317290058362,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -1.7733933517361207,
+      "lat_mm": 5.802870264924045,
+      "signed_clearance_mm": 0.1534296875785035,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.422929474363609,
+      "lat_mm": 5.763757867403903,
+      "signed_clearance_mm": -0.006629499910910663,
+      "inside_opening": false
+     },
+     {
+      "up_mm": -3.353687606112623,
+      "lat_mm": 2.8435794843217916,
+      "signed_clearance_mm": 0.06261236834007544,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.2844457378616365,
+      "lat_mm": -0.07659889876032011,
+      "signed_clearance_mm": 0.131854236591062,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.2152038696106504,
+      "lat_mm": -2.996777281842432,
+      "signed_clearance_mm": 0.2010961048420481,
+      "inside_opening": true
+     }
+    ]
+   },
+   "latch_crosses_face": false,
+   "latch_depth_range_mm": [
+    -16.606558291745564,
+    -1.9965730455529527
+   ],
+   "body_leading_roll_zero": {
+    "min_signed_clearance_mm": 0.10167390148631084,
+    "max_depth_mm": 0.00464154102958119,
+    "min_depth_mm": -0.0070380390524974875,
+    "corners": [
+     {
+      "up_mm": -3.2853730362295552,
+      "lat_mm": -5.840371213010816,
+      "depth_mm": 0.00464154102958119,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.11592873949173121,
+      "nearest_lip": "right_lip",
+      "nearest_lip_distance_mm": 0.11592873949173121
+     },
+     {
+      "up_mm": 3.314626051016234,
+      "lat_mm": -5.84037362333715,
+      "depth_mm": 0.0012391477527414353,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.10167390148631084,
+      "nearest_lip": "top_lip",
+      "nearest_lip_distance_mm": 0.10167390148631084
+     },
+     {
+      "up_mm": -3.2853730362295552,
+      "lat_mm": 5.843625415897074,
+      "depth_mm": -0.0036356457757132444,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.112674536605474,
+      "nearest_lip": "left_lip",
+      "nearest_lip_distance_mm": 0.112674536605474
+     },
+     {
+      "up_mm": 3.314626051016234,
+      "lat_mm": 5.843623005570742,
+      "depth_mm": -0.0070380390524974875,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.10167390148631084,
+      "nearest_lip": "top_lip",
+      "nearest_lip_distance_mm": 0.10167390148631084
+     }
+    ]
+   },
+   "contact_corner_matches": [
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.4489497542381233,
+     "contact_lat_mm": -5.759323397848128,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.452182489150288,
+     "nearest_leading_corner_lat_mm": -5.7605060748439785,
+     "corner_distance_mm": 0.0034422812042077156
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": -5.760297561261176,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.452182489150288,
+     "nearest_leading_corner_lat_mm": -5.7605060748439785,
+     "corner_distance_mm": 0.03588178494237814
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": -4.286833489510535,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.452182489150288,
+     "nearest_leading_corner_lat_mm": -5.7605060748439785,
+     "corner_distance_mm": 1.4741093405090724
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/ledge_left",
+     "contact_up_mm": -3.416298329830175,
+     "contact_lat_mm": 5.776025904145719,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": -3.422929474363609,
+     "nearest_leading_corner_lat_mm": 5.763757867403903,
+     "corner_distance_mm": 0.013945494014979524
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.4489497542381233,
+     "contact_lat_mm": -5.759323397848128,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.452182489150288,
+     "nearest_leading_corner_lat_mm": -5.7605060748439785,
+     "corner_distance_mm": 0.0034422812042077156
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": -5.760297561261176,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.452182489150288,
+     "nearest_leading_corner_lat_mm": -5.7605060748439785,
+     "corner_distance_mm": 0.03588178494237814
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": -4.286833489510535,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.452182489150288,
+     "nearest_leading_corner_lat_mm": -5.7605060748439785,
+     "corner_distance_mm": 1.4741093405090724
+    }
+   ],
+   "joint_deg": [
+    1.0361076593399048,
+    25.638525009155273,
+    11.979793548583984,
+    -1.7149484157562256,
+    -37.660945892333984
+   ]
+  },
+  {
+   "id": 16,
+   "source_id": 2,
+   "jack_shift_mm": [
+    0.0,
+    -5.984,
+    0.0
+   ],
+   "success": false,
+   "result_reason": "success_definition",
+   "port_origin_mm": [
+    -310.0,
+    -11.057553,
+    100.0
+   ],
+   "first_loaded_step": 7,
+   "tip_mm": [
+    -0.05276695997839809,
+    0.014939010890068632,
+    -0.003819248241110351
+   ],
+   "tip_world_mm": [
+    -309.9961807517589,
+    -11.042613989109933,
+    99.9472330400216
+   ],
+   "tilt_deg": 0.044557668512510744,
+   "penetration_mm": 0.0009479318365293655,
+   "overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/top",
+    "overlap_mm": 0.0009479318365293655,
+    "cube_axis": 0,
+    "approx_normal_world": [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ]
+   },
+   "pose_check": {
+    "tip_fk_world_mm": [
+     -309.9972408403809,
+     -11.028768980006285,
+     99.95140631076085
+    ],
+    "tip_meas_world_mm": [
+     -309.9961807517589,
+     -11.042613989109933,
+     99.9472330400216
+    ],
+    "tip_fk_vs_meas_mm": 0.014499112166944297,
+    "plug_axis_fk_vs_meas_deg": 0.001372875987488706,
+    "tool_axis_fk_vs_meas_deg": 0.0013728762529640203
+   },
+   "prev_step": 6,
+   "prev_tip_mm": [
+    -0.045849032809255896,
+    0.014032712140423648,
+    -0.035911339286376354
+   ],
+   "prev_pose_check": {
+    "tip_fk_world_mm": [
+     -309.96513519203637,
+     -11.029705865583185,
+     99.958173170839
+    ],
+    "tip_meas_world_mm": [
+     -309.9640886607136,
+     -11.043520287859577,
+     99.95415096719076
+    ],
+    "tip_fk_vs_meas_mm": 0.014426074061501383,
+    "plug_axis_fk_vs_meas_deg": 0.0013208198400057021,
+    "tool_axis_fk_vs_meas_deg": 0.0013208192881290805
+   },
+   "plug_rpy_port_deg": {
+    "pitch_deg": 0.006323483073061601,
+    "yaw_deg": 0.04410668222181626,
+    "roll_deg": 2.697618691728663
+   },
+   "plug_axes_port": [
+    [
+     0.9988918291861126,
+     -0.0470648638016048,
+     -0.0001103655668935356
+    ],
+    [
+     0.04706493500887301,
+     0.9988915352980944,
+     0.0007698067461816244
+    ],
+    [
+     7.401238089573361e-05,
+     -0.0007741480170462339,
+     0.9999996976084619
+    ]
+   ],
+   "body_leading": {
+    "min_signed_clearance_mm": -0.20776292796076223,
+    "max_depth_mm": 0.000947470388702136,
+    "min_depth_mm": -0.00858615641369323,
+    "corners": [
+     {
+      "up_mm": 3.5185289824775228,
+      "lat_mm": -5.665270834336781,
+      "depth_mm": 0.000947470388702136,
+      "inside_opening": false,
+      "signed_clearance_mm": -0.10222902997497796,
+      "nearest_lip": "top_lip",
+      "nearest_lip_distance_mm": 0.10222902997497796
+     },
+     {
+      "up_mm": -3.0741570544276646,
+      "lat_mm": -5.975899403712168,
+      "depth_mm": 0.00045898867745351474,
+      "inside_opening": false,
+      "signed_clearance_mm": -0.019599451209620256,
+      "nearest_lip": "right_lip",
+      "nearest_lip_distance_mm": 0.019599451209620256
+     },
+     {
+      "up_mm": 2.968623134491727,
+      "lat_mm": 6.005777425346395,
+      "depth_mm": -0.008097674702444609,
+      "inside_opening": false,
+      "signed_clearance_mm": -0.04947747284384629,
+      "nearest_lip": "left_lip",
+      "nearest_lip_distance_mm": 0.04947747284384629
+     },
+     {
+      "up_mm": -3.6240629024134607,
+      "lat_mm": 5.695148855971006,
+      "depth_mm": -0.00858615641369323,
+      "inside_opening": false,
+      "signed_clearance_mm": -0.20776292796076223,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.20776292796076223
+     }
+    ]
+   },
+   "latch_leading": {
+    "min_signed_clearance_mm": -0.10818457602445974,
+    "max_depth_mm": -2.00170189101151,
+    "min_depth_mm": -2.0065278851668658,
+    "corners": [
+     {
+      "up_mm": -3.205341454445426,
+      "lat_mm": -3.1885340131136557,
+      "depth_mm": -2.00170189101151,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.21095852000727255,
+      "nearest_lip": "ledge_right_inner",
+      "nearest_lip_distance_mm": 0.03893404691097935
+     },
+     {
+      "up_mm": -4.604788864877653,
+      "lat_mm": -3.254471985070034,
+      "depth_mm": -2.0018055823540224,
+      "inside_opening": false,
+      "signed_clearance_mm": -0.10487201886735775,
+      "nearest_lip": "ledge_right_inner",
+      "nearest_lip_distance_mm": 0.10487201886735775
+     },
+     {
+      "up_mm": -3.4924371180947844,
+      "lat_mm": 2.904704234616036,
+      "depth_mm": -2.006424193824353,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.0761371436420859,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.0761371436420859
+     },
+     {
+      "up_mm": -4.8918845285270125,
+      "lat_mm": 2.8387662626596573,
+      "depth_mm": -2.0065278851668658,
+      "inside_opening": false,
+      "signed_clearance_mm": -0.10818457602445974,
+      "nearest_lip": "slot_bottom",
+      "nearest_lip_distance_mm": 0.10818457602445974
+     }
+    ]
+   },
+   "prev_body_leading": {
+    "min_signed_clearance_mm": -0.1921265527725211,
+    "max_depth_mm": -0.03443061136437697,
+    "min_depth_mm": -0.037392256751201634,
+    "corners": [
+     {
+      "up_mm": 3.5167284616478693,
+      "lat_mm": -5.671651127069528,
+      "depth_mm": -0.03443061136437697,
+      "inside_opening": false,
+      "signed_clearance_mm": -0.10042850914532453,
+      "nearest_lip": "top_lip",
+      "nearest_lip_distance_mm": 0.10042850914532453
+     },
+     {
+      "up_mm": -3.076426245335273,
+      "lat_mm": -5.972165001581365,
+      "depth_mm": -0.03582665690665745,
+      "inside_opening": false,
+      "signed_clearance_mm": -0.01586504907881725,
+      "nearest_lip": "right_lip",
+      "nearest_lip_distance_mm": 0.01586504907881725
+     },
+     {
+      "up_mm": 2.984728179757923,
+      "lat_mm": 6.000230425838664,
+      "depth_mm": -0.03599621120897667,
+      "inside_opening": false,
+      "signed_clearance_mm": -0.04393047333611566,
+      "nearest_lip": "left_lip",
+      "nearest_lip_distance_mm": 0.04393047333611566
+     },
+     {
+      "up_mm": -3.6084265272252196,
+      "lat_mm": 5.6997165513268255,
+      "depth_mm": -0.037392256751201634,
+      "inside_opening": false,
+      "signed_clearance_mm": -0.1921265527725211,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.1921265527725211
+     }
+    ]
+   },
+   "physx_loaded_contacts": [
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.01673078164458275,
+      0.10357298702001572
+     ],
+     "normal": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "impulse_norm": 0.010528210550546646,
+     "separation_m": 3.443565219640732e-05,
+     "port_mm": [
+      3.5729870200157112,
+      -5.673228644582747,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.013291364535689354,
+      0.10341621190309525
+     ],
+     "normal": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "impulse_norm": 0.0003196772304363549,
+     "separation_m": 3.4897588193416595e-05,
+     "port_mm": [
+      3.41621190309524,
+      -2.2338115356893526,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.01673789881169796,
+      0.10341684520244598
+     ],
+     "normal": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "impulse_norm": 0.004220853094011545,
+     "separation_m": 3.4469179809093475e-05,
+     "port_mm": [
+      3.4168452024459786,
+      -5.680345811697959,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/right",
+     "position_m": [
+      -0.3100000023841858,
+      -0.01703130267560482,
+      0.09697983413934708
+     ],
+     "normal": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "impulse_norm": 0.00630298862233758,
+     "separation_m": 3.583170473575592e-05,
+     "port_mm": [
+      -3.020165860652929,
+      -5.973749675604819,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/right",
+     "position_m": [
+      -0.3100000023841858,
+      -0.017013750970363617,
+      0.09736490249633789
+     ],
+     "normal": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "impulse_norm": 0.0024019742850214243,
+     "separation_m": 3.5750679671764374e-05,
+     "port_mm": [
+      -2.6350975036621147,
+      -5.956197970363616,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/right",
+     "position_m": [
+      -0.3100000023841858,
+      -0.01701531931757927,
+      0.09697910398244858
+     ],
+     "normal": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "impulse_norm": 0.0012215799652040005,
+     "separation_m": 3.583449870347977e-05,
+     "port_mm": [
+      -3.0208960175514274,
+      -5.957766317579268,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.01673078164458275,
+      0.10357298702001572
+     ],
+     "normal": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "impulse_norm": 0.012633041478693485,
+     "separation_m": -1.8309801816940308e-06,
+     "port_mm": [
+      3.5729870200157112,
+      -5.673228644582747,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.013291364535689354,
+      0.10341621190309525
+     ],
+     "normal": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "impulse_norm": 0.00046486034989356995,
+     "separation_m": -8.754432201385498e-07,
+     "port_mm": [
+      3.41621190309524,
+      -2.2338115356893526,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.01673789881169796,
+      0.10341684520244598
+     ],
+     "normal": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "impulse_norm": 0.004987250082194805,
+     "separation_m": -1.7862766981124878e-06,
+     "port_mm": [
+      3.4168452024459786,
+      -5.680345811697959,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/right",
+     "position_m": [
+      -0.3100000023841858,
+      -0.01703130267560482,
+      0.09697983413934708
+     ],
+     "normal": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "impulse_norm": 0.005993862636387348,
+     "separation_m": 8.66129994392395e-08,
+     "port_mm": [
+      -3.020165860652929,
+      -5.973749675604819,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/right",
+     "position_m": [
+      -0.3100000023841858,
+      -0.017013750970363617,
+      0.09736490249633789
+     ],
+     "normal": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "impulse_norm": 0.0015103565528988838,
+     "separation_m": -2.514570951461792e-08,
+     "port_mm": [
+      -2.6350975036621147,
+      -5.956197970363616,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/right",
+     "position_m": [
+      -0.3100000023841858,
+      -0.01701531931757927,
+      0.09697910398244858
+     ],
+     "normal": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "impulse_norm": 0.0017104956787079573,
+     "separation_m": 9.12696123123169e-08,
+     "port_mm": [
+      -3.0208960175514274,
+      -5.957766317579268,
+      2.384185793236071e-06
+     ]
+    }
+   ],
+   "physx_pairs": [
+    [
+     "/World/rj45_arm/tool0/held_plug/body",
+     "/World/rj45_fixture/jack/right"
+    ],
+    [
+     "/World/rj45_arm/tool0/held_plug/body",
+     "/World/rj45_fixture/jack/top"
+    ]
+   ],
+   "contact_log": {
+    "n_headers": 108,
+    "stored_headers": 12,
+    "n_plug_fixture_points": 305,
+    "max_impulse_norm": 0.012633041478693485,
+    "stored_max_impulse_norm": 0.012633041478693485,
+    "stored_impulse_covers_step_max": true
+   },
+   "body_nose_perimeter": {
+    "label": "COMPUTED nose-rectangle clearance from USD body corners",
+    "nose_depth_span_mm": 0.009533626802395365,
+    "nose_depth_min_mm": -0.00858615641369323,
+    "nose_depth_max_mm": 0.000947470388702136,
+    "min_signed_clearance_mm": -0.20776292796076223,
+    "n_outside": 4,
+    "samples": [
+     {
+      "up_mm": -3.0741570544276646,
+      "lat_mm": -5.975899403712168,
+      "signed_clearance_mm": -0.019599451209620256,
+      "inside_opening": false
+     },
+     {
+      "up_mm": -1.4259855452013679,
+      "lat_mm": -5.8982422613683205,
+      "signed_clearance_mm": 0.058057691134226985,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 0.22218596402492885,
+      "lat_mm": -5.820585119024474,
+      "signed_clearance_mm": 0.13571483347807334,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 1.870357473251226,
+      "lat_mm": -5.742927976680628,
+      "signed_clearance_mm": 0.2133719758219197,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.5185289824775228,
+      "lat_mm": -5.665270834336781,
+      "signed_clearance_mm": -0.10222902997497796,
+      "inside_opening": false
+     },
+     {
+      "up_mm": 3.3810525204810737,
+      "lat_mm": -2.7475087694159868,
+      "signed_clearance_mm": 0.03524743202147107,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.243576058484625,
+      "lat_mm": 0.17025329550480706,
+      "signed_clearance_mm": 0.17272389401791965,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.106099596488176,
+      "lat_mm": 3.088015360425601,
+      "signed_clearance_mm": 0.3102003560143687,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 2.968623134491727,
+      "lat_mm": 6.005777425346395,
+      "signed_clearance_mm": -0.04947747284384629,
+      "inside_opening": false
+     },
+     {
+      "up_mm": 1.3204516252654301,
+      "lat_mm": 5.9281202830025475,
+      "signed_clearance_mm": 0.028179669500000948,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -0.3277198839608668,
+      "lat_mm": 5.8504631406587,
+      "signed_clearance_mm": 0.10583681184384819,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -1.9758913931871636,
+      "lat_mm": 5.772805998314853,
+      "signed_clearance_mm": 0.18349395418769543,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.6240629024134607,
+      "lat_mm": 5.695148855971006,
+      "signed_clearance_mm": -0.20776292796076223,
+      "inside_opening": false
+     },
+     {
+      "up_mm": -3.4865864404170117,
+      "lat_mm": 2.7773867910502124,
+      "signed_clearance_mm": 0.0702864659643132,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.3491099784205627,
+      "lat_mm": -0.14037527387058102,
+      "signed_clearance_mm": 0.06718999603213582,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.2116335164241137,
+      "lat_mm": -3.058137338791374,
+      "signed_clearance_mm": 0.20466645802858485,
+      "inside_opening": true
+     }
+    ]
+   },
+   "latch_crosses_face": false,
+   "latch_depth_range_mm": [
+    -16.611523152535945,
+    -2.00170189101151
+   ],
+   "body_leading_roll_zero": {
+    "min_signed_clearance_mm": 0.0635330524640394,
+    "max_depth_mm": 0.001042074117885871,
+    "min_depth_mm": -0.008680760142876965,
+    "corners": [
+     {
+      "up_mm": 3.247233002052721,
+      "lat_mm": -5.8270587582091515,
+      "depth_mm": 0.001042074117885871,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.12924119429339598,
+      "nearest_lip": "right_lip",
+      "nearest_lip_distance_mm": 0.12924119429339598
+     },
+     {
+      "up_mm": -3.352766921988659,
+      "lat_mm": -5.827059318946195,
+      "depth_mm": 0.0003136615961955352,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.0635330524640394,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.0635330524640394
+     },
+     {
+      "up_mm": 3.247233002052721,
+      "lat_mm": 5.856937340580424,
+      "depth_mm": -0.007952347621131117,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.0993626119221247,
+      "nearest_lip": "left_lip",
+      "nearest_lip_distance_mm": 0.0993626119221247
+     },
+     {
+      "up_mm": -3.352766921988659,
+      "lat_mm": 5.85693677984338,
+      "depth_mm": -0.008680760142876965,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.0635330524640394,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.0635330524640394
+     }
+    ]
+   },
+   "contact_corner_matches": [
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.5729870200157112,
+     "contact_lat_mm": -5.673228644582747,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.5185289824775228,
+     "nearest_leading_corner_lat_mm": -5.665270834336781,
+     "corner_distance_mm": 0.05503639338130318
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.41621190309524,
+     "contact_lat_mm": -2.2338115356893526,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.5185289824775228,
+     "nearest_leading_corner_lat_mm": -5.665270834336781,
+     "corner_distance_mm": 3.4329843726715707
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.4168452024459786,
+     "contact_lat_mm": -5.680345811697959,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.5185289824775228,
+     "nearest_leading_corner_lat_mm": -5.665270834336781,
+     "corner_distance_mm": 0.10279516556698325
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/right",
+     "contact_up_mm": -3.020165860652929,
+     "contact_lat_mm": -5.973749675604819,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": -3.0741570544276646,
+     "nearest_leading_corner_lat_mm": -5.975899403712168,
+     "corner_distance_mm": 0.054033973906761526
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/right",
+     "contact_up_mm": -2.6350975036621147,
+     "contact_lat_mm": -5.956197970363616,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": -3.0741570544276646,
+     "nearest_leading_corner_lat_mm": -5.975899403712168,
+     "corner_distance_mm": 0.4395013487970588
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/right",
+     "contact_up_mm": -3.0208960175514274,
+     "contact_lat_mm": -5.957766317579268,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": -3.0741570544276646,
+     "nearest_leading_corner_lat_mm": -5.975899403712168,
+     "corner_distance_mm": 0.05626319278031646
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.5729870200157112,
+     "contact_lat_mm": -5.673228644582747,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.5185289824775228,
+     "nearest_leading_corner_lat_mm": -5.665270834336781,
+     "corner_distance_mm": 0.05503639338130318
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.41621190309524,
+     "contact_lat_mm": -2.2338115356893526,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.5185289824775228,
+     "nearest_leading_corner_lat_mm": -5.665270834336781,
+     "corner_distance_mm": 3.4329843726715707
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.4168452024459786,
+     "contact_lat_mm": -5.680345811697959,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.5185289824775228,
+     "nearest_leading_corner_lat_mm": -5.665270834336781,
+     "corner_distance_mm": 0.10279516556698325
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/right",
+     "contact_up_mm": -3.020165860652929,
+     "contact_lat_mm": -5.973749675604819,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": -3.0741570544276646,
+     "nearest_leading_corner_lat_mm": -5.975899403712168,
+     "corner_distance_mm": 0.054033973906761526
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/right",
+     "contact_up_mm": -2.6350975036621147,
+     "contact_lat_mm": -5.956197970363616,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": -3.0741570544276646,
+     "nearest_leading_corner_lat_mm": -5.975899403712168,
+     "corner_distance_mm": 0.4395013487970588
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/right",
+     "contact_up_mm": -3.0208960175514274,
+     "contact_lat_mm": -5.957766317579268,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": -3.0741570544276646,
+     "nearest_leading_corner_lat_mm": -5.975899403712168,
+     "corner_distance_mm": 0.05626319278031646
+    }
+   ],
+   "joint_deg": [
+    2.054351568222046,
+    25.69703483581543,
+    11.773427963256836,
+    -3.39967679977417,
+    -37.51423645019531
+   ]
+  },
+  {
+   "id": 21,
+   "source_id": 3,
+   "jack_shift_mm": [
+    0.0,
+    -1.3655,
+    0.0
+   ],
+   "success": false,
+   "result_reason": "penetration_0.125_mm",
+   "port_origin_mm": [
+    -310.0,
+    -6.439053000000002,
+    100.0
+   ],
+   "first_loaded_step": 7,
+   "tip_mm": [
+    -0.016346165897102027,
+    -0.0044589420686433,
+    -0.0010169916810909285
+   ],
+   "tip_world_mm": [
+    -309.99898300831893,
+    -6.443511942068645,
+    99.98365383410291
+   ],
+   "tilt_deg": 0.04106082848579377,
+   "penetration_mm": 0.0,
+   "overlap": null,
+   "pose_check": {
+    "tip_fk_world_mm": [
+     -309.9991273060844,
+     -6.4299682951527215,
+     99.98455150701763
+    ],
+    "tip_meas_world_mm": [
+     -309.99898300831893,
+     -6.443511942068645,
+     99.98365383410291
+    ],
+    "tip_fk_vs_meas_mm": 0.013574130185398657,
+    "plug_axis_fk_vs_meas_deg": 0.000324195740187433,
+    "tool_axis_fk_vs_meas_deg": 0.0003241979886035008
+   },
+   "prev_step": 6,
+   "prev_tip_mm": [
+    -0.01300326745722058,
+    0.0012421962554739346,
+    -0.03665585839884855
+   ],
+   "prev_pose_check": {
+    "tip_fk_world_mm": [
+     -309.9635125702194,
+     -6.42429377206349,
+     99.98772967426387
+    ],
+    "tip_meas_world_mm": [
+     -309.96334414160117,
+     -6.437810803744528,
+     99.98699673254278
+    ],
+    "tip_fk_vs_meas_mm": 0.013537936224998796,
+    "plug_axis_fk_vs_meas_deg": 0.00026570610058540344,
+    "tool_axis_fk_vs_meas_deg": 0.00026570610058540344
+   },
+   "plug_rpy_port_deg": {
+    "pitch_deg": -0.021911922631895037,
+    "yaw_deg": 0.03472548802437529,
+    "roll_deg": 0.6245822789441092
+   },
+   "plug_axes_port": [
+    [
+     0.9999405088367327,
+     -0.010901033470199491,
+     0.00038243511580740054
+    ],
+    [
+     0.010900800495025705,
+     0.9999404008353955,
+     0.0006060740189615938
+    ],
+    [
+     -0.0003890191561601016,
+     -0.0006018691140134711,
+     0.9999997432088
+    ]
+   ],
+   "body_leading": {
+    "min_signed_clearance_mm": 0.03646631209954121,
+    "max_depth_mm": 0.003782795987782694,
+    "min_depth_mm": -0.0058169688927904376,
+    "corners": [
+     {
+      "up_mm": -3.2524659920753765,
+      "lat_mm": -5.8820831856449,
+      "depth_mm": 0.003782795987782694,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.07421676685764744,
+      "nearest_lip": "right_lip",
+      "nearest_lip_distance_mm": 0.07421676685764744
+     },
+     {
+      "up_mm": 3.3471413304864,
+      "lat_mm": -5.810137902767575,
+      "depth_mm": 0.0012152695710317624,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.06915862201614464,
+      "nearest_lip": "top_lip",
+      "nearest_lip_distance_mm": 0.06915862201614464
+     },
+     {
+      "up_mm": -3.3798336623531573,
+      "lat_mm": 5.80122001851541,
+      "depth_mm": -0.0032494424760395055,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.03646631209954121,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.03646631209954121
+     },
+     {
+      "up_mm": 3.2197736602086193,
+      "lat_mm": 5.873165301392737,
+      "depth_mm": -0.0058169688927904376,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.08313465110981166,
+      "nearest_lip": "left_lip",
+      "nearest_lip_distance_mm": 0.08313465110981166
+     }
+    ]
+   },
+   "latch_leading": {
+    "min_signed_clearance_mm": 0.032620453980338304,
+    "max_depth_mm": -1.9973521563929073,
+    "min_depth_mm": -2.0015685737388442,
+    "corners": [
+     {
+      "up_mm": -4.684583195637262,
+      "lat_mm": -3.1067339167908052,
+      "depth_mm": -1.9973521563929073,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.04286604941187111,
+      "nearest_lip": "ledge_right_inner",
+      "nearest_lip_distance_mm": 0.04286604941187111
+     },
+     {
+      "up_mm": -3.2836665850588806,
+      "lat_mm": -3.091461895758426,
+      "depth_mm": -1.9978971722142145,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.13263338939381786,
+      "nearest_lip": "ledge_right_inner",
+      "nearest_lip_distance_mm": 0.058138070444250456
+     },
+     {
+      "up_mm": -4.7510794985222145,
+      "lat_mm": 2.9929024105929507,
+      "depth_mm": -2.001023557917537,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.032620453980338304,
+      "nearest_lip": "slot_bottom",
+      "nearest_lip_distance_mm": 0.032620453980338304
+     },
+     {
+      "up_mm": -3.3501628879438328,
+      "lat_mm": 3.00817443162533,
+      "depth_mm": -2.0015685737388442,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.06613708650886574,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.06613708650886574
+     }
+    ]
+   },
+   "prev_body_leading": {
+    "min_signed_clearance_mm": 0.04776040092898004,
+    "max_depth_mm": -0.03623189819362752,
+    "min_depth_mm": -0.03708000814689546,
+    "corners": [
+     {
+      "up_mm": 3.3425330386174927,
+      "lat_mm": -5.809036388708657,
+      "depth_mm": -0.03623189819362752,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.07376691388505208,
+      "nearest_lip": "top_lip",
+      "nearest_lip_distance_mm": 0.07376691388505208
+     },
+     {
+      "up_mm": -3.2571670743733323,
+      "lat_mm": -5.871947949737269,
+      "depth_mm": -0.036518270288721955,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.08435200276527866,
+      "nearest_lip": "right_lip",
+      "nearest_lip_distance_mm": 0.08435200276527866
+     },
+     {
+      "up_mm": 3.231160539467121,
+      "lat_mm": 5.874432342239183,
+      "depth_mm": -0.036793636051801026,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.08186761026336509,
+      "nearest_lip": "left_lip",
+      "nearest_lip_distance_mm": 0.08186761026336509
+     },
+     {
+      "up_mm": -3.3685395735237185,
+      "lat_mm": 5.811520781210573,
+      "depth_mm": -0.03708000814689546,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.04776040092898004,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.04776040092898004
+     }
+    ]
+   },
+   "physx_loaded_contacts": [
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.012249504216015339,
+      0.10344450175762177
+     ],
+     "normal": [
+      0.9999999403953552,
+      -4.191914922557771e-05,
+      -0.00029930786695331335
+     ],
+     "impulse_norm": 0.01741198529849576,
+     "separation_m": 3.6270939745008945e-05,
+     "port_mm": [
+      3.44450175762176,
+      -5.810451216015337,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.01224958710372448,
+      0.10341630131006241
+     ],
+     "normal": [
+      0.9999999403953552,
+      -4.191914922557771e-05,
+      -0.00029930786695331335
+     ],
+     "impulse_norm": 0.007277120237111407,
+     "separation_m": 3.627187106758356e-05,
+     "port_mm": [
+      3.416301310062403,
+      -5.8105341037244775,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.009290030226111412,
+      0.10341630131006241
+     ],
+     "normal": [
+      0.9999999403953552,
+      -4.191914922557771e-05,
+      -0.00029930786695331335
+     ],
+     "impulse_norm": 0.0002875716440400598,
+     "separation_m": 3.641343573690392e-05,
+     "port_mm": [
+      3.416301310062403,
+      -2.8509772261114104,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.012249504216015339,
+      0.10344450175762177
+     ],
+     "normal": [
+      0.9999999403953552,
+      -4.191914922557771e-05,
+      -0.00029930786695331335
+     ],
+     "impulse_norm": 0.018783776947426924,
+     "separation_m": -4.7078671627787116e-07,
+     "port_mm": [
+      3.44450175762176,
+      -5.810451216015337,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.01224958710372448,
+      0.10341630131006241
+     ],
+     "normal": [
+      0.9999999403953552,
+      -4.191914922557771e-05,
+      -0.00029930786695331335
+     ],
+     "impulse_norm": 0.007820603794898181,
+     "separation_m": -4.689237016464176e-07,
+     "port_mm": [
+      3.416301310062403,
+      -5.8105341037244775,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.009290030226111412,
+      0.10341630131006241
+     ],
+     "normal": [
+      0.9999999403953552,
+      -4.191914922557771e-05,
+      -0.00029930786695331335
+     ],
+     "impulse_norm": 0.00040316944454895417,
+     "separation_m": -4.029135070027223e-08,
+     "port_mm": [
+      3.416301310062403,
+      -2.8509772261114104,
+      2.384185793236071e-06
+     ]
+    }
+   ],
+   "physx_pairs": [
+    [
+     "/World/rj45_arm/tool0/held_plug/body",
+     "/World/rj45_fixture/jack/top"
+    ]
+   ],
+   "contact_log": {
+    "n_headers": 81,
+    "stored_headers": 12,
+    "n_plug_fixture_points": 193,
+    "max_impulse_norm": 0.0192694803187231,
+    "stored_max_impulse_norm": 0.018783776947426924,
+    "stored_impulse_covers_step_max": false
+   },
+   "body_nose_perimeter": {
+    "label": "COMPUTED nose-rectangle clearance from USD body corners",
+    "nose_depth_span_mm": 0.009599764880573132,
+    "nose_depth_min_mm": -0.0058169688927904376,
+    "nose_depth_max_mm": 0.003782795987782694,
+    "min_signed_clearance_mm": 0.03646631209954121,
+    "n_outside": 0,
+    "samples": [
+     {
+      "up_mm": -3.2524659920753765,
+      "lat_mm": -5.8820831856449,
+      "signed_clearance_mm": 0.07421676685764744,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -1.6025641614349322,
+      "lat_mm": -5.8640968649255685,
+      "signed_clearance_mm": 0.09220308757697904,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 0.04733766920551208,
+      "lat_mm": -5.846110544206237,
+      "signed_clearance_mm": 0.11018940829631063,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 1.6972394998459563,
+      "lat_mm": -5.828124223486906,
+      "signed_clearance_mm": 0.12817572901564134,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.3471413304864,
+      "lat_mm": -5.810137902767575,
+      "signed_clearance_mm": 0.06915862201614464,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.315299412916955,
+      "lat_mm": -2.889312101727497,
+      "signed_clearance_mm": 0.10100053958558997,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.28345749534751,
+      "lat_mm": 0.031513699312580634,
+      "signed_clearance_mm": 0.13284245715503484,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.2516155777780646,
+      "lat_mm": 2.9523395003526582,
+      "signed_clearance_mm": 0.16468437472448016,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.2197736602086193,
+      "lat_mm": 5.873165301392737,
+      "signed_clearance_mm": 0.08313465110981166,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 1.569871829568175,
+      "lat_mm": 5.855178980673405,
+      "signed_clearance_mm": 0.10112097182914326,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -0.08003000107226921,
+      "lat_mm": 5.8371926599540735,
+      "signed_clearance_mm": 0.11910729254847485,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -1.7299318317127135,
+      "lat_mm": 5.819206339234742,
+      "signed_clearance_mm": 0.13709361326780645,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.3798336623531573,
+      "lat_mm": 5.80122001851541,
+      "signed_clearance_mm": 0.03646631209954121,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.347991744783712,
+      "lat_mm": 2.8803942174753328,
+      "signed_clearance_mm": 0.06830822966898653,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.316149827214267,
+      "lat_mm": -0.040431583564744855,
+      "signed_clearance_mm": 0.10015014723843141,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.2843079096448218,
+      "lat_mm": -2.9612573846048225,
+      "signed_clearance_mm": 0.13199206480787673,
+      "inside_opening": true
+     }
+    ]
+   },
+   "latch_crosses_face": false,
+   "latch_depth_range_mm": [
+    -16.606564507100796,
+    -1.9973521563929073
+   ],
+   "body_leading_roll_zero": {
+    "min_signed_clearance_mm": 0.09995406772414661,
+    "max_depth_mm": 0.003785633735652701,
+    "min_depth_mm": -0.005819806640660444,
+    "corners": [
+     {
+      "up_mm": -3.316345906728552,
+      "lat_mm": -5.8464568846669245,
+      "depth_mm": 0.003785633735652701,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.09995406772414661,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.09995406772414661
+     },
+     {
+      "up_mm": 3.2836535748618085,
+      "lat_mm": -5.846458414441346,
+      "depth_mm": 0.0012615624485630768,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.10984153806120123,
+      "nearest_lip": "right_lip",
+      "nearest_lip_distance_mm": 0.10984153806120123
+     },
+     {
+      "up_mm": -3.316345906728552,
+      "lat_mm": 5.837540530189185,
+      "depth_mm": -0.0032957353535708203,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.09995406772414661,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.09995406772414661
+     },
+     {
+      "up_mm": 3.2836535748618085,
+      "lat_mm": 5.837539000414763,
+      "depth_mm": -0.005819806640660444,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.11876095208778548,
+      "nearest_lip": "left_lip",
+      "nearest_lip_distance_mm": 0.11876095208778548
+     }
+    ]
+   },
+   "contact_corner_matches": [
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.44450175762176,
+     "contact_lat_mm": -5.810451216015337,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.3471413304864,
+     "nearest_leading_corner_lat_mm": -5.810137902767575,
+     "corner_distance_mm": 0.0973609312669661
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": -5.8105341037244775,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.3471413304864,
+     "nearest_leading_corner_lat_mm": -5.810137902767575,
+     "corner_distance_mm": 0.06916111443688133
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": -2.8509772261114104,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.3471413304864,
+     "nearest_leading_corner_lat_mm": -5.810137902767575,
+     "corner_distance_mm": 2.959968752038291
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.44450175762176,
+     "contact_lat_mm": -5.810451216015337,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.3471413304864,
+     "nearest_leading_corner_lat_mm": -5.810137902767575,
+     "corner_distance_mm": 0.0973609312669661
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": -5.8105341037244775,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.3471413304864,
+     "nearest_leading_corner_lat_mm": -5.810137902767575,
+     "corner_distance_mm": 0.06916111443688133
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": -2.8509772261114104,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.3471413304864,
+     "nearest_leading_corner_lat_mm": -5.810137902767575,
+     "corner_distance_mm": 2.959968752038291
+    }
+   ],
+   "joint_deg": [
+    0.4771774709224701,
+    25.614561080932617,
+    12.079320907592773,
+    -0.7893621921539307,
+    -37.71874237060547
+   ]
+  },
+  {
+   "id": 22,
+   "source_id": 3,
+   "jack_shift_mm": [
+    0.0,
+    -2.731,
+    0.0
+   ],
+   "success": false,
+   "result_reason": "success_definition",
+   "port_origin_mm": [
+    -310.0,
+    -7.804553000000001,
+    100.0
+   ],
+   "first_loaded_step": 7,
+   "tip_mm": [
+    0.011844158290044704,
+    0.0011231979431675088,
+    -0.0012574658929120908
+   ],
+   "tip_world_mm": [
+    -309.99874253410707,
+    -7.803429802056834,
+    100.01184415829005
+   ],
+   "tilt_deg": 0.04915192703061446,
+   "penetration_mm": 0.004455892361296839,
+   "overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/top",
+    "overlap_mm": 0.004455892361296839,
+    "cube_axis": 0,
+    "approx_normal_world": [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ]
+   },
+   "pose_check": {
+    "tip_fk_world_mm": [
+     -309.9991658125113,
+     -7.7898230965252395,
+     100.01372467554876
+    ],
+    "tip_meas_world_mm": [
+     -309.99874253410707,
+     -7.803429802056834,
+     100.01184415829005
+    ],
+    "tip_fk_vs_meas_mm": 0.013742559630262828,
+    "plug_axis_fk_vs_meas_deg": 0.0006254269297908505,
+    "tool_axis_fk_vs_meas_deg": 0.0006254275125360641
+   },
+   "prev_step": 6,
+   "prev_tip_mm": [
+    0.01763642584882985,
+    0.007596469254844522,
+    -0.028400668299677356
+   ],
+   "prev_pose_check": {
+    "tip_fk_world_mm": [
+     -309.97200128046944,
+     -7.7833543626719734,
+     100.01936749601539
+    ],
+    "tip_meas_world_mm": [
+     -309.9715993317003,
+     -7.796956530745157,
+     100.01763642584883
+    ],
+    "tip_fk_vs_meas_mm": 0.013717767421329376,
+    "plug_axis_fk_vs_meas_deg": 0.0005886427214320517,
+    "tool_axis_fk_vs_meas_deg": 0.0005886427214320517
+   },
+   "plug_rpy_port_deg": {
+    "pitch_deg": -0.02834852465914561,
+    "yaw_deg": 0.040153126993414355,
+    "roll_deg": 1.2414659334961673
+   },
+   "plug_axes_port": [
+    [
+     0.9997651353245213,
+     -0.02166631919106281,
+     0.0004947749516993017
+    ],
+    [
+     0.02166596986361529,
+     0.999765019703852,
+     0.0007008041278633235
+    ],
+    [
+     -0.0005098425352593259,
+     -0.00068991975453647,
+     0.9999996320355932
+    ]
+   ],
+   "body_leading": {
+    "min_signed_clearance_mm": -0.021343766390279573,
+    "max_depth_mm": 0.004455430747451325,
+    "min_depth_mm": -0.006970552075990359,
+    "corners": [
+     {
+      "up_mm": -3.1608061384946207,
+      "lat_mm": -5.911001527833957,
+      "depth_mm": 0.004455430747451325,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.0452984246685908,
+      "nearest_lip": "right_lip",
+      "nearest_lip_distance_mm": 0.0452984246685908
+     },
+     {
+      "up_mm": 3.4376437188928244,
+      "lat_mm": -5.76800612750893,
+      "depth_mm": 0.0010904700329391478,
+      "inside_opening": false,
+      "signed_clearance_mm": -0.021343766390279573,
+      "nearest_lip": "top_lip",
+      "nearest_lip_distance_mm": 0.021343766390279573
+     },
+     {
+      "up_mm": -3.4139554024065766,
+      "lat_mm": 5.7702525232624335,
+      "depth_mm": -0.003605591361533692,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.002344572046121929,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.002344572046121929
+     },
+     {
+      "up_mm": 3.1844944549808822,
+      "lat_mm": 5.913247923587458,
+      "depth_mm": -0.006970552075990359,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.04305202891509019,
+      "nearest_lip": "left_lip",
+      "nearest_lip_distance_mm": 0.04305202891509019
+     }
+    ]
+   },
+   "latch_leading": {
+    "min_signed_clearance_mm": -0.001813419342245659,
+    "max_depth_mm": -1.99675586310727,
+    "min_depth_mm": -2.0016786628990766,
+    "corners": [
+     {
+      "up_mm": -4.622958999447465,
+      "lat_mm": -3.151413385544922,
+      "depth_mm": -1.99675586310727,
+      "inside_opening": false,
+      "signed_clearance_mm": -0.001813419342245659,
+      "nearest_lip": "ledge_right_inner",
+      "nearest_lip_distance_mm": 0.001813419342245659
+     },
+     {
+      "up_mm": -3.222288087152275,
+      "lat_mm": -3.1210593626825642,
+      "depth_mm": -1.9974701524775882,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.1940118873004235,
+      "nearest_lip": "ledge_right_inner",
+      "nearest_lip_distance_mm": 0.028540603520112118
+     },
+     {
+      "up_mm": -4.755123543962416,
+      "lat_mm": 2.9471531169570637,
+      "depth_mm": -2.0009643735287583,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.02857640854013699,
+      "nearest_lip": "slot_bottom",
+      "nearest_lip_distance_mm": 0.02857640854013699
+     },
+     {
+      "up_mm": -3.354452631667212,
+      "lat_mm": 2.9775071398194233,
+      "depth_mm": -2.0016786628990766,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.061847342785486425,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.061847342785486425
+     }
+    ]
+   },
+   "prev_body_leading": {
+    "min_signed_clearance_mm": -0.018319821127587232,
+    "max_depth_mm": -0.027755125485696287,
+    "min_depth_mm": -0.029046400656484294,
+    "corners": [
+     {
+      "up_mm": -3.16404161428506,
+      "lat_mm": -5.899677500032956,
+      "depth_mm": -0.027755125485696287,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.05662245246959152,
+      "nearest_lip": "right_lip",
+      "nearest_lip_distance_mm": 0.05662245246959152
+     },
+     {
+      "up_mm": 3.434619773630132,
+      "lat_mm": -5.766759432395735,
+      "depth_mm": -0.028205529564505963,
+      "inside_opening": false,
+      "signed_clearance_mm": -0.018319821127587232,
+      "nearest_lip": "top_lip",
+      "nearest_lip_distance_mm": 0.018319821127587232
+     },
+     {
+      "up_mm": -3.3993469219451846,
+      "lat_mm": 5.781952370891528,
+      "depth_mm": -0.028595996577674622,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.016953052507513888,
+      "nearest_lip": "main_bottom_or_ledge_top",
+      "nearest_lip_distance_mm": 0.016953052507513888
+     },
+     {
+      "up_mm": 3.199314465970021,
+      "lat_mm": 5.914870438528749,
+      "depth_mm": -0.029046400656484294,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.04142951397379946,
+      "nearest_lip": "left_lip",
+      "nearest_lip_distance_mm": 0.04142951397379946
+     }
+    ]
+   },
+   "physx_loaded_contacts": [
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.013571887277066708,
+      0.1034349650144577
+     ],
+     "normal": [
+      1.0,
+      -7.332715176744387e-05,
+      -6.694238254567608e-05
+     ],
+     "impulse_norm": 0.016932750204221837,
+     "separation_m": 2.821566886268556e-05,
+     "port_mm": [
+      3.4349650144576973,
+      -5.767334277066706,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.013572419062256813,
+      0.10341630131006241
+     ],
+     "normal": [
+      1.0,
+      -7.332715176744387e-05,
+      -6.694238254567608e-05
+     ],
+     "impulse_norm": 0.007073273451473282,
+     "separation_m": 2.821440102707129e-05,
+     "port_mm": [
+      3.416301310062403,
+      -5.767866062256812,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.012645822018384933,
+      0.10341630131006241
+     ],
+     "normal": [
+      1.0,
+      -7.332715176744387e-05,
+      -6.694238254567608e-05
+     ],
+     "impulse_norm": 0.0017589952417738557,
+     "separation_m": 2.828234755725134e-05,
+     "port_mm": [
+      3.416301310062403,
+      -4.841269018384932,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.013571887277066708,
+      0.1034349650144577
+     ],
+     "normal": [
+      1.0,
+      -7.332715176744387e-05,
+      -6.694238254567608e-05
+     ],
+     "impulse_norm": 0.0177969207001768,
+     "separation_m": -3.2983493269966857e-07,
+     "port_mm": [
+      3.4349650144576973,
+      -5.767334277066706,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.013572419062256813,
+      0.10341630131006241
+     ],
+     "normal": [
+      1.0,
+      -7.332715176744387e-05,
+      -6.694238254567608e-05
+     ],
+     "impulse_norm": 0.007398882917276583,
+     "separation_m": -3.3076588579206145e-07,
+     "port_mm": [
+      3.416301310062403,
+      -5.767866062256812,
+      2.384185793236071e-06
+     ]
+    },
+    {
+     "collider0": "/World/rj45_arm/tool0/held_plug/body",
+     "collider1": "/World/rj45_fixture/jack/top",
+     "position_m": [
+      -0.3100000023841858,
+      -0.012645822018384933,
+      0.10341630131006241
+     ],
+     "normal": [
+      1.0,
+      -7.332715176744387e-05,
+      -6.694238254567608e-05
+     ],
+     "impulse_norm": 0.0019740439117399396,
+     "separation_m": -1.575218107063847e-07,
+     "port_mm": [
+      3.416301310062403,
+      -4.841269018384932,
+      2.384185793236071e-06
+     ]
+    }
+   ],
+   "physx_pairs": [
+    [
+     "/World/rj45_arm/tool0/held_plug/body",
+     "/World/rj45_fixture/jack/top"
+    ]
+   ],
+   "contact_log": {
+    "n_headers": 95,
+    "stored_headers": 12,
+    "n_plug_fixture_points": 237,
+    "max_impulse_norm": 0.018994465563939206,
+    "stored_max_impulse_norm": 0.0177969207001768,
+    "stored_impulse_covers_step_max": false
+   },
+   "body_nose_perimeter": {
+    "label": "COMPUTED nose-rectangle clearance from USD body corners",
+    "nose_depth_span_mm": 0.011425982823441684,
+    "nose_depth_min_mm": -0.006970552075990359,
+    "nose_depth_max_mm": 0.004455430747451325,
+    "min_signed_clearance_mm": -0.021343766390279573,
+    "n_outside": 1,
+    "samples": [
+     {
+      "up_mm": -3.1608061384946207,
+      "lat_mm": -5.911001527833957,
+      "signed_clearance_mm": 0.0452984246685908,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -1.5111936741477594,
+      "lat_mm": -5.8752526777527,
+      "signed_clearance_mm": 0.08104727474984763,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 0.13841879019910186,
+      "lat_mm": -5.839503827671443,
+      "signed_clearance_mm": 0.11679612483110446,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 1.7880312545459636,
+      "lat_mm": -5.803754977590187,
+      "signed_clearance_mm": 0.1525449749123604,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.4376437188928244,
+      "lat_mm": -5.76800612750893,
+      "signed_clearance_mm": -0.021343766390279573,
+      "inside_opening": false
+     },
+     {
+      "up_mm": 3.374356402914839,
+      "lat_mm": -2.847692614734833,
+      "signed_clearance_mm": 0.04194354958770585,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.311069086936853,
+      "lat_mm": 0.07262089803926397,
+      "signed_clearance_mm": 0.10523086556569172,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.2477817709588677,
+      "lat_mm": 2.992934410813361,
+      "signed_clearance_mm": 0.16851818154367715,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 3.1844944549808822,
+      "lat_mm": 5.913247923587458,
+      "signed_clearance_mm": 0.04305202891509019,
+      "inside_opening": true
+     },
+     {
+      "up_mm": 1.5348819906340174,
+      "lat_mm": 5.877499073506202,
+      "signed_clearance_mm": 0.07880087899634614,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -0.11473047371284739,
+      "lat_mm": 5.841750223424945,
+      "signed_clearance_mm": 0.11454972907760297,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -1.7643429380597127,
+      "lat_mm": 5.8060013733436895,
+      "signed_clearance_mm": 0.1502985791588589,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.4139554024065766,
+      "lat_mm": 5.7702525232624335,
+      "signed_clearance_mm": 0.002344572046121929,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.3506680864285876,
+      "lat_mm": 2.849939010488336,
+      "signed_clearance_mm": 0.06563188802411091,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.2873807704505986,
+      "lat_mm": -0.07037450228576159,
+      "signed_clearance_mm": 0.12891920400209989,
+      "inside_opening": true
+     },
+     {
+      "up_mm": -3.2240934544726096,
+      "lat_mm": -2.9906880150598596,
+      "signed_clearance_mm": 0.19220651998008886,
+      "inside_opening": true
+     }
+    ]
+   },
+   "latch_crosses_face": false,
+   "latch_depth_range_mm": [
+    -16.606672972576398,
+    -1.99675586310727
+   ],
+   "body_leading_roll_zero": {
+    "min_signed_clearance_mm": 0.1044562160645559,
+    "max_depth_mm": 0.004469294328734266,
+    "min_depth_mm": -0.006984415657273299,
+    "corners": [
+     {
+      "up_mm": -3.288155419951741,
+      "lat_mm": -5.840874003685955,
+      "depth_mm": 0.004469294328734266,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.11542594881659252,
+      "nearest_lip": "right_lip",
+      "nearest_lip_distance_mm": 0.11542594881659252
+     },
+     {
+      "up_mm": 3.311843736437989,
+      "lat_mm": -5.84087629217239,
+      "depth_mm": 0.0012037804670857605,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.1044562160645559,
+      "nearest_lip": "top_lip",
+      "nearest_lip_distance_mm": 0.1044562160645559
+     },
+     {
+      "up_mm": -3.288155419951741,
+      "lat_mm": 5.843122687925894,
+      "depth_mm": -0.0037189017956803048,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.11317726457665422,
+      "nearest_lip": "left_lip",
+      "nearest_lip_distance_mm": 0.11317726457665422
+     },
+     {
+      "up_mm": 3.311843736437989,
+      "lat_mm": 5.843120399439459,
+      "depth_mm": -0.006984415657273299,
+      "inside_opening": true,
+      "signed_clearance_mm": 0.1044562160645559,
+      "nearest_lip": "top_lip",
+      "nearest_lip_distance_mm": 0.1044562160645559
+     }
+    ]
+   },
+   "contact_corner_matches": [
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.4349650144576973,
+     "contact_lat_mm": -5.767334277066706,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.4376437188928244,
+     "nearest_leading_corner_lat_mm": -5.76800612750893,
+     "corner_distance_mm": 0.0027616734903832944
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": -5.767866062256812,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.4376437188928244,
+     "nearest_leading_corner_lat_mm": -5.76800612750893,
+     "corner_distance_mm": 0.021342868433265823
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": -4.841269018384932,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.4376437188928244,
+     "nearest_leading_corner_lat_mm": -5.76800612750893,
+     "corner_distance_mm": 0.9269828303923379
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.4349650144576973,
+     "contact_lat_mm": -5.767334277066706,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.4376437188928244,
+     "nearest_leading_corner_lat_mm": -5.76800612750893,
+     "corner_distance_mm": 0.0027616734903832944
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": -5.767866062256812,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.4376437188928244,
+     "nearest_leading_corner_lat_mm": -5.76800612750893,
+     "corner_distance_mm": 0.021342868433265823
+    },
+    {
+     "collider1": "/World/rj45_fixture/jack/top",
+     "contact_up_mm": 3.416301310062403,
+     "contact_lat_mm": -4.841269018384932,
+     "contact_depth_mm": 2.384185793236071e-06,
+     "nearest_leading_corner_up_mm": 3.4376437188928244,
+     "nearest_leading_corner_lat_mm": -5.76800612750893,
+     "corner_distance_mm": 0.9269828303923379
+    }
+   ],
+   "joint_deg": [
+    0.9467592835426331,
+    25.63360595703125,
+    11.996036529541016,
+    -1.567670464515686,
+    -37.66898727416992
+   ]
+  }
+ ]
+}

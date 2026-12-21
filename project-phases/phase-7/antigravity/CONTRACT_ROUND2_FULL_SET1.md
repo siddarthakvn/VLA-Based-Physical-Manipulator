@@ -1,0 +1,26 @@
+# Pre-Registered Contract: `pivot5dof_r2` Full Frozen Set-1 (Oracle)
+
+- **Label:** DEFINITION (written BEFORE running any scored Round 2 trial)
+- **Controller:** `results_from_antigravity/pivot5dof_r2.py` (`plan_keyhole_r2`)
+  - Full 2-D `(lat_mid, yaw)` sweep at cavity midpoint `s_mid = 7.25 mm` with fine 3-D `(up_mid, lat_mid, yaw)` polish, removing `pivot5dof_v7`'s `lat(s_mid) = 0.0` restriction.
+  - Analytical URDF gravity feed-forward (`urdf_gravity.py`) calibrated once at nominal free-space `s = -6 mm`.
+  - Smooth 120 Hz ramp (`0.15 s`) + settle hold (`0.15 s`) per waypoint.
+  - Unmodified `workspace/simulation/isaac/safety_supervisor.py` on every command.
+- **Aiming mode:** ORACLE (true Isaac Sim `port_prim` and `tip_in_tool` poses used for planning). Must remain strictly separated from perception-in-the-loop tables.
+- **Scoring:** ADR 0005 unchanged, scored on true Isaac Sim poses:
+  - `tip depth >= 14.0 mm`
+  - `|up| <= 0.5 mm`, `|lateral| <= 0.5 mm`
+  - held `1.0 s` without dropping out
+  - `safety_supervisor` never aborted
+  - `penetration <= 0.1 mm` (at every step and post-hold)
+- **Frozen trial list:** `results_from_antigravity/round2_full_set1_oracle_config.json`
+  - Trial `0`: `zero` control (nominal pose, reported separately from combined `k / 16`)
+  - Trials `1..16`: all 16 frozen combined set-1 poses copied verbatim from `recorded/configs/phase7_set1_config.json` (SHA-256 `9078996027920f0cfe8b8c867abe0a7c9f1a7d3aa4fd898ba5b76610d0c9c2e1`).
+- **No-cheating commitment:** No pose edited, no trial dropped, no `joint_6`, no ADR 0005 relaxation, no rescoring. Earlier Round 1 and historical `0 / 16` results stay untouched.
+- **Predicted offline baseline (before running Isaac Sim):**
+  - `zero`: `max_ov = 0.0000 mm`, `fclr = +0.1011 mm` (expected pass)
+  - `full_set1`: `id 5` feasible (`max_ov = 0.0743 mm`, `fclr = +0.0113 mm`); `14 / 16` statically infeasible (`0.132–1.816 mm` minimum overlap even ignoring path); `id 10` statically feasible (`0.062 mm` at `s = 14.5`) but constant-orientation path exceeds `0.1 mm` (`0.189 mm`).
+- **Expected outcome:** Genuine measured `full_set1` score of `0 / 16` or `1 / 16` (far below `10 / 16` due to the 5-DOF Pfaffian kinematic impossibility proved in `round2_global_5dof_search.json`, `round2_impossibility_proof.json`, and `round2_usd_verification.json`).
+- **Outputs:**
+  - `results_from_antigravity/round2_full_set1_oracle_results.json`
+  - `results_from_antigravity/round2_full_set1_oracle_traces/trial_XX.json`

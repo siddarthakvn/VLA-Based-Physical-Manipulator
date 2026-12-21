@@ -1,0 +1,1341 @@
+{
+ "label": "MEASUREMENT (USD geometry): Phase 7 penetration supervisor audit",
+ "note": "Static scene audit. Not an insertion score. Geometric overlap is not a PhysX contact force.",
+ "authored_tip_port_mm": [
+  85.52933099620967,
+  0.009352136240810965,
+  -26.56912936640843
+ ],
+ "n_fixture_cubes_in_supervisor": 40,
+ "n_collision_cubes": 12,
+ "n_visual_only_cubes": 28,
+ "visual_only_cubes": [
+  "/World/rj45_fixture/marker/cell_0_0",
+  "/World/rj45_fixture/marker/cell_0_1",
+  "/World/rj45_fixture/marker/cell_0_2",
+  "/World/rj45_fixture/marker/cell_0_3",
+  "/World/rj45_fixture/marker/cell_0_4",
+  "/World/rj45_fixture/marker/cell_0_5",
+  "/World/rj45_fixture/marker/cell_1_0",
+  "/World/rj45_fixture/marker/cell_1_2",
+  "/World/rj45_fixture/marker/cell_1_5",
+  "/World/rj45_fixture/marker/cell_2_0",
+  "/World/rj45_fixture/marker/cell_2_1",
+  "/World/rj45_fixture/marker/cell_2_3",
+  "/World/rj45_fixture/marker/cell_2_5",
+  "/World/rj45_fixture/marker/cell_3_0",
+  "/World/rj45_fixture/marker/cell_3_1",
+  "/World/rj45_fixture/marker/cell_3_2",
+  "/World/rj45_fixture/marker/cell_3_5",
+  "/World/rj45_fixture/marker/cell_4_0",
+  "/World/rj45_fixture/marker/cell_4_1",
+  "/World/rj45_fixture/marker/cell_4_2",
+  "/World/rj45_fixture/marker/cell_4_4",
+  "/World/rj45_fixture/marker/cell_4_5",
+  "/World/rj45_fixture/marker/cell_5_0",
+  "/World/rj45_fixture/marker/cell_5_1",
+  "/World/rj45_fixture/marker/cell_5_2",
+  "/World/rj45_fixture/marker/cell_5_3",
+  "/World/rj45_fixture/marker/cell_5_4",
+  "/World/rj45_fixture/marker/cell_5_5"
+ ],
+ "marker_cubes_included_by_supervisor": [
+  "/World/rj45_fixture/marker/cell_0_0",
+  "/World/rj45_fixture/marker/cell_0_1",
+  "/World/rj45_fixture/marker/cell_0_2",
+  "/World/rj45_fixture/marker/cell_0_3",
+  "/World/rj45_fixture/marker/cell_0_4",
+  "/World/rj45_fixture/marker/cell_0_5",
+  "/World/rj45_fixture/marker/cell_1_0",
+  "/World/rj45_fixture/marker/cell_1_2",
+  "/World/rj45_fixture/marker/cell_1_5",
+  "/World/rj45_fixture/marker/cell_2_0",
+  "/World/rj45_fixture/marker/cell_2_1",
+  "/World/rj45_fixture/marker/cell_2_3",
+  "/World/rj45_fixture/marker/cell_2_5",
+  "/World/rj45_fixture/marker/cell_3_0",
+  "/World/rj45_fixture/marker/cell_3_1",
+  "/World/rj45_fixture/marker/cell_3_2",
+  "/World/rj45_fixture/marker/cell_3_5",
+  "/World/rj45_fixture/marker/cell_4_0",
+  "/World/rj45_fixture/marker/cell_4_1",
+  "/World/rj45_fixture/marker/cell_4_2",
+  "/World/rj45_fixture/marker/cell_4_4",
+  "/World/rj45_fixture/marker/cell_4_5",
+  "/World/rj45_fixture/marker/cell_5_0",
+  "/World/rj45_fixture/marker/cell_5_1",
+  "/World/rj45_fixture/marker/cell_5_2",
+  "/World/rj45_fixture/marker/cell_5_3",
+  "/World/rj45_fixture/marker/cell_5_4",
+  "/World/rj45_fixture/marker/cell_5_5"
+ ],
+ "plug_parts": [
+  {
+   "path": "/World/rj45_arm/tool0/held_plug/body",
+   "size_attr": 1.0,
+   "scale": [
+    0.006599999964237213,
+    0.011683999560773373,
+    0.022479999810457233
+   ],
+   "extent_mm": [
+    6.599999964237213,
+    11.683999560773373,
+    22.479999810457233
+   ],
+   "center_mm": [
+    -272.19087207290056,
+    -5.069889067836394,
+    185.529330998515
+   ],
+   "collision_api": true
+  },
+  {
+   "path": "/World/rj45_arm/tool0/held_plug/latch",
+   "size_attr": 1.0,
+   "scale": [
+    0.0014009999576956034,
+    0.0060999998822808274,
+    0.014604999683797361
+   ],
+   "extent_mm": [
+    1.4009999576956034,
+    6.0999998822808275,
+    14.604999683797361
+   ],
+   "center_mm": [
+    -274.12837182397845,
+    -5.068908561128661,
+    181.52883099811763
+   ],
+   "collision_api": true
+  }
+ ],
+ "jack_cubes": {
+  "top": {
+   "path": "/World/rj45_fixture/jack/top",
+   "size_attr": 1.0,
+   "scale": [
+    0.017000000923871994,
+    0.015912599861621857,
+    0.0020000000949949026
+   ],
+   "half_extent_mm": [
+    8.500000461935997,
+    7.956299930810928,
+    1.0000000474974513
+   ],
+   "center_mm": [
+    -318.5,
+    -5.073553000000001,
+    104.4163
+   ],
+   "collision_api": true,
+   "in_supervisor_cube_list": true
+  },
+  "bottom": {
+   "path": "/World/rj45_fixture/jack/bottom",
+   "size_attr": 1.0,
+   "scale": [
+    0.017000000923871994,
+    0.015912599861621857,
+    0.0020000000949949026
+   ],
+   "half_extent_mm": [
+    8.500000461935997,
+    7.956299930810928,
+    1.0000000474974513
+   ],
+   "center_mm": [
+    -318.5,
+    -5.073553000000001,
+    94.2163
+   ],
+   "collision_api": true,
+   "in_supervisor_cube_list": true
+  },
+  "left": {
+   "path": "/World/rj45_fixture/jack/left",
+   "size_attr": 1.0,
+   "scale": [
+    0.017000000923871994,
+    0.0020000000949949026,
+    0.008200000040233135
+   ],
+   "half_extent_mm": [
+    8.500000461935997,
+    1.0000000474974513,
+    4.100000020116568
+   ],
+   "center_mm": [
+    -318.5,
+    1.882746999999998,
+    99.3163
+   ],
+   "collision_api": true,
+   "in_supervisor_cube_list": true
+  },
+  "right": {
+   "path": "/World/rj45_fixture/jack/right",
+   "size_attr": 1.0,
+   "scale": [
+    0.017000000923871994,
+    0.0020000000949949026,
+    0.008200000040233135
+   ],
+   "half_extent_mm": [
+    8.500000461935997,
+    1.0000000474974513,
+    4.100000020116568
+   ],
+   "center_mm": [
+    -318.5,
+    -12.029853,
+    99.3163
+   ],
+   "collision_api": true,
+   "in_supervisor_cube_list": true
+  },
+  "ledge_left": {
+   "path": "/World/rj45_fixture/jack/ledge_left",
+   "size_attr": 1.0,
+   "scale": [
+    0.017000000923871994,
+    0.0028067000675946474,
+    0.0013674000510945916
+   ],
+   "half_extent_mm": [
+    8.500000461935997,
+    1.4033500337973237,
+    0.6837000255472958
+   ],
+   "center_mm": [
+    -318.5,
+    -0.5206030000000015,
+    95.90000000000002
+   ],
+   "collision_api": true,
+   "in_supervisor_cube_list": true
+  },
+  "ledge_right": {
+   "path": "/World/rj45_fixture/jack/ledge_right",
+   "size_attr": 1.0,
+   "scale": [
+    0.017000000923871994,
+    0.0028067000675946474,
+    0.0013674000510945916
+   ],
+   "half_extent_mm": [
+    8.500000461935997,
+    1.4033500337973237,
+    0.6837000255472958
+   ],
+   "center_mm": [
+    -318.5,
+    -9.626503000000001,
+    95.90000000000002
+   ],
+   "collision_api": true,
+   "in_supervisor_cube_list": true
+  },
+  "back": {
+   "path": "/World/rj45_fixture/jack/back",
+   "size_attr": 1.0,
+   "scale": [
+    0.0020000000949949026,
+    0.011912600137293339,
+    0.008200000040233135
+   ],
+   "half_extent_mm": [
+    1.0000000474974513,
+    5.956300068646669,
+    4.100000020116568
+   ],
+   "center_mm": [
+    -326.0,
+    -5.073553000000001,
+    99.3163
+   ],
+   "collision_api": true,
+   "in_supervisor_cube_list": true
+  }
+ },
+ "opening_clearance": {
+  "jack_opening_width_mm": 11.9126,
+  "jack_opening_height_mm": 6.8326,
+  "plug_width_mm": 11.684,
+  "plug_body_height_mm": 6.6,
+  "side_clearance_mm": 0.11430000000000007,
+  "vertical_clearance_mm": 0.11630000000000029,
+  "label": "COMPUTED from design dimensions, not a sim measurement"
+ },
+ "aligned_overlap_samples": [
+  {
+   "depth_mm": -6.0,
+   "up_mm": 0.0,
+   "lat_mm": 0.0,
+   "overlap_all_fixture_cubes_mm": 0.0,
+   "overlap_jack_cubes_mm": 0.0,
+   "overlap_collision_cubes_mm": 0.0
+  },
+  {
+   "depth_mm": -1.0,
+   "up_mm": 0.0,
+   "lat_mm": 0.0,
+   "overlap_all_fixture_cubes_mm": 0.0,
+   "overlap_jack_cubes_mm": 0.0,
+   "overlap_collision_cubes_mm": 0.0
+  },
+  {
+   "depth_mm": -0.05,
+   "up_mm": 0.0,
+   "lat_mm": 0.0,
+   "overlap_all_fixture_cubes_mm": 0.0,
+   "overlap_jack_cubes_mm": 0.0,
+   "overlap_collision_cubes_mm": 0.0
+  },
+  {
+   "depth_mm": 0.0,
+   "up_mm": 0.0,
+   "lat_mm": 0.0,
+   "overlap_all_fixture_cubes_mm": 0.0,
+   "overlap_jack_cubes_mm": 0.0,
+   "overlap_collision_cubes_mm": 0.0
+  },
+  {
+   "depth_mm": 0.05,
+   "up_mm": 0.0,
+   "lat_mm": 0.0,
+   "overlap_all_fixture_cubes_mm": 0.0,
+   "overlap_jack_cubes_mm": 0.0,
+   "overlap_collision_cubes_mm": 0.0
+  },
+  {
+   "depth_mm": 2.0,
+   "up_mm": 0.0,
+   "lat_mm": 0.0,
+   "overlap_all_fixture_cubes_mm": 0.0,
+   "overlap_jack_cubes_mm": 0.0,
+   "overlap_collision_cubes_mm": 0.0
+  },
+  {
+   "depth_mm": 8.0,
+   "up_mm": 0.0,
+   "lat_mm": 0.0,
+   "overlap_all_fixture_cubes_mm": 0.0,
+   "overlap_jack_cubes_mm": 0.0,
+   "overlap_collision_cubes_mm": 0.0
+  },
+  {
+   "depth_mm": 14.0,
+   "up_mm": 0.0,
+   "lat_mm": 0.0,
+   "overlap_all_fixture_cubes_mm": 0.0,
+   "overlap_jack_cubes_mm": 0.0,
+   "overlap_collision_cubes_mm": 0.0
+  },
+  {
+   "depth_mm": 0.0,
+   "up_mm": 0.05,
+   "lat_mm": 0.0,
+   "overlap_all_fixture_cubes_mm": 0.0,
+   "overlap_jack_cubes_mm": 0.0,
+   "overlap_collision_cubes_mm": 0.0
+  },
+  {
+   "depth_mm": 2.0,
+   "up_mm": 0.05,
+   "lat_mm": 0.0,
+   "overlap_all_fixture_cubes_mm": 0.0,
+   "overlap_jack_cubes_mm": 0.0,
+   "overlap_collision_cubes_mm": 0.0
+  },
+  {
+   "depth_mm": 0.0,
+   "up_mm": 0.1,
+   "lat_mm": 0.0,
+   "overlap_all_fixture_cubes_mm": 0.0,
+   "overlap_jack_cubes_mm": 0.0,
+   "overlap_collision_cubes_mm": 0.0
+  },
+  {
+   "depth_mm": 2.0,
+   "up_mm": 0.1,
+   "lat_mm": 0.0,
+   "overlap_all_fixture_cubes_mm": 0.0,
+   "overlap_jack_cubes_mm": 0.0,
+   "overlap_collision_cubes_mm": 0.0
+  },
+  {
+   "depth_mm": 0.0,
+   "up_mm": 0.12,
+   "lat_mm": 0.0,
+   "overlap_all_fixture_cubes_mm": 3.671645978061735e-07,
+   "overlap_jack_cubes_mm": 3.671645978061735e-07,
+   "overlap_collision_cubes_mm": 3.671645978061735e-07
+  },
+  {
+   "depth_mm": 2.0,
+   "up_mm": 0.12,
+   "lat_mm": 0.0,
+   "overlap_all_fixture_cubes_mm": 0.003700029616023551,
+   "overlap_jack_cubes_mm": 0.003700029616023551,
+   "overlap_collision_cubes_mm": 0.003700029616023551
+  },
+  {
+   "depth_mm": 0.0,
+   "up_mm": 0.15,
+   "lat_mm": 0.0,
+   "overlap_all_fixture_cubes_mm": 3.671645978061735e-07,
+   "overlap_jack_cubes_mm": 3.671645978061735e-07,
+   "overlap_collision_cubes_mm": 3.671645978061735e-07
+  },
+  {
+   "depth_mm": 2.0,
+   "up_mm": 0.15,
+   "lat_mm": 0.0,
+   "overlap_all_fixture_cubes_mm": 0.03370002961602576,
+   "overlap_jack_cubes_mm": 0.03370002961602576,
+   "overlap_collision_cubes_mm": 0.03370002961602576
+  },
+  {
+   "depth_mm": 0.0,
+   "up_mm": 0.2,
+   "lat_mm": 0.0,
+   "overlap_all_fixture_cubes_mm": 3.671645978061735e-07,
+   "overlap_jack_cubes_mm": 3.671645978061735e-07,
+   "overlap_collision_cubes_mm": 3.671645978061735e-07
+  },
+  {
+   "depth_mm": 2.0,
+   "up_mm": 0.2,
+   "lat_mm": 0.0,
+   "overlap_all_fixture_cubes_mm": 0.08370002961603416,
+   "overlap_jack_cubes_mm": 0.08370002961603416,
+   "overlap_collision_cubes_mm": 0.08370002961603416
+  },
+  {
+   "depth_mm": 0.0,
+   "up_mm": 0.0,
+   "lat_mm": 0.05,
+   "overlap_all_fixture_cubes_mm": 0.0,
+   "overlap_jack_cubes_mm": 0.0,
+   "overlap_collision_cubes_mm": 0.0
+  },
+  {
+   "depth_mm": 2.0,
+   "up_mm": 0.0,
+   "lat_mm": 0.05,
+   "overlap_all_fixture_cubes_mm": 0.0,
+   "overlap_jack_cubes_mm": 0.0,
+   "overlap_collision_cubes_mm": 0.0
+  },
+  {
+   "depth_mm": 0.0,
+   "up_mm": 0.0,
+   "lat_mm": 0.1,
+   "overlap_all_fixture_cubes_mm": 0.0,
+   "overlap_jack_cubes_mm": 0.0,
+   "overlap_collision_cubes_mm": 0.0
+  },
+  {
+   "depth_mm": 2.0,
+   "up_mm": 0.0,
+   "lat_mm": 0.1,
+   "overlap_all_fixture_cubes_mm": 3.038345988944938e-07,
+   "overlap_jack_cubes_mm": 3.038345988944938e-07,
+   "overlap_collision_cubes_mm": 3.038345988944938e-07
+  },
+  {
+   "depth_mm": 0.0,
+   "up_mm": 0.0,
+   "lat_mm": 0.12,
+   "overlap_all_fixture_cubes_mm": 3.671645978061735e-07,
+   "overlap_jack_cubes_mm": 3.671645978061735e-07,
+   "overlap_collision_cubes_mm": 3.671645978061735e-07
+  },
+  {
+   "depth_mm": 2.0,
+   "up_mm": 0.0,
+   "lat_mm": 0.12,
+   "overlap_all_fixture_cubes_mm": 0.005699827884139207,
+   "overlap_jack_cubes_mm": 0.005699827884139207,
+   "overlap_collision_cubes_mm": 0.005699827884139207
+  },
+  {
+   "depth_mm": 0.0,
+   "up_mm": 0.0,
+   "lat_mm": 0.15,
+   "overlap_all_fixture_cubes_mm": 3.671645978061735e-07,
+   "overlap_jack_cubes_mm": 3.671645978061735e-07,
+   "overlap_collision_cubes_mm": 3.671645978061735e-07
+  },
+  {
+   "depth_mm": 2.0,
+   "up_mm": 0.0,
+   "lat_mm": 0.15,
+   "overlap_all_fixture_cubes_mm": 0.035699827884138856,
+   "overlap_jack_cubes_mm": 0.035699827884138856,
+   "overlap_collision_cubes_mm": 0.035699827884138856
+  },
+  {
+   "depth_mm": 0.0,
+   "up_mm": 0.0,
+   "lat_mm": 0.2,
+   "overlap_all_fixture_cubes_mm": 3.671645978061735e-07,
+   "overlap_jack_cubes_mm": 3.671645978061735e-07,
+   "overlap_collision_cubes_mm": 3.671645978061735e-07
+  },
+  {
+   "depth_mm": 2.0,
+   "up_mm": 0.0,
+   "lat_mm": 0.2,
+   "overlap_all_fixture_cubes_mm": 0.08569982788413862,
+   "overlap_jack_cubes_mm": 0.08569982788413862,
+   "overlap_collision_cubes_mm": 0.08569982788413862
+  }
+ ],
+ "home_overlap_all_fixture_cubes_mm": 0.0,
+ "fixture_cubes": [
+  {
+   "path": "/World/rj45_fixture/jack/top",
+   "size_attr": 1.0,
+   "scale": [
+    0.017000000923871994,
+    0.015912599861621857,
+    0.0020000000949949026
+   ],
+   "half_extent_mm": [
+    8.500000461935997,
+    7.956299930810928,
+    1.0000000474974513
+   ],
+   "center_mm": [
+    -318.5,
+    -5.073553000000001,
+    104.4163
+   ],
+   "collision_api": true,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/jack/bottom",
+   "size_attr": 1.0,
+   "scale": [
+    0.017000000923871994,
+    0.015912599861621857,
+    0.0020000000949949026
+   ],
+   "half_extent_mm": [
+    8.500000461935997,
+    7.956299930810928,
+    1.0000000474974513
+   ],
+   "center_mm": [
+    -318.5,
+    -5.073553000000001,
+    94.2163
+   ],
+   "collision_api": true,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/jack/left",
+   "size_attr": 1.0,
+   "scale": [
+    0.017000000923871994,
+    0.0020000000949949026,
+    0.008200000040233135
+   ],
+   "half_extent_mm": [
+    8.500000461935997,
+    1.0000000474974513,
+    4.100000020116568
+   ],
+   "center_mm": [
+    -318.5,
+    1.882746999999998,
+    99.3163
+   ],
+   "collision_api": true,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/jack/right",
+   "size_attr": 1.0,
+   "scale": [
+    0.017000000923871994,
+    0.0020000000949949026,
+    0.008200000040233135
+   ],
+   "half_extent_mm": [
+    8.500000461935997,
+    1.0000000474974513,
+    4.100000020116568
+   ],
+   "center_mm": [
+    -318.5,
+    -12.029853,
+    99.3163
+   ],
+   "collision_api": true,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/jack/ledge_left",
+   "size_attr": 1.0,
+   "scale": [
+    0.017000000923871994,
+    0.0028067000675946474,
+    0.0013674000510945916
+   ],
+   "half_extent_mm": [
+    8.500000461935997,
+    1.4033500337973237,
+    0.6837000255472958
+   ],
+   "center_mm": [
+    -318.5,
+    -0.5206030000000015,
+    95.90000000000002
+   ],
+   "collision_api": true,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/jack/ledge_right",
+   "size_attr": 1.0,
+   "scale": [
+    0.017000000923871994,
+    0.0028067000675946474,
+    0.0013674000510945916
+   ],
+   "half_extent_mm": [
+    8.500000461935997,
+    1.4033500337973237,
+    0.6837000255472958
+   ],
+   "center_mm": [
+    -318.5,
+    -9.626503000000001,
+    95.90000000000002
+   ],
+   "collision_api": true,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/jack/back",
+   "size_attr": 1.0,
+   "scale": [
+    0.0020000000949949026,
+    0.011912600137293339,
+    0.008200000040233135
+   ],
+   "half_extent_mm": [
+    1.0000000474974513,
+    5.956300068646669,
+    4.100000020116568
+   ],
+   "center_mm": [
+    -326.0,
+    -5.073553000000001,
+    99.3163
+   ],
+   "collision_api": true,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/plate/above",
+   "size_attr": 1.0,
+   "scale": [
+    0.003000000026077032,
+    0.03999999910593033,
+    0.03099999949336052
+   ],
+   "half_extent_mm": [
+    1.500000013038516,
+    19.999999552965164,
+    15.49999974668026
+   ],
+   "center_mm": [
+    -311.5,
+    -5.073553000000001,
+    120.9163
+   ],
+   "collision_api": true,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/plate/below",
+   "size_attr": 1.0,
+   "scale": [
+    0.003000000026077032,
+    0.03999999910593033,
+    0.15046629309654236
+   ],
+   "half_extent_mm": [
+    1.500000013038516,
+    19.999999552965164,
+    75.23314654827118
+   ],
+   "center_mm": [
+    -311.5,
+    -5.073553000000001,
+    17.98315
+   ],
+   "collision_api": true,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/plate/left",
+   "size_attr": 1.0,
+   "scale": [
+    0.003000000026077032,
+    0.012043699622154236,
+    0.012199999764561653
+   ],
+   "half_extent_mm": [
+    1.500000013038516,
+    6.021849811077118,
+    6.099999882280827
+   ],
+   "center_mm": [
+    -311.5,
+    8.904596999999999,
+    99.3163
+   ],
+   "collision_api": true,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/plate/right",
+   "size_attr": 1.0,
+   "scale": [
+    0.003000000026077032,
+    0.012043699622154236,
+    0.012199999764561653
+   ],
+   "half_extent_mm": [
+    1.500000013038516,
+    6.021849811077118,
+    6.099999882280827
+   ],
+   "center_mm": [
+    -311.5,
+    -19.051703000000003,
+    99.3163
+   ],
+   "collision_api": true,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/plate/foot",
+   "size_attr": 1.0,
+   "scale": [
+    0.05999999865889549,
+    0.03999999910593033,
+    0.004999999888241291
+   ],
+   "half_extent_mm": [
+    29.999999329447746,
+    19.999999552965164,
+    2.4999999441206455
+   ],
+   "center_mm": [
+    -339.99999999999994,
+    -5.073553000000001,
+    -54.75
+   ],
+   "collision_api": true,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_0_0",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    -11.740219666666668,
+    128.66666666666666
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_0_1",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    -9.073553000000002,
+    128.66666666666666
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_0_2",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    -6.406886333333334,
+    128.66666666666666
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_0_3",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    -3.7402196666666683,
+    128.66666666666666
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_0_4",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    -1.0735530000000013,
+    128.66666666666666
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_0_5",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    1.5931136666666648,
+    128.66666666666666
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_1_0",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    -11.740219666666668,
+    126.0
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_1_2",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    -6.406886333333334,
+    126.0
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_1_5",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    1.5931136666666648,
+    126.0
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_2_0",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    -11.740219666666668,
+    123.33333333333334
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_2_1",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    -9.073553000000002,
+    123.33333333333334
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_2_3",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    -3.7402196666666683,
+    123.33333333333334
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_2_5",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    1.5931136666666648,
+    123.33333333333334
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_3_0",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    -11.740219666666668,
+    120.66666666666666
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_3_1",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    -9.073553000000002,
+    120.66666666666666
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_3_2",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    -6.406886333333334,
+    120.66666666666666
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_3_5",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    1.5931136666666648,
+    120.66666666666666
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_4_0",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    -11.740219666666668,
+    118.0
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_4_1",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    -9.073553000000002,
+    118.0
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_4_2",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    -6.406886333333334,
+    118.0
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_4_4",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    -1.0735530000000013,
+    118.0
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_4_5",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    1.5931136666666648,
+    118.0
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_5_0",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    -11.740219666666668,
+    115.33333333333333
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_5_1",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    -9.073553000000002,
+    115.33333333333333
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_5_2",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    -6.406886333333334,
+    115.33333333333333
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_5_3",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    -3.7402196666666683,
+    115.33333333333333
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_5_4",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    -1.0735530000000013,
+    115.33333333333333
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  },
+  {
+   "path": "/World/rj45_fixture/marker/cell_5_5",
+   "size_attr": 1.0,
+   "scale": [
+    9.999999747378752e-05,
+    0.0026666666381061077,
+    0.0026666666381061077
+   ],
+   "half_extent_mm": [
+    0.04999999873689376,
+    1.3333333190530539,
+    1.3333333190530539
+   ],
+   "center_mm": [
+    -309.85,
+    1.5931136666666648,
+    115.33333333333333
+   ],
+   "collision_api": false,
+   "in_supervisor_cube_list": true
+  }
+ ]
+}

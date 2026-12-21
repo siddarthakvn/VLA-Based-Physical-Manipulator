@@ -1,0 +1,303 @@
+{
+ "label": "MEASUREMENT (simulation): Phase 7 translation-only teacher diagnostic",
+ "note": "Not a Phase 7 set-1 score. Not a robustness claim. Rotation and grasp held at zero.",
+ "config": "robot/reports/data/phase7_translation_only_config.json",
+ "complete": true,
+ "rows": [
+  {
+   "id": 0,
+   "source_id": 0,
+   "controller": "oracle_teacher_v8",
+   "jack_shift_mm": [
+    -2.723,
+    -2.555,
+    4.9
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     75.12088509713075,
+     2.545667103929775,
+     -28.628893895451256
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "port_origin_mm": [
+     -312.72299999999996,
+     -7.628553000000001,
+     104.9
+    ]
+   },
+   "start_tip_mm": [
+    -0.10816583613637576,
+    0.010283857221182746,
+    -6.013087793011074
+   ],
+   "start_tilt_deg": 0.025630663339757786,
+   "steps": 16,
+   "first_action": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tip_before_hold_mm": [
+    0.15479158290609973,
+    -0.019033080071643657,
+    0.04617305786652759
+   ],
+   "tip_after_hold_mm": [
+    0.15489749327343705,
+    -0.017293820034266875,
+    0.055333050200001566
+   ],
+   "end_tilt_deg": 1.1579934048191105,
+   "penetration_mm": 0.13177812683800816,
+   "aborted": true,
+   "abort_reason": "penetration_0.113_mm",
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": false,
+   "success": false,
+   "reason": "penetration_0.113_mm"
+  },
+  {
+   "id": 1,
+   "source_id": 1,
+   "controller": "oracle_teacher_v8",
+   "jack_shift_mm": [
+    -0.343,
+    3.314,
+    1.17
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     78.85088509713074,
+     -3.323332896070225,
+     -26.248893895451264
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "port_origin_mm": [
+     -310.34299999999996,
+     -1.7595530000000015,
+     101.17000000000002
+    ]
+   },
+   "start_tip_mm": [
+    -0.004894721750206554,
+    -0.009616339475175886,
+    -6.001923593176639
+   ],
+   "start_tilt_deg": 0.004234041270899059,
+   "steps": 80,
+   "first_action": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tip_before_hold_mm": [
+    -0.21373355345438716,
+    0.0011458524896716584,
+    -1.011653141606561
+   ],
+   "tip_after_hold_mm": [
+    -0.21365536264186802,
+    0.0011894654148262174,
+    -1.0113210470991674
+   ],
+   "end_tilt_deg": 17.473432641421994,
+   "penetration_mm": 0.004077913717297315,
+   "aborted": false,
+   "abort_reason": null,
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": true,
+   "success": false,
+   "reason": "success_definition"
+  },
+  {
+   "id": 2,
+   "source_id": 2,
+   "controller": "oracle_teacher_v8",
+   "jack_shift_mm": [
+    -2.035,
+    -5.984,
+    -2.334
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     82.35488509713075,
+     5.974667103929775,
+     -27.94089389545129
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "port_origin_mm": [
+     -312.035,
+     -11.057553,
+     97.666
+    ]
+   },
+   "start_tip_mm": [
+    -0.09483756409192634,
+    0.0157667729699211,
+    -5.990662506379918
+   ],
+   "start_tilt_deg": 0.021455213726762307,
+   "steps": 80,
+   "first_action": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tip_before_hold_mm": [
+    -0.2083035006395506,
+    -0.021869154381379957,
+    -1.0345639459762856
+   ],
+   "tip_after_hold_mm": [
+    -0.20832273061874296,
+    -0.021851037874224405,
+    -1.0345953694157473
+   ],
+   "end_tilt_deg": 18.21073491014345,
+   "penetration_mm": 0.0066693418538721705,
+   "aborted": false,
+   "abort_reason": null,
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": true,
+   "success": false,
+   "reason": "success_definition"
+  },
+  {
+   "id": 3,
+   "source_id": 3,
+   "controller": "oracle_teacher_v8",
+   "jack_shift_mm": [
+    -0.339,
+    -2.731,
+    3.391
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     76.62988509713074,
+     2.721667103929775,
+     -26.24489389545126
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "port_origin_mm": [
+     -310.339,
+     -7.804553000000001,
+     103.391
+    ]
+   },
+   "start_tip_mm": [
+    -0.022447593454877346,
+    0.010375245785717267,
+    -6.0135997745013325
+   ],
+   "start_tilt_deg": 0.008658318125638432,
+   "steps": 15,
+   "first_action": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tip_before_hold_mm": [
+    0.07773741416820801,
+    0.08535042105579406,
+    0.07066043944675693
+   ],
+   "tip_after_hold_mm": [
+    0.08377305186406392,
+    0.08685497436673306,
+    0.09784618440938919
+   ],
+   "end_tilt_deg": 2.010979516317404,
+   "penetration_mm": 0.22983850715933712,
+   "aborted": true,
+   "abort_reason": "penetration_0.179_mm",
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": false,
+   "success": false,
+   "reason": "penetration_0.179_mm"
+  }
+ ],
+ "successes": 0,
+ "n": 4,
+ "gpu_this_process_mib": 1577
+}

@@ -1,0 +1,134 @@
+{
+ "label": "DEFINITION: Phase 7 contact-jamming diagnostic repeats, written before the run",
+ "purpose": "Replay the four frozen 100% translation-only vectors with PhysX contact recording. Teacher, supervisor, ADR 0005, and physics stay unchanged.",
+ "seed": null,
+ "seed_note": "No new random draw. Vectors copied from phase7_translation_only_config.json.",
+ "source_config": "robot/reports/data/phase7_translation_only_config.json",
+ "runner": "simulation/isaac/eval_phase7_jamming_diagnostic.py",
+ "teacher": "check_insert_teacher_v8.teacher_action",
+ "teacher_config": "robot/reports/data/insert_oracle_v8_teacher_config.json",
+ "success": "ADR 0005",
+ "penetration_budget_mm": 0.1,
+ "penetration_check": "cube-frame overlap, same as the Phase 7 oracle runner",
+ "max_steps": 80,
+ "step_hold_s": 0.1,
+ "physics_steps_after_reset": 6,
+ "contact_recording": "PhysxContactReportAPI and get_contact_report. Geometric overlap is logged separately and is not treated as a force.",
+ "disabled": [
+  "jack rotation",
+  "grasp shift",
+  "grasp rotation"
+ ],
+ "n_trials": 4,
+ "trials": [
+  {
+   "id": 0,
+   "source_id": 0,
+   "scale": 1.0,
+   "jack_shift_mm": [
+    -2.723,
+    -2.555,
+    4.9
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 1,
+   "source_id": 1,
+   "scale": 1.0,
+   "jack_shift_mm": [
+    -0.343,
+    3.314,
+    1.17
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 2,
+   "source_id": 2,
+   "scale": 1.0,
+   "jack_shift_mm": [
+    -2.035,
+    -5.984,
+    -2.334
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 3,
+   "source_id": 3,
+   "scale": 1.0,
+   "jack_shift_mm": [
+    -0.339,
+    -2.731,
+    3.391
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "report": "robot/reports/data/phase7_contact_jamming.json",
+ "trace_dir": "experiments/2026-12-20-phase7-contact-jamming/traces",
+ "do_not_overwrite": [
+  "robot/reports/data/phase7_set1_config.json",
+  "robot/reports/data/phase7_translation_only.json",
+  "robot/reports/data/phase7_translation_sweep.json",
+  "robot/reports/data/insert_teacher_v8.json"
+ ],
+ "note": "Diagnostic repeats of the four 100% translation failures. Not a Phase 7 set-1 score. Not a robustness claim. Not a rotation-only run."
+}

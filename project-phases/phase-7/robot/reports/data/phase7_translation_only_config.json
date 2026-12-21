@@ -1,0 +1,66 @@
+{
+  "label": "DEFINITION: Phase 7 translation-only teacher diagnostic, written before the run",
+  "purpose": "Test whether frozen set-1 jack translations, with rotation and grasp randomization off, cause teacher v8 failures on the Phase 7 oracle runner.",
+  "source_list": "robot/reports/data/phase7_set1_config.json",
+  "selection": "Small diagnostic. First four frozen set-1 ids, translations copied exactly. Rotation and grasp forced to zero. Not a 16-trial run.",
+  "runner": "simulation/isaac/eval_phase7_translation_only.py",
+  "teacher": "check_insert_teacher_v8.teacher_action",
+  "teacher_config": "robot/reports/data/insert_oracle_v8_teacher_config.json",
+  "success": "ADR 0005",
+  "penetration_budget_mm": 0.1,
+  "penetration_check": "cube-frame overlap, same as the Phase 7 oracle runner",
+  "max_steps": 80,
+  "step_hold_s": 0.1,
+  "physics_steps_after_reset": 6,
+  "disabled": [
+    "jack rotation",
+    "grasp shift",
+    "grasp rotation"
+  ],
+  "trials": [
+    {
+      "id": 0,
+      "source_id": 0,
+      "jack_shift_mm": [-2.723, -2.555, 4.9],
+      "jack_rot_deg": [0.0, 0.0, 0.0],
+      "grasp_shift_mm": [0.0, 0.0, 0.0],
+      "grasp_rot_deg": [0.0, 0.0, 0.0]
+    },
+    {
+      "id": 1,
+      "source_id": 1,
+      "jack_shift_mm": [-0.343, 3.314, 1.17],
+      "jack_rot_deg": [0.0, 0.0, 0.0],
+      "grasp_shift_mm": [0.0, 0.0, 0.0],
+      "grasp_rot_deg": [0.0, 0.0, 0.0]
+    },
+    {
+      "id": 2,
+      "source_id": 2,
+      "jack_shift_mm": [-2.035, -5.984, -2.334],
+      "jack_rot_deg": [0.0, 0.0, 0.0],
+      "grasp_shift_mm": [0.0, 0.0, 0.0],
+      "grasp_rot_deg": [0.0, 0.0, 0.0]
+    },
+    {
+      "id": 3,
+      "source_id": 3,
+      "jack_shift_mm": [-0.339, -2.731, 3.391],
+      "jack_rot_deg": [0.0, 0.0, 0.0],
+      "grasp_shift_mm": [0.0, 0.0, 0.0],
+      "grasp_rot_deg": [0.0, 0.0, 0.0]
+    }
+  ],
+  "report": "robot/reports/data/phase7_translation_only.json",
+  "compare_with": [
+    "robot/reports/data/phase7_oracle_zero_control.json",
+    "robot/reports/data/insert_teacher_v8.json"
+  ],
+  "do_not_overwrite": [
+    "robot/reports/data/phase7_set1_config.json",
+    "robot/reports/data/phase7_oracle.json",
+    "robot/reports/data/phase7_oracle_zero_control.json",
+    "robot/reports/data/insert_teacher_v8.json"
+  ],
+  "note": "Not a Phase 7 set-1 score. Not a robustness claim. Phase 6 teacher offsets are port-frame start offsets, not these jack translations."
+}

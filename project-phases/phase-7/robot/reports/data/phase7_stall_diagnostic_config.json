@@ -1,0 +1,763 @@
+{
+ "label": "DEFINITION: Phase 7 stop-on-stall diagnostic, written before the run",
+ "purpose": "Compare original teacher v8 with a diagnostic stop when commanded insertion progress is not matched by actual tool progress. A stall stop is not an insertion success.",
+ "note": "Not a Phase 7 set-1 score. Not a robustness claim. Teacher v8, the safety supervisor, collision geometry, and physics settings stay unchanged. No retry after a stall stop.",
+ "prior_threshold_check": "robot/reports/data/phase7_stall_threshold_prior_traces.json",
+ "runner": "simulation/isaac/eval_phase7_stall_diagnostic.py",
+ "teacher": "check_insert_teacher_v8.teacher_action",
+ "teacher_config": "robot/reports/data/insert_oracle_v8_teacher_config.json",
+ "success": "ADR 0005",
+ "penetration_budget_mm": 0.1,
+ "max_steps": 80,
+ "step_hold_s": 0.1,
+ "stall_hold_s": 1.0,
+ "physics_steps_after_reset": 6,
+ "report": "robot/reports/data/phase7_stall_diagnostic.json",
+ "trace_dir": "experiments/2026-12-20-phase7-stall-diagnostic/traces",
+ "stall_rule": {
+  "label": "DEFINITION, written before the run",
+  "insertion_command": "teacher action depth component > 0.5",
+  "commanded_depth_progress_mm_gte": 0.5,
+  "commanded_depth_progress": "goal_true depth minus true tip depth immediately before the command",
+  "actual_depth_progress_mm_lt": 0.2,
+  "actual_displacement_mm_lt": 0.2,
+  "actual_displacement": "Euclidean change of the true tip in the port frame",
+  "persistence_steps": 3,
+  "persistence_note": "Three consecutive stall-candidate steps. Prior axis and sweep successes had a maximum low-progress insertion streak of 2. Prior failures in those sets had a minimum streak of 6.",
+  "on_detect": "Stop further teacher commands, hold the current joint command, and log the hold. Do not retry. Do not score the stop as an insertion success.",
+  "teacher_mode": "The same detector is logged and does not change teacher commands."
+ },
+ "pose_selection": "Two previously successful controls, the seven previously failed Y-only poses, and the four previously failed 100% translation vectors. Jack rotation and grasp stay zero, matching those prior trials.",
+ "n_poses": 13,
+ "n_trials": 26,
+ "trials": [
+  {
+   "id": 0,
+   "pose_id": 0,
+   "mode": "teacher_v8",
+   "role": "success_control",
+   "prior": "axis isolation id 0",
+   "prior_result": "success",
+   "jack_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 1,
+   "pose_id": 0,
+   "mode": "stop_on_stall",
+   "role": "success_control",
+   "prior": "axis isolation id 0",
+   "prior_result": "success",
+   "jack_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 2,
+   "pose_id": 1,
+   "mode": "teacher_v8",
+   "role": "success_control",
+   "prior": "axis isolation id 9",
+   "prior_result": "success",
+   "jack_shift_mm": [
+    0.0,
+    1.657,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 3,
+   "pose_id": 1,
+   "mode": "stop_on_stall",
+   "role": "success_control",
+   "prior": "axis isolation id 9",
+   "prior_result": "success",
+   "jack_shift_mm": [
+    0.0,
+    1.657,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 4,
+   "pose_id": 2,
+   "mode": "teacher_v8",
+   "role": "failed_pose",
+   "prior": "axis isolation id 3",
+   "prior_result": "penetration_0.113_mm",
+   "jack_shift_mm": [
+    0.0,
+    -1.2775,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 5,
+   "pose_id": 2,
+   "mode": "stop_on_stall",
+   "role": "failed_pose",
+   "prior": "axis isolation id 3",
+   "prior_result": "penetration_0.113_mm",
+   "jack_shift_mm": [
+    0.0,
+    -1.2775,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 6,
+   "pose_id": 3,
+   "mode": "teacher_v8",
+   "role": "failed_pose",
+   "prior": "axis isolation id 4",
+   "prior_result": "success_definition",
+   "jack_shift_mm": [
+    0.0,
+    -2.555,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 7,
+   "pose_id": 3,
+   "mode": "stop_on_stall",
+   "role": "failed_pose",
+   "prior": "axis isolation id 4",
+   "prior_result": "success_definition",
+   "jack_shift_mm": [
+    0.0,
+    -2.555,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 8,
+   "pose_id": 4,
+   "mode": "teacher_v8",
+   "role": "failed_pose",
+   "prior": "axis isolation id 10",
+   "prior_result": "penetration_0.118_mm",
+   "jack_shift_mm": [
+    0.0,
+    3.314,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 9,
+   "pose_id": 4,
+   "mode": "stop_on_stall",
+   "role": "failed_pose",
+   "prior": "axis isolation id 10",
+   "prior_result": "penetration_0.118_mm",
+   "jack_shift_mm": [
+    0.0,
+    3.314,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 10,
+   "pose_id": 5,
+   "mode": "teacher_v8",
+   "role": "failed_pose",
+   "prior": "axis isolation id 15",
+   "prior_result": "penetration_1.117_mm",
+   "jack_shift_mm": [
+    0.0,
+    -2.992,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 11,
+   "pose_id": 5,
+   "mode": "stop_on_stall",
+   "role": "failed_pose",
+   "prior": "axis isolation id 15",
+   "prior_result": "penetration_1.117_mm",
+   "jack_shift_mm": [
+    0.0,
+    -2.992,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 12,
+   "pose_id": 6,
+   "mode": "teacher_v8",
+   "role": "failed_pose",
+   "prior": "axis isolation id 16",
+   "prior_result": "success_definition",
+   "jack_shift_mm": [
+    0.0,
+    -5.984,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 13,
+   "pose_id": 6,
+   "mode": "stop_on_stall",
+   "role": "failed_pose",
+   "prior": "axis isolation id 16",
+   "prior_result": "success_definition",
+   "jack_shift_mm": [
+    0.0,
+    -5.984,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 14,
+   "pose_id": 7,
+   "mode": "teacher_v8",
+   "role": "failed_pose",
+   "prior": "axis isolation id 21",
+   "prior_result": "penetration_0.125_mm",
+   "jack_shift_mm": [
+    0.0,
+    -1.3655,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 15,
+   "pose_id": 7,
+   "mode": "stop_on_stall",
+   "role": "failed_pose",
+   "prior": "axis isolation id 21",
+   "prior_result": "penetration_0.125_mm",
+   "jack_shift_mm": [
+    0.0,
+    -1.3655,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 16,
+   "pose_id": 8,
+   "mode": "teacher_v8",
+   "role": "failed_pose",
+   "prior": "axis isolation id 22",
+   "prior_result": "success_definition",
+   "jack_shift_mm": [
+    0.0,
+    -2.731,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 17,
+   "pose_id": 8,
+   "mode": "stop_on_stall",
+   "role": "failed_pose",
+   "prior": "axis isolation id 22",
+   "prior_result": "success_definition",
+   "jack_shift_mm": [
+    0.0,
+    -2.731,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 18,
+   "pose_id": 9,
+   "mode": "teacher_v8",
+   "role": "failed_pose",
+   "prior": "translation sweep id 4",
+   "prior_result": "penetration_0.113_mm",
+   "jack_shift_mm": [
+    -2.723,
+    -2.555,
+    4.9
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 19,
+   "pose_id": 9,
+   "mode": "stop_on_stall",
+   "role": "failed_pose",
+   "prior": "translation sweep id 4",
+   "prior_result": "penetration_0.113_mm",
+   "jack_shift_mm": [
+    -2.723,
+    -2.555,
+    4.9
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 20,
+   "pose_id": 10,
+   "mode": "teacher_v8",
+   "role": "failed_pose",
+   "prior": "translation sweep id 9",
+   "prior_result": "success_definition",
+   "jack_shift_mm": [
+    -0.343,
+    3.314,
+    1.17
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 21,
+   "pose_id": 10,
+   "mode": "stop_on_stall",
+   "role": "failed_pose",
+   "prior": "translation sweep id 9",
+   "prior_result": "success_definition",
+   "jack_shift_mm": [
+    -0.343,
+    3.314,
+    1.17
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 22,
+   "pose_id": 11,
+   "mode": "teacher_v8",
+   "role": "failed_pose",
+   "prior": "translation sweep id 14",
+   "prior_result": "success_definition",
+   "jack_shift_mm": [
+    -2.035,
+    -5.984,
+    -2.334
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 23,
+   "pose_id": 11,
+   "mode": "stop_on_stall",
+   "role": "failed_pose",
+   "prior": "translation sweep id 14",
+   "prior_result": "success_definition",
+   "jack_shift_mm": [
+    -2.035,
+    -5.984,
+    -2.334
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 24,
+   "pose_id": 12,
+   "mode": "teacher_v8",
+   "role": "failed_pose",
+   "prior": "translation sweep id 19",
+   "prior_result": "penetration_0.179_mm",
+   "jack_shift_mm": [
+    -0.339,
+    -2.731,
+    3.391
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 25,
+   "pose_id": 12,
+   "mode": "stop_on_stall",
+   "role": "failed_pose",
+   "prior": "translation sweep id 19",
+   "prior_result": "penetration_0.179_mm",
+   "jack_shift_mm": [
+    -0.339,
+    -2.731,
+    3.391
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ]
+}

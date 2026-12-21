@@ -1,0 +1,62 @@
+{
+ "label": "MEASUREMENT (simulation): Phase 7 oracle teacher zero-randomization control",
+ "note": "Not a Phase 7 set-1 score. Not a perception score. Not a robustness claim.",
+ "config": "robot/reports/data/phase7_zero_control_config.json",
+ "complete": true,
+ "teacher": {
+  "id": 0,
+  "controller": "oracle_teacher_v8",
+  "jack_shift_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "jack_rot_deg": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "grasp_shift_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "grasp_rot_deg": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "steps": 21,
+  "first_action": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "start_tip_mm": [
+   -0.0017101184978662864,
+   -7.325227456816269e-05,
+   -5.99977271420149
+  ],
+  "tip_before_hold_mm": [
+   -0.07257491722086062,
+   0.020210881173225205,
+   14.981059819294817
+  ],
+  "tip_after_hold_mm": [
+   -0.06935374810695949,
+   0.030437716726736466,
+   14.996464799780174
+  ],
+  "penetration_mm": 0.0012914253633394036,
+  "aborted": false,
+  "abort_reason": null,
+  "depth_ok": true,
+  "centre_ok": true,
+  "held_ok": true,
+  "safe_ok": true,
+  "success": true
+ },
+ "successes": 1,
+ "n": 1,
+ "gpu_this_process_mib": 1772
+}

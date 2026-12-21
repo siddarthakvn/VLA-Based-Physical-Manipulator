@@ -1,0 +1,1752 @@
+{
+ "label": "MEASUREMENT (simulation): Phase 7 set 1 oracle diagnostics, true poses",
+ "smoke": false,
+ "complete": true,
+ "trials": "robot/reports/data/phase7_set1_config.json",
+ "teacher": {
+  "controller": "oracle_teacher_v8",
+  "note": "Scripted teacher. Not a learned policy and not a perception score.",
+  "rows": [
+   {
+    "id": 0,
+    "controller": "oracle_teacher_v8",
+    "jack_shift_mm": [
+     -2.723,
+     -2.555,
+     4.9
+    ],
+    "jack_rot_deg": [
+     -1.51,
+     0.544,
+     2.129
+    ],
+    "grasp_shift_mm": [
+     0.752,
+     0.135,
+     -0.07
+    ],
+    "grasp_rot_deg": [
+     -1.836,
+     0.187,
+     0.937
+    ],
+    "steps": 14,
+    "first_action": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "start_tip_mm": [
+     -0.10155081779486541,
+     -0.0010383379541829482,
+     -6.0159481667591
+    ],
+    "tip_before_hold_mm": [
+     0.20963334317254667,
+     -0.005522781941024943,
+     -0.12053898664327045
+    ],
+    "tip_after_hold_mm": [
+     0.20952817543537505,
+     -0.00525294338951654,
+     -0.11422123108856264
+    ],
+    "penetration_mm": 0.15927079783339373,
+    "aborted": true,
+    "abort_reason": "penetration_0.147_mm",
+    "depth_ok": false,
+    "centre_ok": true,
+    "held_ok": false,
+    "safe_ok": false,
+    "success": false,
+    "reason": "penetration_0.147_mm"
+   },
+   {
+    "id": 1,
+    "controller": "oracle_teacher_v8",
+    "jack_shift_mm": [
+     -0.343,
+     3.314,
+     1.17
+    ],
+    "jack_rot_deg": [
+     1.622,
+     -3.575,
+     0.49
+    ],
+    "grasp_shift_mm": [
+     0.785,
+     -0.138,
+     -0.98
+    ],
+    "grasp_rot_deg": [
+     0.328,
+     -2.158,
+     2.81
+    ],
+    "steps": 80,
+    "first_action": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "start_tip_mm": [
+     -0.08655573796384486,
+     0.07635889167024318,
+     -6.002675827106119
+    ],
+    "tip_before_hold_mm": [
+     -0.5416695434947993,
+     -0.32546561963200243,
+     -1.026647670823111
+    ],
+    "tip_after_hold_mm": [
+     -0.5431602113596667,
+     -0.3265444743474899,
+     -1.0271093835537703
+    ],
+    "penetration_mm": 0.0008575387901596146,
+    "aborted": false,
+    "abort_reason": null,
+    "depth_ok": false,
+    "centre_ok": false,
+    "held_ok": false,
+    "safe_ok": true,
+    "success": false,
+    "reason": "success_definition"
+   },
+   {
+    "id": 2,
+    "controller": "oracle_teacher_v8",
+    "jack_shift_mm": [
+     -2.035,
+     -5.984,
+     -2.334
+    ],
+    "jack_rot_deg": [
+     0.508,
+     -3.38,
+     -2.501
+    ],
+    "grasp_shift_mm": [
+     -0.873,
+     0.043,
+     0.615
+    ],
+    "grasp_rot_deg": [
+     1.881,
+     -1.846,
+     -3.118
+    ],
+    "steps": 80,
+    "first_action": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "start_tip_mm": [
+     -0.1494194015004835,
+     -0.08513244118510052,
+     -6.059985700063608
+    ],
+    "tip_before_hold_mm": [
+     -0.611396923139676,
+     -0.594603907469432,
+     -1.4623614582726097
+    ],
+    "tip_after_hold_mm": [
+     -0.616345670740176,
+     -0.5967726142580599,
+     -1.4655988527972341
+    ],
+    "penetration_mm": 0.0010449646105452732,
+    "aborted": false,
+    "abort_reason": null,
+    "depth_ok": false,
+    "centre_ok": false,
+    "held_ok": false,
+    "safe_ok": true,
+    "success": false,
+    "reason": "success_definition"
+   },
+   {
+    "id": 3,
+    "controller": "oracle_teacher_v8",
+    "jack_shift_mm": [
+     -0.339,
+     -2.731,
+     3.391
+    ],
+    "jack_rot_deg": [
+     1.04,
+     -3.11,
+     -1.026
+    ],
+    "grasp_shift_mm": [
+     -0.642,
+     0.14,
+     -1.708
+    ],
+    "grasp_rot_deg": [
+     2.619,
+     1.047,
+     4.225
+    ],
+    "steps": 80,
+    "first_action": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "start_tip_mm": [
+     -0.11466771275156495,
+     -0.1506133533663613,
+     -6.0473139949510095
+    ],
+    "tip_before_hold_mm": [
+     0.952243317734483,
+     -0.4832190252834594,
+     -0.7409189863628596
+    ],
+    "tip_after_hold_mm": [
+     0.9534617037080945,
+     -0.4875524521354806,
+     -0.7554712635809424
+    ],
+    "penetration_mm": 0.0008309542619500173,
+    "aborted": false,
+    "abort_reason": null,
+    "depth_ok": false,
+    "centre_ok": false,
+    "held_ok": false,
+    "safe_ok": true,
+    "success": false,
+    "reason": "success_definition"
+   },
+   {
+    "id": 4,
+    "controller": "oracle_teacher_v8",
+    "jack_shift_mm": [
+     -0.87,
+     -1.197,
+     0.573
+    ],
+    "jack_rot_deg": [
+     0.317,
+     3.172,
+     4.875
+    ],
+    "grasp_shift_mm": [
+     0.015,
+     0.179,
+     -0.442
+    ],
+    "grasp_rot_deg": [
+     1.688,
+     -1.111,
+     -4.817
+    ],
+    "steps": 80,
+    "first_action": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "start_tip_mm": [
+     -0.059442792636296704,
+     -0.04054400657962573,
+     -5.9330920928645785
+    ],
+    "tip_before_hold_mm": [
+     -0.2056846339286017,
+     0.08950807213138103,
+     -1.6165477887657986
+    ],
+    "tip_after_hold_mm": [
+     -0.20779197298465002,
+     0.09082695941460724,
+     -1.6188568278118765
+    ],
+    "penetration_mm": 0.004103465382862435,
+    "aborted": false,
+    "abort_reason": null,
+    "depth_ok": false,
+    "centre_ok": true,
+    "held_ok": false,
+    "safe_ok": true,
+    "success": false,
+    "reason": "success_definition"
+   },
+   {
+    "id": 5,
+    "controller": "oracle_teacher_v8",
+    "jack_shift_mm": [
+     -2.329,
+     0.266,
+     1.566
+    ],
+    "jack_rot_deg": [
+     -0.846,
+     3.051,
+     -1.063
+    ],
+    "grasp_shift_mm": [
+     -0.779,
+     -0.291,
+     1.366
+    ],
+    "grasp_rot_deg": [
+     2.646,
+     -1.707,
+     4.075
+    ],
+    "steps": 50,
+    "first_action": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "start_tip_mm": [
+     -0.06113188243983547,
+     -0.010121664830066088,
+     -6.034386136256731
+    ],
+    "tip_before_hold_mm": [
+     0.8315555085298826,
+     0.06937463811235514,
+     0.4700666543612786
+    ],
+    "tip_after_hold_mm": [
+     0.8306903809569277,
+     0.0702677677266346,
+     0.4733290921596911
+    ],
+    "penetration_mm": 1.507974713143181,
+    "aborted": true,
+    "abort_reason": "penetration_1.504_mm",
+    "depth_ok": false,
+    "centre_ok": false,
+    "held_ok": false,
+    "safe_ok": false,
+    "success": false,
+    "reason": "penetration_1.504_mm"
+   },
+   {
+    "id": 6,
+    "controller": "oracle_teacher_v8",
+    "jack_shift_mm": [
+     -2.478,
+     1.998,
+     -0.564
+    ],
+    "jack_rot_deg": [
+     -1.386,
+     2.367,
+     1.332
+    ],
+    "grasp_shift_mm": [
+     0.011,
+     -0.035,
+     0.752
+    ],
+    "grasp_rot_deg": [
+     0.818,
+     0.246,
+     -3.6
+    ],
+    "steps": 80,
+    "first_action": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "start_tip_mm": [
+     -0.02535635459016694,
+     -0.07948094683631925,
+     -5.977579458550652
+    ],
+    "tip_before_hold_mm": [
+     -0.5552865765228454,
+     0.2090891427152554,
+     -1.0025226578817548
+    ],
+    "tip_after_hold_mm": [
+     -0.5558045276547741,
+     0.20962315952742505,
+     -1.0021431944530756
+    ],
+    "penetration_mm": 2.2927167729541383e-05,
+    "aborted": false,
+    "abort_reason": null,
+    "depth_ok": false,
+    "centre_ok": false,
+    "held_ok": false,
+    "safe_ok": true,
+    "success": false,
+    "reason": "success_definition"
+   },
+   {
+    "id": 7,
+    "controller": "oracle_teacher_v8",
+    "jack_shift_mm": [
+     1.449,
+     -1.338,
+     -1.794
+    ],
+    "jack_rot_deg": [
+     -0.929,
+     -1.887,
+     -4.098
+    ],
+    "grasp_shift_mm": [
+     0.874,
+     0.23,
+     -0.659
+    ],
+    "grasp_rot_deg": [
+     1.648,
+     2.003,
+     -3.312
+    ],
+    "steps": 7,
+    "first_action": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "start_tip_mm": [
+     -0.013380698364082177,
+     0.11562546092533724,
+     -5.985288458347837
+    ],
+    "tip_before_hold_mm": [
+     0.13212409313900775,
+     -0.020879656042763206,
+     -0.004063341748128391
+    ],
+    "tip_after_hold_mm": [
+     0.1329500629042718,
+     -0.020091089891118713,
+     0.03202883131731005
+    ],
+    "penetration_mm": 0.31035659265588306,
+    "aborted": true,
+    "abort_reason": "penetration_0.274_mm",
+    "depth_ok": false,
+    "centre_ok": true,
+    "held_ok": false,
+    "safe_ok": false,
+    "success": false,
+    "reason": "penetration_0.274_mm"
+   },
+   {
+    "id": 8,
+    "controller": "oracle_teacher_v8",
+    "jack_shift_mm": [
+     -2.641,
+     3.038,
+     -1.208
+    ],
+    "jack_rot_deg": [
+     1.619,
+     4.02,
+     2.566
+    ],
+    "grasp_shift_mm": [
+     0.297,
+     0.039,
+     -0.416
+    ],
+    "grasp_rot_deg": [
+     2.513,
+     2.961,
+     -4.628
+    ],
+    "steps": 80,
+    "first_action": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "start_tip_mm": [
+     -0.09331104610696417,
+     -0.10768182867895715,
+     -5.961640801201762
+    ],
+    "tip_before_hold_mm": [
+     -0.2779143793716077,
+     0.23868852921824293,
+     -1.7025105652867523
+    ],
+    "tip_after_hold_mm": [
+     -0.2772599727078606,
+     0.23902697981947885,
+     -1.7026626852188476
+    ],
+    "penetration_mm": 0.0,
+    "aborted": false,
+    "abort_reason": null,
+    "depth_ok": false,
+    "centre_ok": true,
+    "held_ok": false,
+    "safe_ok": true,
+    "success": false,
+    "reason": "success_definition"
+   },
+   {
+    "id": 9,
+    "controller": "oracle_teacher_v8",
+    "jack_shift_mm": [
+     1.146,
+     -0.963,
+     -3.407
+    ],
+    "jack_rot_deg": [
+     1.409,
+     3.715,
+     -4.158
+    ],
+    "grasp_shift_mm": [
+     -0.722,
+     0.025,
+     0.184
+    ],
+    "grasp_rot_deg": [
+     -1.638,
+     2.285,
+     0.075
+    ],
+    "steps": 71,
+    "first_action": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "start_tip_mm": [
+     0.06903868977777006,
+     0.06405019373186688,
+     -6.07479191472271
+    ],
+    "tip_before_hold_mm": [
+     -0.5735610755533693,
+     1.5770746956698147,
+     -1.3765553846531997
+    ],
+    "tip_after_hold_mm": [
+     0.20803975987457313,
+     1.656234123130585,
+     -1.2400582533775295
+    ],
+    "penetration_mm": 0.8026949026729172,
+    "aborted": true,
+    "abort_reason": "penetration_0.537_mm",
+    "depth_ok": false,
+    "centre_ok": false,
+    "held_ok": false,
+    "safe_ok": false,
+    "success": false,
+    "reason": "penetration_0.537_mm"
+   },
+   {
+    "id": 10,
+    "controller": "oracle_teacher_v8",
+    "jack_shift_mm": [
+     -2.954,
+     3.657,
+     4.3
+    ],
+    "jack_rot_deg": [
+     -1.571,
+     -4.981,
+     -4.211
+    ],
+    "grasp_shift_mm": [
+     0.969,
+     -0.144,
+     1.92
+    ],
+    "grasp_rot_deg": [
+     -2.946,
+     0.652,
+     0.835
+    ],
+    "steps": 80,
+    "first_action": [
+     0.24050922515775341,
+     -0.49387202180072726,
+     0.0
+    ],
+    "start_tip_mm": [
+     -0.24050922515775341,
+     0.49387202180072726,
+     -5.9524283037063475
+    ],
+    "tip_before_hold_mm": [
+     -5.272681866204332,
+     -8.808492032828193,
+     -1.9432772512475993
+    ],
+    "tip_after_hold_mm": [
+     -5.459998426047774,
+     -8.785909089993313,
+     -1.9217517865721123
+    ],
+    "penetration_mm": 0.1143090257524925,
+    "aborted": false,
+    "abort_reason": null,
+    "depth_ok": false,
+    "centre_ok": false,
+    "held_ok": false,
+    "safe_ok": false,
+    "success": false,
+    "reason": "success_definition"
+   },
+   {
+    "id": 11,
+    "controller": "oracle_teacher_v8",
+    "jack_shift_mm": [
+     -2.003,
+     -3.791,
+     2.85
+    ],
+    "jack_rot_deg": [
+     -0.112,
+     -4.943,
+     -2.682
+    ],
+    "grasp_shift_mm": [
+     0.127,
+     0.242,
+     -1.812
+    ],
+    "grasp_rot_deg": [
+     2.204,
+     -2.033,
+     3.137
+    ],
+    "steps": 80,
+    "first_action": [
+     0.2255581232367132,
+     0.04085687463494664,
+     0.0
+    ],
+    "start_tip_mm": [
+     -0.2255581232367132,
+     -0.04085687463494664,
+     -6.047446817922076
+    ],
+    "tip_before_hold_mm": [
+     0.6569394050902622,
+     -0.9161424233258206,
+     -1.0017960423303052
+    ],
+    "tip_after_hold_mm": [
+     0.6584665046513727,
+     -0.9165440875469055,
+     -1.0119541576084634
+    ],
+    "penetration_mm": 0.0002637019965121675,
+    "aborted": false,
+    "abort_reason": null,
+    "depth_ok": false,
+    "centre_ok": false,
+    "held_ok": false,
+    "safe_ok": true,
+    "success": false,
+    "reason": "success_definition"
+   },
+   {
+    "id": 12,
+    "controller": "oracle_teacher_v8",
+    "jack_shift_mm": [
+     1.717,
+     -1.706,
+     1.687
+    ],
+    "jack_rot_deg": [
+     1.398,
+     2.091,
+     1.512
+    ],
+    "grasp_shift_mm": [
+     -0.451,
+     0.217,
+     0.004
+    ],
+    "grasp_rot_deg": [
+     -2.029,
+     0.225,
+     0.444
+    ],
+    "steps": 14,
+    "first_action": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "start_tip_mm": [
+     0.09406905026235202,
+     0.00019017999216153908,
+     -5.968566329477564
+    ],
+    "tip_before_hold_mm": [
+     0.31785331047376464,
+     0.011403408148896732,
+     -0.15957228969615267
+    ],
+    "tip_after_hold_mm": [
+     0.3176506638294663,
+     0.011444104247485855,
+     -0.15930702211858216
+    ],
+    "penetration_mm": 0.10903427724222128,
+    "aborted": true,
+    "abort_reason": "penetration_0.108_mm",
+    "depth_ok": false,
+    "centre_ok": true,
+    "held_ok": false,
+    "safe_ok": false,
+    "success": false,
+    "reason": "penetration_0.108_mm"
+   },
+   {
+    "id": 13,
+    "controller": "oracle_teacher_v8",
+    "jack_shift_mm": [
+     -2.915,
+     -4.601,
+     4.739
+    ],
+    "jack_rot_deg": [
+     -1.56,
+     -3.964,
+     3.853
+    ],
+    "grasp_shift_mm": [
+     0.145,
+     0.293,
+     0.985
+    ],
+    "grasp_rot_deg": [
+     0.801,
+     -0.609,
+     -4.421
+    ],
+    "steps": 80,
+    "first_action": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "start_tip_mm": [
+     -0.1291366518274134,
+     0.16739519296037064,
+     -6.012832685862779
+    ],
+    "tip_before_hold_mm": [
+     -0.6645806230528434,
+     -0.2652293673298528,
+     -1.0141319453974562
+    ],
+    "tip_after_hold_mm": [
+     -0.664492694958857,
+     -0.2643880774601884,
+     -1.0136087371205305
+    ],
+    "penetration_mm": 0.001657531828229442,
+    "aborted": false,
+    "abort_reason": null,
+    "depth_ok": false,
+    "centre_ok": false,
+    "held_ok": false,
+    "safe_ok": true,
+    "success": false,
+    "reason": "success_definition"
+   },
+   {
+    "id": 14,
+    "controller": "oracle_teacher_v8",
+    "jack_shift_mm": [
+     2.016,
+     2.582,
+     -4.47
+    ],
+    "jack_rot_deg": [
+     -1.346,
+     0.599,
+     -3.701
+    ],
+    "grasp_shift_mm": [
+     0.935,
+     -0.01,
+     -1.727
+    ],
+    "grasp_rot_deg": [
+     -0.973,
+     2.205,
+     3.834
+    ],
+    "steps": 8,
+    "first_action": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "start_tip_mm": [
+     0.11153798188237585,
+     -0.04701631414243731,
+     -5.960852880066925
+    ],
+    "tip_before_hold_mm": [
+     -0.0014497661275925111,
+     -0.0027378397925840493,
+     0.015266159934745893
+    ],
+    "tip_after_hold_mm": [
+     -0.04658688098893582,
+     -0.0004184617152960639,
+     0.0542484241246588
+    ],
+    "penetration_mm": 0.2685628973513354,
+    "aborted": true,
+    "abort_reason": "penetration_0.230_mm",
+    "depth_ok": false,
+    "centre_ok": true,
+    "held_ok": false,
+    "safe_ok": false,
+    "success": false,
+    "reason": "penetration_0.230_mm"
+   },
+   {
+    "id": 15,
+    "controller": "oracle_teacher_v8",
+    "jack_shift_mm": [
+     -2.531,
+     -5.286,
+     -4.061
+    ],
+    "jack_rot_deg": [
+     1.594,
+     1.657,
+     4.993
+    ],
+    "grasp_shift_mm": [
+     -0.716,
+     0.198,
+     -1.18
+    ],
+    "grasp_rot_deg": [
+     1.754,
+     2.359,
+     -0.025
+    ],
+    "steps": 7,
+    "first_action": [
+     0.2524419221677371,
+     -0.01128453936743469,
+     0.0
+    ],
+    "start_tip_mm": [
+     -0.2524419221677371,
+     0.01128453936743469,
+     -5.881977773498248
+    ],
+    "tip_before_hold_mm": [
+     -0.0034252447317223433,
+     0.00016506285887814623,
+     0.07281549054938274
+    ],
+    "tip_after_hold_mm": [
+     -0.0651303646014012,
+     0.006161976145789712,
+     0.10686457046499287
+    ],
+    "penetration_mm": 0.42036692211356635,
+    "aborted": true,
+    "abort_reason": "penetration_0.387_mm",
+    "depth_ok": false,
+    "centre_ok": true,
+    "held_ok": false,
+    "safe_ok": false,
+    "success": false,
+    "reason": "penetration_0.387_mm"
+   }
+  ],
+  "successes": 0,
+  "n": 16
+ },
+ "policy": {
+  "controller": "insert_oracle_v12_round_0_oracle",
+  "checkpoint": "simulation/isaac/output/rl/insert_oracle_v12/model_round_0.pt",
+  "note": "Learned policy with the true tip. Not a perception-in-the-loop score.",
+  "rows": [
+   {
+    "id": 0,
+    "controller": "insert_oracle_v12_round_0_oracle",
+    "jack_shift_mm": [
+     -2.723,
+     -2.555,
+     4.9
+    ],
+    "jack_rot_deg": [
+     -1.51,
+     0.544,
+     2.129
+    ],
+    "grasp_shift_mm": [
+     0.752,
+     0.135,
+     -0.07
+    ],
+    "grasp_rot_deg": [
+     -1.836,
+     0.187,
+     0.937
+    ],
+    "steps": 9,
+    "first_action": [
+     0.09382371604442596,
+     0.007449109107255936,
+     0.17777840793132782
+    ],
+    "start_tip_mm": [
+     -0.10155081779486541,
+     -0.0010383379541829482,
+     -6.0159481667591
+    ],
+    "tip_before_hold_mm": [
+     -0.0061928413446765695,
+     0.014447548674398347,
+     -0.08235003678830344
+    ],
+    "tip_after_hold_mm": [
+     -0.03970438687149469,
+     0.013570959040212771,
+     -0.017641697626025188
+    ],
+    "penetration_mm": 0.18134090233478758,
+    "aborted": true,
+    "abort_reason": "penetration_0.117_mm",
+    "depth_ok": false,
+    "centre_ok": true,
+    "held_ok": false,
+    "safe_ok": false,
+    "success": false,
+    "reason": "penetration_0.117_mm"
+   },
+   {
+    "id": 1,
+    "controller": "insert_oracle_v12_round_0_oracle",
+    "jack_shift_mm": [
+     -0.343,
+     3.314,
+     1.17
+    ],
+    "jack_rot_deg": [
+     1.622,
+     -3.575,
+     0.49
+    ],
+    "grasp_shift_mm": [
+     0.785,
+     -0.138,
+     -0.98
+    ],
+    "grasp_rot_deg": [
+     0.328,
+     -2.158,
+     2.81
+    ],
+    "steps": 80,
+    "first_action": [
+     0.07885132730007172,
+     -0.0710563212633133,
+     0.17049674689769745
+    ],
+    "start_tip_mm": [
+     -0.08655573796384486,
+     0.07635889167024318,
+     -6.002675827106119
+    ],
+    "tip_before_hold_mm": [
+     -0.460210577159767,
+     -0.35228485021513223,
+     -1.2237883004083683
+    ],
+    "tip_after_hold_mm": [
+     -0.46262895672072313,
+     -0.3544628439271988,
+     -1.2278794830452022
+    ],
+    "penetration_mm": 0.0,
+    "aborted": false,
+    "abort_reason": null,
+    "depth_ok": false,
+    "centre_ok": true,
+    "held_ok": false,
+    "safe_ok": true,
+    "success": false,
+    "reason": "success_definition"
+   },
+   {
+    "id": 2,
+    "controller": "insert_oracle_v12_round_0_oracle",
+    "jack_shift_mm": [
+     -2.035,
+     -5.984,
+     -2.334
+    ],
+    "jack_rot_deg": [
+     0.508,
+     -3.38,
+     -2.501
+    ],
+    "grasp_shift_mm": [
+     -0.873,
+     0.043,
+     0.615
+    ],
+    "grasp_rot_deg": [
+     1.881,
+     -1.846,
+     -3.118
+    ],
+    "steps": 80,
+    "first_action": [
+     0.14286339282989502,
+     0.09136678278446198,
+     0.1643177717924118
+    ],
+    "start_tip_mm": [
+     -0.1494194015004835,
+     -0.08513244118510052,
+     -6.059985700063608
+    ],
+    "tip_before_hold_mm": [
+     -0.9415851140781722,
+     -0.6794175099255408,
+     -1.2106936456342532
+    ],
+    "tip_after_hold_mm": [
+     -0.9414366710976119,
+     -0.6799888313683521,
+     -1.2078180817799433
+    ],
+    "penetration_mm": 0.0007182043102790197,
+    "aborted": false,
+    "abort_reason": null,
+    "depth_ok": false,
+    "centre_ok": false,
+    "held_ok": false,
+    "safe_ok": true,
+    "success": false,
+    "reason": "success_definition"
+   },
+   {
+    "id": 3,
+    "controller": "insert_oracle_v12_round_0_oracle",
+    "jack_shift_mm": [
+     -0.339,
+     -2.731,
+     3.391
+    ],
+    "jack_rot_deg": [
+     1.04,
+     -3.11,
+     -1.026
+    ],
+    "grasp_shift_mm": [
+     -0.642,
+     0.14,
+     -1.708
+    ],
+    "grasp_rot_deg": [
+     2.619,
+     1.047,
+     4.225
+    ],
+    "steps": 80,
+    "first_action": [
+     0.10900743305683136,
+     0.15703299641609192,
+     0.15633849799633026
+    ],
+    "start_tip_mm": [
+     -0.11466771275156495,
+     -0.1506133533663613,
+     -6.0473139949510095
+    ],
+    "tip_before_hold_mm": [
+     0.6782163169619243,
+     -0.006812770846929828,
+     -0.49138761768513506
+    ],
+    "tip_after_hold_mm": [
+     0.6782391947489225,
+     -0.006761906653079963,
+     -0.4914963297502073
+    ],
+    "penetration_mm": 0.0,
+    "aborted": false,
+    "abort_reason": null,
+    "depth_ok": false,
+    "centre_ok": false,
+    "held_ok": false,
+    "safe_ok": true,
+    "success": false,
+    "reason": "success_definition"
+   },
+   {
+    "id": 4,
+    "controller": "insert_oracle_v12_round_0_oracle",
+    "jack_shift_mm": [
+     -0.87,
+     -1.197,
+     0.573
+    ],
+    "jack_rot_deg": [
+     0.317,
+     3.172,
+     4.875
+    ],
+    "grasp_shift_mm": [
+     0.015,
+     0.179,
+     -0.442
+    ],
+    "grasp_rot_deg": [
+     1.688,
+     -1.111,
+     -4.817
+    ],
+    "steps": 80,
+    "first_action": [
+     0.05023433268070221,
+     0.04782666638493538,
+     0.1848934143781662
+    ],
+    "start_tip_mm": [
+     -0.059442792636296704,
+     -0.04054400657962573,
+     -5.9330920928645785
+    ],
+    "tip_before_hold_mm": [
+     -0.19108107858500922,
+     0.041754833311962586,
+     -1.315044837021162
+    ],
+    "tip_after_hold_mm": [
+     -0.19340956765405426,
+     0.04262828176617231,
+     -1.3177814306203905
+    ],
+    "penetration_mm": 0.0,
+    "aborted": false,
+    "abort_reason": null,
+    "depth_ok": false,
+    "centre_ok": true,
+    "held_ok": false,
+    "safe_ok": true,
+    "success": false,
+    "reason": "success_definition"
+   },
+   {
+    "id": 5,
+    "controller": "insert_oracle_v12_round_0_oracle",
+    "jack_shift_mm": [
+     -2.329,
+     0.266,
+     1.566
+    ],
+    "jack_rot_deg": [
+     -0.846,
+     3.051,
+     -1.063
+    ],
+    "grasp_shift_mm": [
+     -0.779,
+     -0.291,
+     1.366
+    ],
+    "grasp_rot_deg": [
+     2.646,
+     -1.707,
+     4.075
+    ],
+    "steps": 31,
+    "first_action": [
+     0.05434331297874451,
+     0.016701143234968185,
+     0.1780177801847458
+    ],
+    "start_tip_mm": [
+     -0.06113188243983547,
+     -0.010121664830066088,
+     -6.034386136256731
+    ],
+    "tip_before_hold_mm": [
+     0.645495508004662,
+     -0.11965385265323356,
+     0.0985084202538844
+    ],
+    "tip_after_hold_mm": [
+     0.6457409664323566,
+     -0.12035295706785618,
+     0.10254413802401885
+    ],
+    "penetration_mm": 0.801635039397187,
+    "aborted": true,
+    "abort_reason": "penetration_0.791_mm",
+    "depth_ok": false,
+    "centre_ok": false,
+    "held_ok": false,
+    "safe_ok": false,
+    "success": false,
+    "reason": "penetration_0.791_mm"
+   },
+   {
+    "id": 6,
+    "controller": "insert_oracle_v12_round_0_oracle",
+    "jack_shift_mm": [
+     -2.478,
+     1.998,
+     -0.564
+    ],
+    "jack_rot_deg": [
+     -1.386,
+     2.367,
+     1.332
+    ],
+    "grasp_shift_mm": [
+     0.011,
+     -0.035,
+     0.752
+    ],
+    "grasp_rot_deg": [
+     0.818,
+     0.246,
+     -3.6
+    ],
+    "steps": 80,
+    "first_action": [
+     0.017849290743470192,
+     0.08696158230304718,
+     0.18102006614208221
+    ],
+    "start_tip_mm": [
+     -0.02535635459016694,
+     -0.07948094683631925,
+     -5.977579458550652
+    ],
+    "tip_before_hold_mm": [
+     -0.5169377952932014,
+     0.2707822185191661,
+     -1.7170230274371479
+    ],
+    "tip_after_hold_mm": [
+     -0.5184298532842774,
+     0.2710236965853064,
+     -1.7195446901508982
+    ],
+    "penetration_mm": 0.001224301473545295,
+    "aborted": false,
+    "abort_reason": null,
+    "depth_ok": false,
+    "centre_ok": false,
+    "held_ok": false,
+    "safe_ok": true,
+    "success": false,
+    "reason": "success_definition"
+   },
+   {
+    "id": 7,
+    "controller": "insert_oracle_v12_round_0_oracle",
+    "jack_shift_mm": [
+     1.449,
+     -1.338,
+     -1.794
+    ],
+    "jack_rot_deg": [
+     -0.929,
+     -1.887,
+     -4.098
+    ],
+    "grasp_shift_mm": [
+     0.874,
+     0.23,
+     -0.659
+    ],
+    "grasp_rot_deg": [
+     1.648,
+     2.003,
+     -3.312
+    ],
+    "steps": 80,
+    "first_action": [
+     0.006646605208516121,
+     -0.11152383685112,
+     0.1544356793165207
+    ],
+    "start_tip_mm": [
+     -0.013380698364082177,
+     0.11562546092533724,
+     -5.985288458347837
+    ],
+    "tip_before_hold_mm": [
+     0.6791673960700462,
+     -0.0076261740464232675,
+     -0.3378374662700856
+    ],
+    "tip_after_hold_mm": [
+     0.6794130311602864,
+     -0.007622538763751158,
+     -0.33806205903352815
+    ],
+    "penetration_mm": 0.00037126918007593206,
+    "aborted": false,
+    "abort_reason": null,
+    "depth_ok": false,
+    "centre_ok": false,
+    "held_ok": false,
+    "safe_ok": true,
+    "success": false,
+    "reason": "success_definition"
+   },
+   {
+    "id": 8,
+    "controller": "insert_oracle_v12_round_0_oracle",
+    "jack_shift_mm": [
+     -2.641,
+     3.038,
+     -1.208
+    ],
+    "jack_rot_deg": [
+     1.619,
+     4.02,
+     2.566
+    ],
+    "grasp_shift_mm": [
+     0.297,
+     0.039,
+     -0.416
+    ],
+    "grasp_rot_deg": [
+     2.513,
+     2.961,
+     -4.628
+    ],
+    "steps": 80,
+    "first_action": [
+     0.0850057452917099,
+     0.11489202082157135,
+     0.17390994727611542
+    ],
+    "start_tip_mm": [
+     -0.09331104610696417,
+     -0.10768182867895715,
+     -5.961640801201762
+    ],
+    "tip_before_hold_mm": [
+     -0.4750104024254659,
+     0.27555987760175676,
+     -1.9199167234050796
+    ],
+    "tip_after_hold_mm": [
+     -0.47677026410478107,
+     0.2756007979521392,
+     -1.9228878913760683
+    ],
+    "penetration_mm": 0.000385872427165315,
+    "aborted": false,
+    "abort_reason": null,
+    "depth_ok": false,
+    "centre_ok": true,
+    "held_ok": false,
+    "safe_ok": true,
+    "success": false,
+    "reason": "success_definition"
+   },
+   {
+    "id": 9,
+    "controller": "insert_oracle_v12_round_0_oracle",
+    "jack_shift_mm": [
+     1.146,
+     -0.963,
+     -3.407
+    ],
+    "jack_rot_deg": [
+     1.409,
+     3.715,
+     -4.158
+    ],
+    "grasp_shift_mm": [
+     -0.722,
+     0.025,
+     0.184
+    ],
+    "grasp_rot_deg": [
+     -1.638,
+     2.285,
+     0.075
+    ],
+    "steps": 80,
+    "first_action": [
+     -0.07302947342395782,
+     -0.059395622462034225,
+     0.15357665717601776
+    ],
+    "start_tip_mm": [
+     0.06903868977777006,
+     0.06405019373186688,
+     -6.07479191472271
+    ],
+    "tip_before_hold_mm": [
+     0.5067694926337851,
+     0.11687810025345913,
+     -0.7456377812144477
+    ],
+    "tip_after_hold_mm": [
+     -0.17925951644280624,
+     1.5059513064446597,
+     -1.2163906192875218
+    ],
+    "penetration_mm": 0.8189160996815028,
+    "aborted": false,
+    "abort_reason": null,
+    "depth_ok": false,
+    "centre_ok": false,
+    "held_ok": false,
+    "safe_ok": false,
+    "success": false,
+    "reason": "success_definition"
+   },
+   {
+    "id": 10,
+    "controller": "insert_oracle_v12_round_0_oracle",
+    "jack_shift_mm": [
+     -2.954,
+     3.657,
+     4.3
+    ],
+    "jack_rot_deg": [
+     -1.571,
+     -4.981,
+     -4.211
+    ],
+    "grasp_shift_mm": [
+     0.969,
+     -0.144,
+     1.92
+    ],
+    "grasp_rot_deg": [
+     -2.946,
+     0.652,
+     0.835
+    ],
+    "steps": 80,
+    "first_action": [
+     0.23269717395305634,
+     -0.4971393942832947,
+     0.02012590877711773
+    ],
+    "start_tip_mm": [
+     -0.24050922515775341,
+     0.49387202180072726,
+     -5.9524283037063475
+    ],
+    "tip_before_hold_mm": [
+     -0.18374089962688855,
+     -0.2012788485963382,
+     -0.7365953670377401
+    ],
+    "tip_after_hold_mm": [
+     0.3325448618547999,
+     -0.4930421433025356,
+     -1.3724885927571817
+    ],
+    "penetration_mm": 0.1593628435375795,
+    "aborted": false,
+    "abort_reason": null,
+    "depth_ok": false,
+    "centre_ok": true,
+    "held_ok": false,
+    "safe_ok": false,
+    "success": false,
+    "reason": "success_definition"
+   },
+   {
+    "id": 11,
+    "controller": "insert_oracle_v12_round_0_oracle",
+    "jack_shift_mm": [
+     -2.003,
+     -3.791,
+     2.85
+    ],
+    "jack_rot_deg": [
+     -0.112,
+     -4.943,
+     -2.682
+    ],
+    "grasp_shift_mm": [
+     0.127,
+     0.242,
+     -1.812
+    ],
+    "grasp_rot_deg": [
+     2.204,
+     -2.033,
+     3.137
+    ],
+    "steps": 80,
+    "first_action": [
+     0.21750500798225403,
+     0.046273138374090195,
+     0.15987543761730194
+    ],
+    "start_tip_mm": [
+     -0.2255581232367132,
+     -0.04085687463494664,
+     -6.047446817922076
+    ],
+    "tip_before_hold_mm": [
+     0.7141038869947353,
+     -0.03479290379478084,
+     -0.6168630599684977
+    ],
+    "tip_after_hold_mm": [
+     0.7141957452979214,
+     -0.034751507228932,
+     -0.6169807391375737
+    ],
+    "penetration_mm": 0.0,
+    "aborted": false,
+    "abort_reason": null,
+    "depth_ok": false,
+    "centre_ok": false,
+    "held_ok": false,
+    "safe_ok": true,
+    "success": false,
+    "reason": "success_definition"
+   },
+   {
+    "id": 12,
+    "controller": "insert_oracle_v12_round_0_oracle",
+    "jack_shift_mm": [
+     1.717,
+     -1.706,
+     1.687
+    ],
+    "jack_rot_deg": [
+     1.398,
+     2.091,
+     1.512
+    ],
+    "grasp_shift_mm": [
+     -0.451,
+     0.217,
+     0.004
+    ],
+    "grasp_rot_deg": [
+     -2.029,
+     0.225,
+     0.444
+    ],
+    "steps": 8,
+    "first_action": [
+     -0.10072009265422821,
+     0.006136108189821243,
+     0.17123357951641083
+    ],
+    "start_tip_mm": [
+     0.09406905026235202,
+     0.00019017999216153908,
+     -5.968566329477564
+    ],
+    "tip_before_hold_mm": [
+     0.09360847445488707,
+     0.005903926764991817,
+     -0.06672706929916616
+    ],
+    "tip_after_hold_mm": [
+     0.09371611775471633,
+     0.013721168686967565,
+     -0.04026780282501141
+    ],
+    "penetration_mm": 0.1833337066527511,
+    "aborted": true,
+    "abort_reason": "penetration_0.156_mm",
+    "depth_ok": false,
+    "centre_ok": true,
+    "held_ok": false,
+    "safe_ok": false,
+    "success": false,
+    "reason": "penetration_0.156_mm"
+   },
+   {
+    "id": 13,
+    "controller": "insert_oracle_v12_round_0_oracle",
+    "jack_shift_mm": [
+     -2.915,
+     -4.601,
+     4.739
+    ],
+    "jack_rot_deg": [
+     -1.56,
+     -3.964,
+     3.853
+    ],
+    "grasp_shift_mm": [
+     0.145,
+     0.293,
+     0.985
+    ],
+    "grasp_rot_deg": [
+     0.801,
+     -0.609,
+     -4.421
+    ],
+    "steps": 70,
+    "first_action": [
+     0.12192082405090332,
+     -0.16422538459300995,
+     0.14741329848766327
+    ],
+    "start_tip_mm": [
+     -0.1291366518274134,
+     0.16739519296037064,
+     -6.012832685862779
+    ],
+    "tip_before_hold_mm": [
+     -0.6548918928719893,
+     -0.5773064783128958,
+     -0.9258722106530448
+    ],
+    "tip_after_hold_mm": [
+     -0.6626610480576917,
+     -0.5804204974821647,
+     -0.9332756572121848
+    ],
+    "penetration_mm": 0.0058410305306306745,
+    "aborted": false,
+    "abort_reason": null,
+    "depth_ok": false,
+    "centre_ok": false,
+    "held_ok": false,
+    "safe_ok": true,
+    "success": false,
+    "reason": "tip_step_1.00_gt_1.0"
+   },
+   {
+    "id": 14,
+    "controller": "insert_oracle_v12_round_0_oracle",
+    "jack_shift_mm": [
+     2.016,
+     2.582,
+     -4.47
+    ],
+    "jack_rot_deg": [
+     -1.346,
+     0.599,
+     -3.701
+    ],
+    "grasp_shift_mm": [
+     0.935,
+     -0.01,
+     -1.727
+    ],
+    "grasp_rot_deg": [
+     -0.973,
+     2.205,
+     3.834
+    ],
+    "steps": 8,
+    "first_action": [
+     -0.1182747334241867,
+     0.054124850779771805,
+     0.17620639503002167
+    ],
+    "start_tip_mm": [
+     0.11153798188237585,
+     -0.04701631414243731,
+     -5.960852880066925
+    ],
+    "tip_before_hold_mm": [
+     -0.013879188726820257,
+     0.0005567913392229631,
+     0.06385598460650899
+    ],
+    "tip_after_hold_mm": [
+     -0.044822324291607374,
+     0.010173516345439535,
+     0.09694038413671224
+    ],
+    "penetration_mm": 0.3115694739105327,
+    "aborted": true,
+    "abort_reason": "penetration_0.278_mm",
+    "depth_ok": false,
+    "centre_ok": true,
+    "held_ok": false,
+    "safe_ok": false,
+    "success": false,
+    "reason": "penetration_0.278_mm"
+   },
+   {
+    "id": 15,
+    "controller": "insert_oracle_v12_round_0_oracle",
+    "jack_shift_mm": [
+     -2.531,
+     -5.286,
+     -4.061
+    ],
+    "jack_rot_deg": [
+     1.594,
+     1.657,
+     4.993
+    ],
+    "grasp_shift_mm": [
+     -0.716,
+     0.198,
+     -1.18
+    ],
+    "grasp_rot_deg": [
+     1.754,
+     2.359,
+     -0.025
+    ],
+    "steps": 80,
+    "first_action": [
+     0.23983503878116608,
+     -0.005953054875135422,
+     0.17211250960826874
+    ],
+    "start_tip_mm": [
+     -0.2524419221677371,
+     0.01128453936743469,
+     -5.881977773498248
+    ],
+    "tip_before_hold_mm": [
+     -0.2630958287800217,
+     -0.0015101997024871087,
+     -1.1430138156885428
+    ],
+    "tip_after_hold_mm": [
+     -0.26316098008613564,
+     -0.0014814743496426898,
+     -1.1432840165631064
+    ],
+    "penetration_mm": 0.0,
+    "aborted": false,
+    "abort_reason": null,
+    "depth_ok": false,
+    "centre_ok": true,
+    "held_ok": false,
+    "safe_ok": true,
+    "success": false,
+    "reason": "success_definition"
+   }
+  ],
+  "successes": 0,
+  "n": 16
+ },
+ "gpu_this_process_mib": 1645
+}

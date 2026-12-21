@@ -1,0 +1,22 @@
+{
+ "label": "VISUAL: Isaac Lab playback of insert_oracle_v12 round 0. Not a new score.",
+ "checkpoint": "simulation/isaac/output/rl/insert_oracle_v12/model_round_0.pt",
+ "offset_mm": [
+  0.8,
+  0.0
+ ],
+ "start_tip_mm": [
+  0.795857602226864,
+  -0.009118849630473415,
+  -6.012233595575401
+ ],
+ "tip_mm": [
+  0.12694923944657466,
+  -0.055057193841022076,
+  1.0125031751054836
+ ],
+ "success": false,
+ "aborted": true,
+ "penetration_mm": 1.701405524381694,
+ "steps": 47
+}

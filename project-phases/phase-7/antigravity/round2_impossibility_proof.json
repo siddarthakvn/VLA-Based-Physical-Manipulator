@@ -1,0 +1,310 @@
+{
+  "elbow_down_solutions_found": 0,
+  "pfaffian_feasible_count": 3,
+  "rows": [
+    {
+      "id": 0,
+      "base_roll_deg": -5.265,
+      "pfaffian_min_ov_mm": 0.1435,
+      "pfaffian_best_lat_yaw_roll": [
+        -0.25,
+        -2.05,
+        -0.187
+      ],
+      "feasible_le_0p1": false,
+      "n_vec": [
+        0.16349,
+        0.92798,
+        0.06946,
+        0.29981,
+        -0.04607,
+        0.12365
+      ]
+    },
+    {
+      "id": 1,
+      "base_roll_deg": 12.213,
+      "pfaffian_min_ov_mm": 0.4733,
+      "pfaffian_best_lat_yaw_roll": [
+        0.475,
+        3.9,
+        2.229
+      ],
+      "feasible_le_0p1": false,
+      "n_vec": [
+        -0.25554,
+        0.90905,
+        -0.0693,
+        0.29275,
+        0.06465,
+        0.11683
+      ]
+    },
+    {
+      "id": 2,
+      "base_roll_deg": 15.828,
+      "pfaffian_min_ov_mm": 0.5507,
+      "pfaffian_best_lat_yaw_roll": [
+        0.475,
+        3.9,
+        3.709
+      ],
+      "feasible_le_0p1": false,
+      "n_vec": [
+        -0.4686,
+        0.81706,
+        -0.14047,
+        0.26541,
+        0.12261,
+        0.08725
+      ]
+    },
+    {
+      "id": 3,
+      "base_roll_deg": 24.358,
+      "pfaffian_min_ov_mm": 0.9922,
+      "pfaffian_best_lat_yaw_roll": [
+        0.5,
+        4.0,
+        11.614
+      ],
+      "feasible_le_0p1": false,
+      "n_vec": [
+        -0.46887,
+        0.81607,
+        -0.14926,
+        0.26251,
+        0.12615,
+        0.08422
+      ]
+    },
+    {
+      "id": 4,
+      "base_roll_deg": -6.906,
+      "pfaffian_min_ov_mm": 0.2873,
+      "pfaffian_best_lat_yaw_roll": [
+        -0.2,
+        -1.65,
+        -3.702
+      ],
+      "feasible_le_0p1": false,
+      "n_vec": [
+        0.06877,
+        0.94068,
+        -0.00179,
+        0.29384,
+        -0.01125,
+        0.15467
+      ]
+    },
+    {
+      "id": 5,
+      "base_roll_deg": 2.109,
+      "pfaffian_min_ov_mm": 0.0,
+      "pfaffian_best_lat_yaw_roll": [
+        0.05,
+        0.35,
+        1.108
+      ],
+      "feasible_le_0p1": true,
+      "n_vec": [
+        0.04598,
+        0.94223,
+        -0.03595,
+        0.31042,
+        -0.00734,
+        0.11128
+      ]
+    },
+    {
+      "id": 6,
+      "base_roll_deg": -9.371,
+      "pfaffian_min_ov_mm": 0.3541,
+      "pfaffian_best_lat_yaw_roll": [
+        -0.475,
+        -3.9,
+        -0.082
+      ],
+      "feasible_le_0p1": false,
+      "n_vec": [
+        0.15586,
+        0.93069,
+        0.02302,
+        0.30137,
+        -0.03807,
+        0.12927
+      ]
+    },
+    {
+      "id": 7,
+      "base_roll_deg": 8.898,
+      "pfaffian_min_ov_mm": 0.1807,
+      "pfaffian_best_lat_yaw_roll": [
+        0.3,
+        2.4,
+        -0.003
+      ],
+      "feasible_le_0p1": false,
+      "n_vec": [
+        -0.32232,
+        0.88882,
+        -0.08785,
+        0.29108,
+        0.08502,
+        0.08021
+      ]
+    },
+    {
+      "id": 8,
+      "base_roll_deg": -7.354,
+      "pfaffian_min_ov_mm": 0.2736,
+      "pfaffian_best_lat_yaw_roll": [
+        -0.375,
+        -3.05,
+        -0.369
+      ],
+      "feasible_le_0p1": false,
+      "n_vec": [
+        0.10371,
+        0.93844,
+        -0.00393,
+        0.30044,
+        -0.018,
+        0.13408
+      ]
+    },
+    {
+      "id": 9,
+      "base_roll_deg": -14.97,
+      "pfaffian_min_ov_mm": 0.4924,
+      "pfaffian_best_lat_yaw_roll": [
+        -0.475,
+        -3.9,
+        -2.586
+      ],
+      "feasible_le_0p1": false,
+      "n_vec": [
+        0.40695,
+        0.85285,
+        0.09612,
+        0.28037,
+        -0.10515,
+        0.09017
+      ]
+    },
+    {
+      "id": 10,
+      "base_roll_deg": 3.277,
+      "pfaffian_min_ov_mm": 0.0,
+      "pfaffian_best_lat_yaw_roll": [
+        0.1,
+        0.8,
+        0.107
+      ],
+      "feasible_le_0p1": true,
+      "n_vec": [
+        -0.0871,
+        0.94143,
+        0.02648,
+        0.314,
+        0.01654,
+        0.08094
+      ]
+    },
+    {
+      "id": 11,
+      "base_roll_deg": 28.416,
+      "pfaffian_min_ov_mm": 1.2685,
+      "pfaffian_best_lat_yaw_roll": [
+        0.5,
+        4.0,
+        14.823
+      ],
+      "feasible_le_0p1": false,
+      "n_vec": [
+        -0.55952,
+        0.75433,
+        -0.18161,
+        0.241,
+        0.14701,
+        0.07251
+      ]
+    },
+    {
+      "id": 12,
+      "base_roll_deg": -7.002,
+      "pfaffian_min_ov_mm": 0.2405,
+      "pfaffian_best_lat_yaw_roll": [
+        -0.35,
+        -2.85,
+        -0.21
+      ],
+      "feasible_le_0p1": false,
+      "n_vec": [
+        0.24194,
+        0.91079,
+        0.09279,
+        0.29004,
+        -0.06102,
+        0.1244
+      ]
+    },
+    {
+      "id": 13,
+      "base_roll_deg": 6.407,
+      "pfaffian_min_ov_mm": 0.2204,
+      "pfaffian_best_lat_yaw_roll": [
+        0.325,
+        2.65,
+        0.278
+      ],
+      "feasible_le_0p1": false,
+      "n_vec": [
+        -0.31138,
+        0.88877,
+        -0.12116,
+        0.2783,
+        0.07658,
+        0.12303
+      ]
+    },
+    {
+      "id": 14,
+      "base_roll_deg": -3.935,
+      "pfaffian_min_ov_mm": 0.0409,
+      "pfaffian_best_lat_yaw_roll": [
+        -0.15,
+        -1.2,
+        -0.112
+      ],
+      "feasible_le_0p1": true,
+      "n_vec": [
+        0.20362,
+        0.92238,
+        0.0493,
+        0.30459,
+        -0.05488,
+        0.0977
+      ]
+    },
+    {
+      "id": 15,
+      "base_roll_deg": 3.754,
+      "pfaffian_min_ov_mm": 0.1047,
+      "pfaffian_best_lat_yaw_roll": [
+        0.1,
+        0.8,
+        2.147
+      ],
+      "feasible_le_0p1": false,
+      "n_vec": [
+        -0.09164,
+        0.93734,
+        -0.0531,
+        0.29468,
+        0.02854,
+        0.15005
+      ]
+    }
+  ]
+}

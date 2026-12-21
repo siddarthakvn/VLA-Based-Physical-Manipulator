@@ -1,0 +1,94 @@
+{
+ "label": "DEFINITION: Phase 5 step 5 trial config, written before the scored run",
+ "seed": 20261219,
+ "n_trials": 8,
+ "method": "N1",
+ "jack_shift_base_mm": {
+  "x": [
+   -3,
+   3
+  ],
+  "y": [
+   -6,
+   6
+  ],
+  "z": [
+   -5,
+   5
+  ],
+  "note": "inside Phase 4 ASSUMPTION jack translation +/-5/10/10 mm; no fixture rotation in this set"
+ },
+ "grasp": "nominal, plug fixed to tool0",
+ "perception": "M1 port pose; same-image P1b tip-in-port when both valid; freeze last M1 if the near look fails",
+ "invalid_m1": "abort trial",
+ "search_radius_mm": 1.6,
+ "search_pitch_mm": 0.1,
+ "probe_budget": 856,
+ "success": "ADR 0005",
+ "trials": [
+  {
+   "id": 0,
+   "shift_mm": [
+    -1.731,
+    2.528,
+    -4.835
+   ]
+  },
+  {
+   "id": 1,
+   "shift_mm": [
+    -2.324,
+    -0.636,
+    4.622
+   ]
+  },
+  {
+   "id": 2,
+   "shift_mm": [
+    -0.479,
+    5.511,
+    -1.999
+   ]
+  },
+  {
+   "id": 3,
+   "shift_mm": [
+    2.68,
+    4.574,
+    -2.047
+   ]
+  },
+  {
+   "id": 4,
+   "shift_mm": [
+    2.162,
+    3.364,
+    3.891
+   ]
+  },
+  {
+   "id": 5,
+   "shift_mm": [
+    -2.855,
+    3.446,
+    -2.262
+   ]
+  },
+  {
+   "id": 6,
+   "shift_mm": [
+    -0.429,
+    0.772,
+    -3.251
+   ]
+  },
+  {
+   "id": 7,
+   "shift_mm": [
+    0.652,
+    0.457,
+    -0.373
+   ]
+  }
+ ]
+}

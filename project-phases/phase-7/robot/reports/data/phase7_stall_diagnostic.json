@@ -1,0 +1,3730 @@
+{
+ "label": "MEASUREMENT (simulation): Phase 7 stop-on-stall diagnostic",
+ "note": "Not a Phase 7 set-1 score. Not a robustness claim. Teacher v8, the safety supervisor, collision geometry, and physics settings stay unchanged. No retry after a stall stop.",
+ "config": "robot/reports/data/phase7_stall_diagnostic_config.json",
+ "stall_rule": {
+  "label": "DEFINITION, written before the run",
+  "insertion_command": "teacher action depth component > 0.5",
+  "commanded_depth_progress_mm_gte": 0.5,
+  "commanded_depth_progress": "goal_true depth minus true tip depth immediately before the command",
+  "actual_depth_progress_mm_lt": 0.2,
+  "actual_displacement_mm_lt": 0.2,
+  "actual_displacement": "Euclidean change of the true tip in the port frame",
+  "persistence_steps": 3,
+  "persistence_note": "Three consecutive stall-candidate steps. Prior axis and sweep successes had a maximum low-progress insertion streak of 2. Prior failures in those sets had a minimum streak of 6.",
+  "on_detect": "Stop further teacher commands, hold the current joint command, and log the hold. Do not retry. Do not score the stop as an insertion success.",
+  "teacher_mode": "The same detector is logged and does not change teacher commands."
+ },
+ "complete": true,
+ "rows": [
+  {
+   "id": 0,
+   "pose_id": 0,
+   "mode": "teacher_v8",
+   "role": "success_control",
+   "prior": "axis isolation id 0",
+   "prior_result": "success",
+   "jack_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     80.02088509713074,
+     -0.009332896070224882,
+     -25.905893895451282
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "plug_rpy_port_deg": {
+     "pitch_deg": 1.374926859132906,
+     "yaw_deg": 0.026455205169014305,
+     "roll_deg": 0.09117835353315772
+    },
+    "port_origin_mm": [
+     -310.0,
+     -5.073553000000001,
+     100.0
+    ],
+    "penetration_mm": 0.0,
+    "overlap": null,
+    "joint_deg": [
+     0.0018007792532444,
+     0.400806725025177,
+     0.5104947090148926,
+     -0.09120336174964905,
+     0.463591068983078
+    ]
+   },
+   "start_tip_mm": [
+    -0.0017101184978662864,
+    -7.325227456816269e-05,
+    -5.99977271420149
+   ],
+   "start_rpy_port_deg": {
+    "pitch_deg": 0.0018713809249233076,
+    "yaw_deg": 0.0003590828858334417,
+    "roll_deg": -0.06280191816066193
+   },
+   "start_tilt_deg": 0.0019055200704560288,
+   "start_joint_deg": [
+    -0.02210923843085766,
+    23.25847053527832,
+    15.678694725036621,
+    0.0807441771030426,
+    -38.93528747558594
+   ],
+   "steps": 21,
+   "max_stall_streak": 0,
+   "stall": null,
+   "tip_before_hold_mm": [
+    -0.07257491722086062,
+    0.020210881173225205,
+    14.981059819294817
+   ],
+   "tip_after_hold_mm": [
+    -0.06935374810695949,
+    0.030437716726736466,
+    14.996464799780174
+   ],
+   "final_depth_mm": 14.996464799780174,
+   "end_rpy_port_deg": {
+    "pitch_deg": -0.04116439558191658,
+    "yaw_deg": 0.013075315494956346,
+    "roll_deg": -0.050932971827897106
+   },
+   "end_tilt_deg": 0.04319110118433208,
+   "max_tilt_deg": 0.04319110118433208,
+   "penetration_mm": 0.0012914253633394036,
+   "max_penetration_mm": 0.0012914253633394036,
+   "end_overlap": {
+    "plug_part": "latch",
+    "fixture_cube": "/World/rj45_fixture/jack/bottom",
+    "overlap_mm": 0.0012914253633394036,
+    "cube_axis": 2,
+    "approx_normal_world": [
+     0.0,
+     0.0,
+     0.0020000000949949026
+    ]
+   },
+   "max_contact_impulse_norm": 0.0013004489344002504,
+   "aborted": false,
+   "abort_reason": null,
+   "outcome": "insertion_success",
+   "depth_ok": true,
+   "centre_ok": true,
+   "held_ok": true,
+   "safe_ok": true,
+   "success": true,
+   "trace": "experiments/2026-12-20-phase7-stall-diagnostic/traces/trial_00.json"
+  },
+  {
+   "id": 1,
+   "pose_id": 0,
+   "mode": "stop_on_stall",
+   "role": "success_control",
+   "prior": "axis isolation id 0",
+   "prior_result": "success",
+   "jack_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     80.02088509713074,
+     -0.009332896070224882,
+     -25.905893895451282
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "plug_rpy_port_deg": {
+     "pitch_deg": 1.374926859132906,
+     "yaw_deg": 0.026455205169014305,
+     "roll_deg": 0.09117835353315772
+    },
+    "port_origin_mm": [
+     -310.0,
+     -5.073553000000001,
+     100.0
+    ],
+    "penetration_mm": 0.0,
+    "overlap": null,
+    "joint_deg": [
+     0.0018007792532444,
+     0.400806725025177,
+     0.5104947090148926,
+     -0.09120336174964905,
+     0.463591068983078
+    ]
+   },
+   "start_tip_mm": [
+    -0.0017101184978662864,
+    -7.325227456816269e-05,
+    -5.99977271420149
+   ],
+   "start_rpy_port_deg": {
+    "pitch_deg": 0.0018713809249233076,
+    "yaw_deg": 0.0003590828858334417,
+    "roll_deg": -0.06280191816066193
+   },
+   "start_tilt_deg": 0.0019055200704560288,
+   "start_joint_deg": [
+    -0.02210923843085766,
+    23.25847053527832,
+    15.678694725036621,
+    0.0807441771030426,
+    -38.93528747558594
+   ],
+   "steps": 21,
+   "max_stall_streak": 0,
+   "stall": null,
+   "tip_before_hold_mm": [
+    -0.07257491722086062,
+    0.020210881173225205,
+    14.981059819294817
+   ],
+   "tip_after_hold_mm": [
+    -0.06935374810695949,
+    0.030437716726736466,
+    14.996464799780174
+   ],
+   "final_depth_mm": 14.996464799780174,
+   "end_rpy_port_deg": {
+    "pitch_deg": -0.04116439558191658,
+    "yaw_deg": 0.013075315494956346,
+    "roll_deg": -0.050932971827897106
+   },
+   "end_tilt_deg": 0.04319110118433208,
+   "max_tilt_deg": 0.04319110118433208,
+   "penetration_mm": 0.0012914253633394036,
+   "max_penetration_mm": 0.0012914253633394036,
+   "end_overlap": {
+    "plug_part": "latch",
+    "fixture_cube": "/World/rj45_fixture/jack/bottom",
+    "overlap_mm": 0.0012914253633394036,
+    "cube_axis": 2,
+    "approx_normal_world": [
+     0.0,
+     0.0,
+     0.0020000000949949026
+    ]
+   },
+   "max_contact_impulse_norm": 0.0013004489344002504,
+   "aborted": false,
+   "abort_reason": null,
+   "outcome": "insertion_success",
+   "depth_ok": true,
+   "centre_ok": true,
+   "held_ok": true,
+   "safe_ok": true,
+   "success": true,
+   "trace": "experiments/2026-12-20-phase7-stall-diagnostic/traces/trial_01.json"
+  },
+  {
+   "id": 2,
+   "pose_id": 1,
+   "mode": "teacher_v8",
+   "role": "success_control",
+   "prior": "axis isolation id 9",
+   "prior_result": "success",
+   "jack_shift_mm": [
+    0.0,
+    1.657,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     80.02088509713074,
+     -1.6663328960702248,
+     -25.905893895451282
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "plug_rpy_port_deg": {
+     "pitch_deg": 1.374926859132906,
+     "yaw_deg": 0.026455205169014305,
+     "roll_deg": 0.09117835353315772
+    },
+    "port_origin_mm": [
+     -310.0,
+     -3.4165530000000013,
+     100.0
+    ],
+    "penetration_mm": 0.0,
+    "overlap": null,
+    "joint_deg": [
+     0.0018007792532444,
+     0.400806725025177,
+     0.5104947090148926,
+     -0.09120336174964905,
+     0.463591068983078
+    ]
+   },
+   "start_tip_mm": [
+    0.002930707922649267,
+    -0.0051945866006951336,
+    -5.998938248697295
+   ],
+   "start_rpy_port_deg": {
+    "pitch_deg": 0.0008115239259278322,
+    "yaw_deg": -0.0016546751979339676,
+    "roll_deg": -0.7940964585416059
+   },
+   "start_tilt_deg": 0.0018429652932905026,
+   "start_joint_deg": [
+    -0.612497091293335,
+    23.241317749023438,
+    15.761024475097656,
+    1.0218700170516968,
+    -39.00558853149414
+   ],
+   "steps": 21,
+   "max_stall_streak": 1,
+   "stall": null,
+   "tip_before_hold_mm": [
+    -0.022688817859467525,
+    0.013882212271903397,
+    14.984126916360252
+   ],
+   "tip_after_hold_mm": [
+    -0.019933982571607167,
+    0.018816077554661536,
+    14.995776257846039
+   ],
+   "final_depth_mm": 14.995776257846039,
+   "end_rpy_port_deg": {
+    "pitch_deg": -0.053407569585684656,
+    "yaw_deg": 0.010472814985157446,
+    "roll_deg": -0.808631428023949
+   },
+   "end_tilt_deg": 0.05442470225000247,
+   "max_tilt_deg": 0.08620257690066124,
+   "penetration_mm": 0.006704354177956643,
+   "max_penetration_mm": 0.006704354177956643,
+   "end_overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/ledge_left",
+    "overlap_mm": 0.006704354177956643,
+    "cube_axis": 2,
+    "approx_normal_world": [
+     0.0,
+     0.0,
+     0.0013674000510945916
+    ]
+   },
+   "max_contact_impulse_norm": 0.033599950539216925,
+   "aborted": false,
+   "abort_reason": null,
+   "outcome": "insertion_success",
+   "depth_ok": true,
+   "centre_ok": true,
+   "held_ok": true,
+   "safe_ok": true,
+   "success": true,
+   "trace": "experiments/2026-12-20-phase7-stall-diagnostic/traces/trial_02.json"
+  },
+  {
+   "id": 3,
+   "pose_id": 1,
+   "mode": "stop_on_stall",
+   "role": "success_control",
+   "prior": "axis isolation id 9",
+   "prior_result": "success",
+   "jack_shift_mm": [
+    0.0,
+    1.657,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     80.02088509713074,
+     -1.6663328960702248,
+     -25.905893895451282
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "plug_rpy_port_deg": {
+     "pitch_deg": 1.374926859132906,
+     "yaw_deg": 0.026455205169014305,
+     "roll_deg": 0.09117835353315772
+    },
+    "port_origin_mm": [
+     -310.0,
+     -3.4165530000000013,
+     100.0
+    ],
+    "penetration_mm": 0.0,
+    "overlap": null,
+    "joint_deg": [
+     0.0018007792532444,
+     0.400806725025177,
+     0.5104947090148926,
+     -0.09120336174964905,
+     0.463591068983078
+    ]
+   },
+   "start_tip_mm": [
+    0.002930707922649267,
+    -0.0051945866006951336,
+    -5.998938248697295
+   ],
+   "start_rpy_port_deg": {
+    "pitch_deg": 0.0008115239259278322,
+    "yaw_deg": -0.0016546751979339676,
+    "roll_deg": -0.7940964585416059
+   },
+   "start_tilt_deg": 0.0018429652932905026,
+   "start_joint_deg": [
+    -0.612497091293335,
+    23.241317749023438,
+    15.761024475097656,
+    1.0218700170516968,
+    -39.00558853149414
+   ],
+   "steps": 21,
+   "max_stall_streak": 1,
+   "stall": null,
+   "tip_before_hold_mm": [
+    -0.022688817859467525,
+    0.013882212271903397,
+    14.984126916360252
+   ],
+   "tip_after_hold_mm": [
+    -0.019933982571607167,
+    0.018816077554661536,
+    14.995776257846039
+   ],
+   "final_depth_mm": 14.995776257846039,
+   "end_rpy_port_deg": {
+    "pitch_deg": -0.053407569585684656,
+    "yaw_deg": 0.010472814985157446,
+    "roll_deg": -0.808631428023949
+   },
+   "end_tilt_deg": 0.05442470225000247,
+   "max_tilt_deg": 0.08620257690066124,
+   "penetration_mm": 0.006704354177956643,
+   "max_penetration_mm": 0.006704354177956643,
+   "end_overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/ledge_left",
+    "overlap_mm": 0.006704354177956643,
+    "cube_axis": 2,
+    "approx_normal_world": [
+     0.0,
+     0.0,
+     0.0013674000510945916
+    ]
+   },
+   "max_contact_impulse_norm": 0.033599950539216925,
+   "aborted": false,
+   "abort_reason": null,
+   "outcome": "insertion_success",
+   "depth_ok": true,
+   "centre_ok": true,
+   "held_ok": true,
+   "safe_ok": true,
+   "success": true,
+   "trace": "experiments/2026-12-20-phase7-stall-diagnostic/traces/trial_03.json"
+  },
+  {
+   "id": 4,
+   "pose_id": 2,
+   "mode": "teacher_v8",
+   "role": "failed_pose",
+   "prior": "axis isolation id 3",
+   "prior_result": "penetration_0.113_mm",
+   "jack_shift_mm": [
+    0.0,
+    -1.2775,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     80.02088509713074,
+     1.268167103929775,
+     -25.905893895451282
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "plug_rpy_port_deg": {
+     "pitch_deg": 1.374926859132906,
+     "yaw_deg": 0.026455205169014305,
+     "roll_deg": 0.09117835353315772
+    },
+    "port_origin_mm": [
+     -310.0,
+     -6.351053000000001,
+     100.0
+    ],
+    "penetration_mm": 0.0,
+    "overlap": null,
+    "joint_deg": [
+     0.0018007792532444,
+     0.400806725025177,
+     0.5104947090148926,
+     -0.09120336174964905,
+     0.463591068983078
+    ]
+   },
+   "start_tip_mm": [
+    -0.010765561429856851,
+    0.0017009469398159352,
+    -6.005435214731403
+   ],
+   "start_rpy_port_deg": {
+    "pitch_deg": 0.004860535391157408,
+    "yaw_deg": 0.0011148853746234487,
+    "roll_deg": 0.5016993586949746
+   },
+   "start_tilt_deg": 0.004986759803809314,
+   "start_joint_deg": [
+    0.4324686527252197,
+    23.274259567260742,
+    15.611605644226074,
+    -0.6445344686508179,
+    -38.88303756713867
+   ],
+   "steps": 15,
+   "max_stall_streak": 6,
+   "stall": null,
+   "tip_before_hold_mm": [
+    0.04002770499553221,
+    -0.03855277561669486,
+    1.9559975948482689
+   ],
+   "tip_after_hold_mm": [
+    0.04001567146375007,
+    -0.03843443078739312,
+    1.9555980801060358
+   ],
+   "final_depth_mm": 1.9555980801060358,
+   "end_rpy_port_deg": {
+    "pitch_deg": -0.44542738728334086,
+    "yaw_deg": 0.18725260214384207,
+    "roll_deg": 0.9468074401032739
+   },
+   "end_tilt_deg": 0.4831834733296755,
+   "max_tilt_deg": 0.4831834733296755,
+   "penetration_mm": 0.11457060941282166,
+   "max_penetration_mm": 0.11457060941282166,
+   "end_overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/ledge_left",
+    "overlap_mm": 0.11457060941282166,
+    "cube_axis": 2,
+    "approx_normal_world": [
+     0.0,
+     0.0,
+     0.0013674000510945916
+    ]
+   },
+   "max_contact_impulse_norm": 0.08136381208896637,
+   "aborted": true,
+   "abort_reason": "penetration_0.113_mm",
+   "outcome": "supervisor_abort",
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": false,
+   "success": false,
+   "reason": "penetration_0.113_mm",
+   "trace": "experiments/2026-12-20-phase7-stall-diagnostic/traces/trial_04.json"
+  },
+  {
+   "id": 5,
+   "pose_id": 2,
+   "mode": "stop_on_stall",
+   "role": "failed_pose",
+   "prior": "axis isolation id 3",
+   "prior_result": "penetration_0.113_mm",
+   "jack_shift_mm": [
+    0.0,
+    -1.2775,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     80.02088509713074,
+     1.268167103929775,
+     -25.905893895451282
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "plug_rpy_port_deg": {
+     "pitch_deg": 1.374926859132906,
+     "yaw_deg": 0.026455205169014305,
+     "roll_deg": 0.09117835353315772
+    },
+    "port_origin_mm": [
+     -310.0,
+     -6.351053000000001,
+     100.0
+    ],
+    "penetration_mm": 0.0,
+    "overlap": null,
+    "joint_deg": [
+     0.0018007792532444,
+     0.400806725025177,
+     0.5104947090148926,
+     -0.09120336174964905,
+     0.463591068983078
+    ]
+   },
+   "start_tip_mm": [
+    -0.010765561429856851,
+    0.0017009469398159352,
+    -6.005435214731403
+   ],
+   "start_rpy_port_deg": {
+    "pitch_deg": 0.004860535391157408,
+    "yaw_deg": 0.0011148853746234487,
+    "roll_deg": 0.5016993586949746
+   },
+   "start_tilt_deg": 0.004986759803809314,
+   "start_joint_deg": [
+    0.4324686527252197,
+    23.274259567260742,
+    15.611605644226074,
+    -0.6445344686508179,
+    -38.88303756713867
+   ],
+   "steps": 12,
+   "max_stall_streak": 3,
+   "stall": {
+    "step": 12,
+    "tip_mm": [
+     0.037581540603168206,
+     -0.04637727566946838,
+     1.991155609494255
+    ],
+    "rpy_port_deg": {
+     "pitch_deg": -0.024962439870590367,
+     "yaw_deg": 0.14109872818133493,
+     "roll_deg": 0.8641968855156291
+    },
+    "tilt_deg": 0.14328980933537946,
+    "penetration_mm": 0.036527175266813386,
+    "overlap": {
+     "plug_part": "body",
+     "fixture_cube": "/World/rj45_fixture/jack/right",
+     "overlap_mm": 0.036527175266813386,
+     "cube_axis": 1,
+     "approx_normal_world": [
+      0.0,
+      0.0020000000949949026,
+      0.0
+     ]
+    },
+    "n_loaded": 72,
+    "loaded_pairs": [
+     [
+      "/World/rj45_arm/tool0/held_plug/body",
+      "/World/rj45_fixture/jack/top"
+     ],
+     [
+      "/World/rj45_arm/tool0/held_plug/latch",
+      "/World/rj45_fixture/jack/ledge_right"
+     ]
+    ],
+    "commanded_depth_progress_mm": 1.0,
+    "actual_depth_progress_mm": -0.008199260543406695,
+    "actual_displacement_mm": 0.008966076044835878,
+    "q_cmd_deg": [
+     0.40299728793474593,
+     27.158243045262466,
+     8.0544572860511,
+     -0.5637800907954813,
+     -36.793831600714306
+    ],
+    "joint_deg": [
+     0.5450710654258728,
+     26.37378692626953,
+     10.857027053833008,
+     -1.0854824781417847,
+     -37.26116943359375
+    ]
+   },
+   "tip_before_hold_mm": [
+    0.037581540603168206,
+    -0.04637727566946838,
+    1.991155609494255
+   ],
+   "tip_after_hold_mm": [
+    0.037657735316720675,
+    -0.046392846770168875,
+    1.9910062422897612
+   ],
+   "final_depth_mm": 1.9910062422897612,
+   "end_rpy_port_deg": {
+    "pitch_deg": -0.026561576858400188,
+    "yaw_deg": 0.14125402149400867,
+    "roll_deg": 0.8644960739296278
+   },
+   "end_tilt_deg": 0.1437296428564008,
+   "max_tilt_deg": 0.14373671941111726,
+   "penetration_mm": 0.036620405002813675,
+   "max_penetration_mm": 0.03667345361749417,
+   "end_overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/right",
+    "overlap_mm": 0.036620405002813675,
+    "cube_axis": 1,
+    "approx_normal_world": [
+     0.0,
+     0.0020000000949949026,
+     0.0
+    ]
+   },
+   "max_contact_impulse_norm": 0.06855452441447367,
+   "aborted": false,
+   "abort_reason": null,
+   "outcome": "stall_stop",
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": true,
+   "success": false,
+   "reason": "stall_stop",
+   "trace": "experiments/2026-12-20-phase7-stall-diagnostic/traces/trial_05.json"
+  },
+  {
+   "id": 6,
+   "pose_id": 3,
+   "mode": "teacher_v8",
+   "role": "failed_pose",
+   "prior": "axis isolation id 4",
+   "prior_result": "success_definition",
+   "jack_shift_mm": [
+    0.0,
+    -2.555,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     80.02088509713074,
+     2.545667103929775,
+     -25.905893895451282
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "plug_rpy_port_deg": {
+     "pitch_deg": 1.374926859132906,
+     "yaw_deg": 0.026455205169014305,
+     "roll_deg": 0.09117835353315772
+    },
+    "port_origin_mm": [
+     -310.0,
+     -7.628553000000001,
+     100.0
+    ],
+    "penetration_mm": 0.0,
+    "overlap": null,
+    "joint_deg": [
+     0.0018007792532444,
+     0.400806725025177,
+     0.5104947090148926,
+     -0.09120336174964905,
+     0.463591068983078
+    ]
+   },
+   "start_tip_mm": [
+    -0.009515882315319635,
+    0.007676722218642393,
+    -6.001054273428896
+   ],
+   "start_rpy_port_deg": {
+    "pitch_deg": 0.0036193943986685797,
+    "yaw_deg": 0.0034238911102153786,
+    "roll_deg": 1.0691963503465707
+   },
+   "start_tilt_deg": 0.004982273125945961,
+   "start_joint_deg": [
+    0.8862462639808655,
+    23.29781150817871,
+    15.533319473266602,
+    -1.3725732564926147,
+    -38.83609390258789
+   ],
+   "steps": 80,
+   "max_stall_streak": 24,
+   "stall": null,
+   "tip_before_hold_mm": [
+    -0.26411549915372756,
+    -0.09161692233514412,
+    -1.0034888474523274
+   ],
+   "tip_after_hold_mm": [
+    -0.2643493197481972,
+    -0.09160653403143468,
+    -1.0041592789454268
+   ],
+   "final_depth_mm": -1.0041592789454268,
+   "end_rpy_port_deg": {
+    "pitch_deg": -17.06809303904685,
+    "yaw_deg": -0.3524416621767661,
+    "roll_deg": 0.24693802581821359
+   },
+   "end_tilt_deg": 17.071319127739738,
+   "max_tilt_deg": 17.930443832344707,
+   "penetration_mm": 0.004237125227962098,
+   "max_penetration_mm": 0.05683121602403627,
+   "end_overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/bottom",
+    "overlap_mm": 0.004237125227962098,
+    "cube_axis": 0,
+    "approx_normal_world": [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ]
+   },
+   "max_contact_impulse_norm": 0.08437578847255156,
+   "aborted": false,
+   "abort_reason": null,
+   "outcome": "insertion_failure",
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": true,
+   "success": false,
+   "reason": "success_definition",
+   "trace": "experiments/2026-12-20-phase7-stall-diagnostic/traces/trial_06.json"
+  },
+  {
+   "id": 7,
+   "pose_id": 3,
+   "mode": "stop_on_stall",
+   "role": "failed_pose",
+   "prior": "axis isolation id 4",
+   "prior_result": "success_definition",
+   "jack_shift_mm": [
+    0.0,
+    -2.555,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     80.02088509713074,
+     2.545667103929775,
+     -25.905893895451282
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "plug_rpy_port_deg": {
+     "pitch_deg": 1.374926859132906,
+     "yaw_deg": 0.026455205169014305,
+     "roll_deg": 0.09117835353315772
+    },
+    "port_origin_mm": [
+     -310.0,
+     -7.628553000000001,
+     100.0
+    ],
+    "penetration_mm": 0.0,
+    "overlap": null,
+    "joint_deg": [
+     0.0018007792532444,
+     0.400806725025177,
+     0.5104947090148926,
+     -0.09120336174964905,
+     0.463591068983078
+    ]
+   },
+   "start_tip_mm": [
+    -0.009515882315319635,
+    0.007676722218642393,
+    -6.001054273428896
+   ],
+   "start_rpy_port_deg": {
+    "pitch_deg": 0.0036193943986685797,
+    "yaw_deg": 0.0034238911102153786,
+    "roll_deg": 1.0691963503465707
+   },
+   "start_tilt_deg": 0.004982273125945961,
+   "start_joint_deg": [
+    0.8862462639808655,
+    23.29781150817871,
+    15.533319473266602,
+    -1.3725732564926147,
+    -38.83609390258789
+   ],
+   "steps": 9,
+   "max_stall_streak": 3,
+   "stall": {
+    "step": 9,
+    "tip_mm": [
+     -0.011192947751925697,
+     -0.012389479872941533,
+     -0.0070172560990289234
+    ],
+    "rpy_port_deg": {
+     "pitch_deg": -0.04726774345862997,
+     "yaw_deg": 0.11657768001108681,
+     "roll_deg": 1.35094728463854
+    },
+    "tilt_deg": 0.1257957976866749,
+    "penetration_mm": 0.007632642966202379,
+    "overlap": {
+     "plug_part": "body",
+     "fixture_cube": "/World/rj45_fixture/jack/top",
+     "overlap_mm": 0.007632642966202379,
+     "cube_axis": 0,
+     "approx_normal_world": [
+      0.017000000923871994,
+      0.0,
+      0.0
+     ]
+    },
+    "n_loaded": 36,
+    "loaded_pairs": [
+     [
+      "/World/rj45_arm/tool0/held_plug/body",
+      "/World/rj45_fixture/jack/top"
+     ]
+    ],
+    "commanded_depth_progress_mm": 1.0,
+    "actual_depth_progress_mm": -0.002825113358417841,
+    "actual_displacement_mm": 0.012091116400277256,
+    "q_cmd_deg": [
+     0.8379234016125308,
+     26.016659362891204,
+     9.797567882162037,
+     -1.2777366378022197,
+     -37.40128795572988
+    ],
+    "joint_deg": [
+     0.9562503099441528,
+     25.65298080444336,
+     12.001187324523926,
+     -1.706544280052185,
+     -37.71442794799805
+    ]
+   },
+   "tip_before_hold_mm": [
+    -0.011192947751925697,
+    -0.012389479872941533,
+    -0.0070172560990289234
+   ],
+   "tip_after_hold_mm": [
+    -0.011415074808909798,
+    -0.01254204457783615,
+    -0.007077624263773785
+   ],
+   "final_depth_mm": -0.007077624263773785,
+   "end_rpy_port_deg": {
+    "pitch_deg": -0.047687855698871025,
+    "yaw_deg": 0.11756573796353675,
+    "roll_deg": 1.3533436884377734
+   },
+   "end_tilt_deg": 0.12686930896285786,
+   "max_tilt_deg": 0.12687042192534895,
+   "penetration_mm": 0.007697577914089736,
+   "max_penetration_mm": 0.007697700973149149,
+   "end_overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/top",
+    "overlap_mm": 0.007697577914089736,
+    "cube_axis": 0,
+    "approx_normal_world": [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ]
+   },
+   "max_contact_impulse_norm": 0.05427167212558341,
+   "aborted": false,
+   "abort_reason": null,
+   "outcome": "stall_stop",
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": true,
+   "success": false,
+   "reason": "stall_stop",
+   "trace": "experiments/2026-12-20-phase7-stall-diagnostic/traces/trial_07.json"
+  },
+  {
+   "id": 8,
+   "pose_id": 4,
+   "mode": "teacher_v8",
+   "role": "failed_pose",
+   "prior": "axis isolation id 10",
+   "prior_result": "penetration_0.118_mm",
+   "jack_shift_mm": [
+    0.0,
+    3.314,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     80.02088509713074,
+     -3.323332896070225,
+     -25.905893895451282
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "plug_rpy_port_deg": {
+     "pitch_deg": 1.374926859132906,
+     "yaw_deg": 0.026455205169014305,
+     "roll_deg": 0.09117835353315772
+    },
+    "port_origin_mm": [
+     -310.0,
+     -1.7595530000000015,
+     100.0
+    ],
+    "penetration_mm": 0.0,
+    "overlap": null,
+    "joint_deg": [
+     0.0018007792532444,
+     0.400806725025177,
+     0.5104947090148926,
+     -0.09120336174964905,
+     0.463591068983078
+    ]
+   },
+   "start_tip_mm": [
+    0.0071972333708231195,
+    -0.01037468089460725,
+    -5.997984603309581
+   ],
+   "start_rpy_port_deg": {
+    "pitch_deg": -0.000196644228199111,
+    "yaw_deg": -0.0036838626456660805,
+    "roll_deg": -1.522877563578029
+   },
+   "start_tilt_deg": 0.0036891073193556904,
+   "start_joint_deg": [
+    -1.203759789466858,
+    23.230737686157227,
+    15.833895683288574,
+    1.9615281820297241,
+    -39.08049774169922
+   ],
+   "steps": 13,
+   "max_stall_streak": 7,
+   "stall": null,
+   "tip_before_hold_mm": [
+    0.07974522658275862,
+    -0.04106317420533466,
+    0.0560720627271194
+   ],
+   "tip_after_hold_mm": [
+    0.08280044075140158,
+    -0.042559048042550576,
+    0.05705517068282928
+   ],
+   "final_depth_mm": 0.05705517068282928,
+   "end_rpy_port_deg": {
+    "pitch_deg": -0.7169714888244421,
+    "yaw_deg": 0.20655609505039318,
+    "roll_deg": -0.9777302758517705
+   },
+   "end_tilt_deg": 0.7461264162733752,
+   "max_tilt_deg": 0.7461264162733752,
+   "penetration_mm": 0.1204418840892073,
+   "max_penetration_mm": 0.1204418840892073,
+   "end_overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/ledge_left",
+    "overlap_mm": 0.1204418840892073,
+    "cube_axis": 0,
+    "approx_normal_world": [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ]
+   },
+   "max_contact_impulse_norm": 0.11194746704248625,
+   "aborted": true,
+   "abort_reason": "penetration_0.118_mm",
+   "outcome": "supervisor_abort",
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": false,
+   "success": false,
+   "reason": "penetration_0.118_mm",
+   "trace": "experiments/2026-12-20-phase7-stall-diagnostic/traces/trial_08.json"
+  },
+  {
+   "id": 9,
+   "pose_id": 4,
+   "mode": "stop_on_stall",
+   "role": "failed_pose",
+   "prior": "axis isolation id 10",
+   "prior_result": "penetration_0.118_mm",
+   "jack_shift_mm": [
+    0.0,
+    3.314,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     80.02088509713074,
+     -3.323332896070225,
+     -25.905893895451282
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "plug_rpy_port_deg": {
+     "pitch_deg": 1.374926859132906,
+     "yaw_deg": 0.026455205169014305,
+     "roll_deg": 0.09117835353315772
+    },
+    "port_origin_mm": [
+     -310.0,
+     -1.7595530000000015,
+     100.0
+    ],
+    "penetration_mm": 0.0,
+    "overlap": null,
+    "joint_deg": [
+     0.0018007792532444,
+     0.400806725025177,
+     0.5104947090148926,
+     -0.09120336174964905,
+     0.463591068983078
+    ]
+   },
+   "start_tip_mm": [
+    0.0071972333708231195,
+    -0.01037468089460725,
+    -5.997984603309581
+   ],
+   "start_rpy_port_deg": {
+    "pitch_deg": -0.000196644228199111,
+    "yaw_deg": -0.0036838626456660805,
+    "roll_deg": -1.522877563578029
+   },
+   "start_tilt_deg": 0.0036891073193556904,
+   "start_joint_deg": [
+    -1.203759789466858,
+    23.230737686157227,
+    15.833895683288574,
+    1.9615281820297241,
+    -39.08049774169922
+   ],
+   "steps": 9,
+   "max_stall_streak": 3,
+   "stall": {
+    "step": 9,
+    "tip_mm": [
+     0.07472865416606467,
+     -0.029207173745060502,
+     0.018830162590910415
+    ],
+    "rpy_port_deg": {
+     "pitch_deg": -0.07813418196124021,
+     "yaw_deg": 0.16663253575372122,
+     "roll_deg": -1.1144440559339635
+    },
+    "tilt_deg": 0.18404152660214917,
+    "penetration_mm": 0.04028510771111428,
+    "overlap": {
+     "plug_part": "body",
+     "fixture_cube": "/World/rj45_fixture/jack/top",
+     "overlap_mm": 0.04028510771111428,
+     "cube_axis": 0,
+     "approx_normal_world": [
+      0.017000000923871994,
+      0.0,
+      0.0
+     ]
+    },
+    "n_loaded": 24,
+    "loaded_pairs": [
+     [
+      "/World/rj45_arm/tool0/held_plug/body",
+      "/World/rj45_fixture/jack/top"
+     ]
+    ],
+    "commanded_depth_progress_mm": 1.0,
+    "actual_depth_progress_mm": 0.005879067266512106,
+    "actual_displacement_mm": 0.012774232858402196,
+    "q_cmd_deg": [
+     -1.1359397930973367,
+     25.95423249878535,
+     10.09448442928309,
+     1.9921598252428507,
+     -37.64375371636798
+    ],
+    "joint_deg": [
+     -1.0058815479278564,
+     25.593551635742188,
+     12.279470443725586,
+     1.4116305112838745,
+     -37.959022521972656
+    ]
+   },
+   "tip_before_hold_mm": [
+    0.07472865416606467,
+    -0.029207173745060502,
+    0.018830162590910415
+   ],
+   "tip_after_hold_mm": [
+    0.07374474634687378,
+    -0.029705881901327235,
+    0.017675285401086427
+   ],
+   "final_depth_mm": 0.017675285401086427,
+   "end_rpy_port_deg": {
+    "pitch_deg": -0.07778631398833583,
+    "yaw_deg": 0.15870349901965217,
+    "roll_deg": -1.1330547576148777
+   },
+   "end_tilt_deg": 0.17674119312422915,
+   "max_tilt_deg": 0.18404152660214917,
+   "penetration_mm": 0.03830956298356903,
+   "max_penetration_mm": 0.04028510771111428,
+   "end_overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/top",
+    "overlap_mm": 0.03830956298356903,
+    "cube_axis": 0,
+    "approx_normal_world": [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ]
+   },
+   "max_contact_impulse_norm": 0.08037894840018213,
+   "aborted": false,
+   "abort_reason": null,
+   "outcome": "stall_stop",
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": true,
+   "success": false,
+   "reason": "stall_stop",
+   "trace": "experiments/2026-12-20-phase7-stall-diagnostic/traces/trial_09.json"
+  },
+  {
+   "id": 10,
+   "pose_id": 5,
+   "mode": "teacher_v8",
+   "role": "failed_pose",
+   "prior": "axis isolation id 15",
+   "prior_result": "penetration_1.117_mm",
+   "jack_shift_mm": [
+    0.0,
+    -2.992,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     80.02088509713074,
+     2.982667103929775,
+     -25.905893895451282
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "plug_rpy_port_deg": {
+     "pitch_deg": 1.374926859132906,
+     "yaw_deg": 0.026455205169014305,
+     "roll_deg": 0.09117835353315772
+    },
+    "port_origin_mm": [
+     -310.0,
+     -8.065553000000001,
+     100.0
+    ],
+    "penetration_mm": 0.0,
+    "overlap": null,
+    "joint_deg": [
+     0.0018007792532444,
+     0.400806725025177,
+     0.5104947090148926,
+     -0.09120336174964905,
+     0.463591068983078
+    ]
+   },
+   "start_tip_mm": [
+    -0.011014143912621566,
+    0.00900949744215597,
+    -6.001262907366245
+   ],
+   "start_rpy_port_deg": {
+    "pitch_deg": 0.00394494643301661,
+    "yaw_deg": 0.0039446347061702774,
+    "roll_deg": 1.2632878469102862
+   },
+   "start_tilt_deg": 0.005578776260565193,
+   "start_joint_deg": [
+    1.041341781616211,
+    23.30610466003418,
+    15.5062255859375,
+    -1.6213407516479492,
+    -38.82023620605469
+   ],
+   "steps": 32,
+   "max_stall_streak": 23,
+   "stall": null,
+   "tip_before_hold_mm": [
+    0.13782370300356728,
+    0.019183808726551746,
+    0.5519578754079602
+   ],
+   "tip_after_hold_mm": [
+    0.13984918327207552,
+    0.017688129262208654,
+    0.557591966367843
+   ],
+   "final_depth_mm": 0.557591966367843,
+   "end_rpy_port_deg": {
+    "pitch_deg": -9.88791167464892,
+    "yaw_deg": 0.21769913226647705,
+    "roll_deg": 1.0735349987309302
+   },
+   "end_tilt_deg": 9.890214110316725,
+   "max_tilt_deg": 9.890214110316725,
+   "penetration_mm": 1.1274230472303397,
+   "max_penetration_mm": 1.1274230472303397,
+   "end_overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/bottom",
+    "overlap_mm": 1.1274230472303397,
+    "cube_axis": 0,
+    "approx_normal_world": [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ]
+   },
+   "max_contact_impulse_norm": 0.07922179470747838,
+   "aborted": true,
+   "abort_reason": "penetration_1.117_mm",
+   "outcome": "supervisor_abort",
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": false,
+   "success": false,
+   "reason": "penetration_1.117_mm",
+   "trace": "experiments/2026-12-20-phase7-stall-diagnostic/traces/trial_10.json"
+  },
+  {
+   "id": 11,
+   "pose_id": 5,
+   "mode": "stop_on_stall",
+   "role": "failed_pose",
+   "prior": "axis isolation id 15",
+   "prior_result": "penetration_1.117_mm",
+   "jack_shift_mm": [
+    0.0,
+    -2.992,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     80.02088509713074,
+     2.982667103929775,
+     -25.905893895451282
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "plug_rpy_port_deg": {
+     "pitch_deg": 1.374926859132906,
+     "yaw_deg": 0.026455205169014305,
+     "roll_deg": 0.09117835353315772
+    },
+    "port_origin_mm": [
+     -310.0,
+     -8.065553000000001,
+     100.0
+    ],
+    "penetration_mm": 0.0,
+    "overlap": null,
+    "joint_deg": [
+     0.0018007792532444,
+     0.400806725025177,
+     0.5104947090148926,
+     -0.09120336174964905,
+     0.463591068983078
+    ]
+   },
+   "start_tip_mm": [
+    -0.011014143912621566,
+    0.00900949744215597,
+    -6.001262907366245
+   ],
+   "start_rpy_port_deg": {
+    "pitch_deg": 0.00394494643301661,
+    "yaw_deg": 0.0039446347061702774,
+    "roll_deg": 1.2632878469102862
+   },
+   "start_tilt_deg": 0.005578776260565193,
+   "start_joint_deg": [
+    1.041341781616211,
+    23.30610466003418,
+    15.5062255859375,
+    -1.6213407516479492,
+    -38.82023620605469
+   ],
+   "steps": 9,
+   "max_stall_streak": 3,
+   "stall": {
+    "step": 9,
+    "tip_mm": [
+     -0.0029582810938399984,
+     -0.010872962711003242,
+     -0.006095176830978044
+    ],
+    "rpy_port_deg": {
+     "pitch_deg": -0.04958325124634019,
+     "yaw_deg": 0.11833367428226216,
+     "roll_deg": 1.548575498975832
+    },
+    "tilt_deg": 0.12830176651663477,
+    "penetration_mm": 0.00886862712647932,
+    "overlap": {
+     "plug_part": "body",
+     "fixture_cube": "/World/rj45_fixture/jack/top",
+     "overlap_mm": 0.00886862712647932,
+     "cube_axis": 0,
+     "approx_normal_world": [
+      0.017000000923871994,
+      0.0,
+      0.0
+     ]
+    },
+    "n_loaded": 25,
+    "loaded_pairs": [
+     [
+      "/World/rj45_arm/tool0/held_plug/body",
+      "/World/rj45_fixture/jack/top"
+     ]
+    ],
+    "commanded_depth_progress_mm": 1.0,
+    "actual_depth_progress_mm": -0.0025278573179687847,
+    "actual_displacement_mm": 0.011264257071171978,
+    "q_cmd_deg": [
+     0.9844216662228951,
+     26.02438944968916,
+     9.770826434965391,
+     -1.521844033235722,
+     -37.38528038263602
+    ],
+    "joint_deg": [
+     1.1064527034759521,
+     25.660825729370117,
+     11.972790718078613,
+     -1.9556728601455688,
+     -37.700130462646484
+    ]
+   },
+   "tip_before_hold_mm": [
+    -0.0029582810938399984,
+    -0.010872962711003242,
+    -0.006095176830978044
+   ],
+   "tip_after_hold_mm": [
+    -0.00323394833096069,
+    -0.01103438394792558,
+    -0.006185337092012855
+   ],
+   "final_depth_mm": -0.006185337092012855,
+   "end_rpy_port_deg": {
+    "pitch_deg": -0.04999906601964969,
+    "yaw_deg": 0.11928561086409564,
+    "roll_deg": 1.5508988915568318
+   },
+   "end_tilt_deg": 0.12934043882085627,
+   "max_tilt_deg": 0.12934381526584307,
+   "penetration_mm": 0.008899824182170862,
+   "max_penetration_mm": 0.00895909052565026,
+   "end_overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/top",
+    "overlap_mm": 0.008899824182170862,
+    "cube_axis": 0,
+    "approx_normal_world": [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ]
+   },
+   "max_contact_impulse_norm": 0.05817332526873384,
+   "aborted": false,
+   "abort_reason": null,
+   "outcome": "stall_stop",
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": true,
+   "success": false,
+   "reason": "stall_stop",
+   "trace": "experiments/2026-12-20-phase7-stall-diagnostic/traces/trial_11.json"
+  },
+  {
+   "id": 12,
+   "pose_id": 6,
+   "mode": "teacher_v8",
+   "role": "failed_pose",
+   "prior": "axis isolation id 16",
+   "prior_result": "success_definition",
+   "jack_shift_mm": [
+    0.0,
+    -5.984,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     80.02088509713074,
+     5.974667103929775,
+     -25.905893895451282
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "plug_rpy_port_deg": {
+     "pitch_deg": 1.374926859132906,
+     "yaw_deg": 0.026455205169014305,
+     "roll_deg": 0.09117835353315772
+    },
+    "port_origin_mm": [
+     -310.0,
+     -11.057553,
+     100.0
+    ],
+    "penetration_mm": 0.0,
+    "overlap": null,
+    "joint_deg": [
+     0.0018007792532444,
+     0.400806725025177,
+     0.5104947090148926,
+     -0.09120336174964905,
+     0.463591068983078
+    ]
+   },
+   "start_tip_mm": [
+    -0.02166748936884011,
+    0.0179536850762798,
+    -6.002633995116136
+   ],
+   "start_rpy_port_deg": {
+    "pitch_deg": 0.006274966924405162,
+    "yaw_deg": 0.007493281817156398,
+    "roll_deg": 2.5954722081241592
+   },
+   "start_tilt_deg": 0.009773662607065055,
+   "start_joint_deg": [
+    2.1008875370025635,
+    23.375099182128906,
+    15.303393363952637,
+    -3.3254196643829346,
+    -38.72064208984375
+   ],
+   "steps": 80,
+   "max_stall_streak": 32,
+   "stall": null,
+   "tip_before_hold_mm": [
+    -0.27787138757155716,
+    0.04014137679170769,
+    -1.0183605357779735
+   ],
+   "tip_after_hold_mm": [
+    -0.27780062139211303,
+    0.04019504036507221,
+    -1.0183399581359387
+   ],
+   "final_depth_mm": -1.0183399581359387,
+   "end_rpy_port_deg": {
+    "pitch_deg": -18.282308987522494,
+    "yaw_deg": 0.8986326265597585,
+    "roll_deg": 1.9907155992057086
+   },
+   "end_tilt_deg": 18.301530712659268,
+   "max_tilt_deg": 18.301530712659268,
+   "penetration_mm": 0.039958231921055125,
+   "max_penetration_mm": 0.039958231921055125,
+   "end_overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/bottom",
+    "overlap_mm": 0.039958231921055125,
+    "cube_axis": 0,
+    "approx_normal_world": [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ]
+   },
+   "max_contact_impulse_norm": 0.08455685526132584,
+   "aborted": false,
+   "abort_reason": null,
+   "outcome": "insertion_failure",
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": true,
+   "success": false,
+   "reason": "success_definition",
+   "trace": "experiments/2026-12-20-phase7-stall-diagnostic/traces/trial_12.json"
+  },
+  {
+   "id": 13,
+   "pose_id": 6,
+   "mode": "stop_on_stall",
+   "role": "failed_pose",
+   "prior": "axis isolation id 16",
+   "prior_result": "success_definition",
+   "jack_shift_mm": [
+    0.0,
+    -5.984,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     80.02088509713074,
+     5.974667103929775,
+     -25.905893895451282
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "plug_rpy_port_deg": {
+     "pitch_deg": 1.374926859132906,
+     "yaw_deg": 0.026455205169014305,
+     "roll_deg": 0.09117835353315772
+    },
+    "port_origin_mm": [
+     -310.0,
+     -11.057553,
+     100.0
+    ],
+    "penetration_mm": 0.0,
+    "overlap": null,
+    "joint_deg": [
+     0.0018007792532444,
+     0.400806725025177,
+     0.5104947090148926,
+     -0.09120336174964905,
+     0.463591068983078
+    ]
+   },
+   "start_tip_mm": [
+    -0.02166748936884011,
+    0.0179536850762798,
+    -6.002633995116136
+   ],
+   "start_rpy_port_deg": {
+    "pitch_deg": 0.006274966924405162,
+    "yaw_deg": 0.007493281817156398,
+    "roll_deg": 2.5954722081241592
+   },
+   "start_tilt_deg": 0.009773662607065055,
+   "start_joint_deg": [
+    2.1008875370025635,
+    23.375099182128906,
+    15.303393363952637,
+    -3.3254196643829346,
+    -38.72064208984375
+   ],
+   "steps": 9,
+   "max_stall_streak": 3,
+   "stall": {
+    "step": 9,
+    "tip_mm": [
+     -0.06943760771795093,
+     0.01721934345440615,
+     -0.011155908291982097
+    ],
+    "rpy_port_deg": {
+     "pitch_deg": 0.0029161615062688814,
+     "yaw_deg": 0.12018194127003595,
+     "roll_deg": 2.8792888543221693
+    },
+    "tilt_deg": 0.12021731553867958,
+    "penetration_mm": 0.0012778810422580855,
+    "overlap": {
+     "plug_part": "body",
+     "fixture_cube": "/World/rj45_fixture/jack/top",
+     "overlap_mm": 0.0012778810422580855,
+     "cube_axis": 0,
+     "approx_normal_world": [
+      0.017000000923871994,
+      0.0,
+      0.0
+     ]
+    },
+    "n_loaded": 60,
+    "loaded_pairs": [
+     [
+      "/World/rj45_arm/tool0/held_plug/body",
+      "/World/rj45_fixture/jack/right"
+     ],
+     [
+      "/World/rj45_arm/tool0/held_plug/body",
+      "/World/rj45_fixture/jack/top"
+     ]
+    ],
+    "commanded_depth_progress_mm": 1.0,
+    "actual_depth_progress_mm": -0.003747213277893735,
+    "actual_displacement_mm": 0.00933637452781905,
+    "q_cmd_deg": [
+     1.9853461814904967,
+     26.088754378016166,
+     9.57064375962517,
+     -3.194605634842843,
+     -37.28346530054809
+    ],
+    "joint_deg": [
+     2.117833137512207,
+     25.70660400390625,
+     11.76046371459961,
+     -3.6285579204559326,
+     -37.5211296081543
+    ]
+   },
+   "tip_before_hold_mm": [
+    -0.06943760771795093,
+    0.01721934345440615,
+    -0.011155908291982097
+   ],
+   "tip_after_hold_mm": [
+    -0.06954422373341151,
+    0.0172419333423577,
+    -0.011215880903248099
+   ],
+   "final_depth_mm": -0.011215880903248099,
+   "end_rpy_port_deg": {
+    "pitch_deg": 0.002877116999865249,
+    "yaw_deg": 0.1207255286142744,
+    "roll_deg": 2.880575088416522
+   },
+   "end_tilt_deg": 0.12075980710707528,
+   "max_tilt_deg": 0.12078307589846776,
+   "penetration_mm": 0.001277031114194153,
+   "max_penetration_mm": 0.001280449951611046,
+   "end_overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/top",
+    "overlap_mm": 0.001277031114194153,
+    "cube_axis": 0,
+    "approx_normal_world": [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ]
+   },
+   "max_contact_impulse_norm": 0.041242264211177826,
+   "aborted": false,
+   "abort_reason": null,
+   "outcome": "stall_stop",
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": true,
+   "success": false,
+   "reason": "stall_stop",
+   "trace": "experiments/2026-12-20-phase7-stall-diagnostic/traces/trial_13.json"
+  },
+  {
+   "id": 14,
+   "pose_id": 7,
+   "mode": "teacher_v8",
+   "role": "failed_pose",
+   "prior": "axis isolation id 21",
+   "prior_result": "penetration_0.125_mm",
+   "jack_shift_mm": [
+    0.0,
+    -1.3655,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     80.02088509713074,
+     1.3561671039297756,
+     -25.905893895451282
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "plug_rpy_port_deg": {
+     "pitch_deg": 1.374926859132906,
+     "yaw_deg": 0.026455205169014305,
+     "roll_deg": 0.09117835353315772
+    },
+    "port_origin_mm": [
+     -310.0,
+     -6.439053000000002,
+     100.0
+    ],
+    "penetration_mm": 0.0,
+    "overlap": null,
+    "joint_deg": [
+     0.0018007792532444,
+     0.400806725025177,
+     0.5104947090148926,
+     -0.09120336174964905,
+     0.463591068983078
+    ]
+   },
+   "start_tip_mm": [
+    -0.011790959182592098,
+    0.0016591242442878101,
+    -6.00621008536617
+   ],
+   "start_rpy_port_deg": {
+    "pitch_deg": 0.005221507747632815,
+    "yaw_deg": 0.0011258743975109623,
+    "roll_deg": 0.5406150453925134
+   },
+   "start_tilt_deg": 0.005341510620910452,
+   "start_joint_deg": [
+    0.4637821912765503,
+    23.275348663330078,
+    15.606985092163086,
+    -0.6944944262504578,
+    -38.87943649291992
+   ],
+   "steps": 15,
+   "max_stall_streak": 6,
+   "stall": null,
+   "tip_before_hold_mm": [
+    0.021596703064952205,
+    -0.05541364649085199,
+    1.958856152965316
+   ],
+   "tip_after_hold_mm": [
+    0.021565429230221977,
+    -0.05545435340660338,
+    1.958698445914342
+   ],
+   "final_depth_mm": 1.958698445914342,
+   "end_rpy_port_deg": {
+    "pitch_deg": -0.4310269711165444,
+    "yaw_deg": 0.16180168397307892,
+    "roll_deg": 0.9330301447572452
+   },
+   "end_tilt_deg": 0.4603933745904741,
+   "max_tilt_deg": 0.4603933745904741,
+   "penetration_mm": 0.12596230739900507,
+   "max_penetration_mm": 0.12596230739900507,
+   "end_overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/ledge_left",
+    "overlap_mm": 0.12596230739900507,
+    "cube_axis": 2,
+    "approx_normal_world": [
+     0.0,
+     0.0,
+     0.0013674000510945916
+    ]
+   },
+   "max_contact_impulse_norm": 0.08371024578809738,
+   "aborted": true,
+   "abort_reason": "penetration_0.125_mm",
+   "outcome": "supervisor_abort",
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": false,
+   "success": false,
+   "reason": "penetration_0.125_mm",
+   "trace": "experiments/2026-12-20-phase7-stall-diagnostic/traces/trial_14.json"
+  },
+  {
+   "id": 15,
+   "pose_id": 7,
+   "mode": "stop_on_stall",
+   "role": "failed_pose",
+   "prior": "axis isolation id 21",
+   "prior_result": "penetration_0.125_mm",
+   "jack_shift_mm": [
+    0.0,
+    -1.3655,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     80.02088509713074,
+     1.3561671039297756,
+     -25.905893895451282
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "plug_rpy_port_deg": {
+     "pitch_deg": 1.374926859132906,
+     "yaw_deg": 0.026455205169014305,
+     "roll_deg": 0.09117835353315772
+    },
+    "port_origin_mm": [
+     -310.0,
+     -6.439053000000002,
+     100.0
+    ],
+    "penetration_mm": 0.0,
+    "overlap": null,
+    "joint_deg": [
+     0.0018007792532444,
+     0.400806725025177,
+     0.5104947090148926,
+     -0.09120336174964905,
+     0.463591068983078
+    ]
+   },
+   "start_tip_mm": [
+    -0.011790959182592098,
+    0.0016591242442878101,
+    -6.00621008536617
+   ],
+   "start_rpy_port_deg": {
+    "pitch_deg": 0.005221507747632815,
+    "yaw_deg": 0.0011258743975109623,
+    "roll_deg": 0.5406150453925134
+   },
+   "start_tilt_deg": 0.005341510620910452,
+   "start_joint_deg": [
+    0.4637821912765503,
+    23.275348663330078,
+    15.606985092163086,
+    -0.6944944262504578,
+    -38.87943649291992
+   ],
+   "steps": 12,
+   "max_stall_streak": 3,
+   "stall": {
+    "step": 12,
+    "tip_mm": [
+     0.025910448323951396,
+     -0.05544618099369205,
+     1.9920266362277728
+    ],
+    "rpy_port_deg": {
+     "pitch_deg": -0.019107333202288215,
+     "yaw_deg": 0.1332881850788848,
+     "roll_deg": 0.8886800340238248
+    },
+    "tilt_deg": 0.1346507624520231,
+    "penetration_mm": 0.043905312616188394,
+    "overlap": {
+     "plug_part": "body",
+     "fixture_cube": "/World/rj45_fixture/jack/right",
+     "overlap_mm": 0.043905312616188394,
+     "cube_axis": 1,
+     "approx_normal_world": [
+      0.0,
+      0.0020000000949949026,
+      0.0
+     ]
+    },
+    "n_loaded": 70,
+    "loaded_pairs": [
+     [
+      "/World/rj45_arm/tool0/held_plug/body",
+      "/World/rj45_fixture/jack/top"
+     ],
+     [
+      "/World/rj45_arm/tool0/held_plug/latch",
+      "/World/rj45_fixture/jack/ledge_right"
+     ]
+    ],
+    "commanded_depth_progress_mm": 1.0,
+    "actual_depth_progress_mm": -0.0077764064720931,
+    "actual_displacement_mm": 0.008044539240262731,
+    "q_cmd_deg": [
+     0.43210923924728795,
+     27.159450353326683,
+     8.050047458884974,
+     -0.6129041267331147,
+     -36.790897700656565
+    ],
+    "joint_deg": [
+     0.5712890028953552,
+     26.37444496154785,
+     10.852020263671875,
+     -1.1161478757858276,
+     -37.25127029418945
+    ]
+   },
+   "tip_before_hold_mm": [
+    0.025910448323951396,
+    -0.05544618099369205,
+    1.9920266362277728
+   ],
+   "tip_after_hold_mm": [
+    0.03357125665917615,
+    -0.04959836349659099,
+    1.9910357257890143
+   ],
+   "final_depth_mm": 1.9910357257890143,
+   "end_rpy_port_deg": {
+    "pitch_deg": -0.026319538461748084,
+    "yaw_deg": 0.14169960488138714,
+    "roll_deg": 0.9061663584873119
+   },
+   "end_tilt_deg": 0.14412317814656245,
+   "max_tilt_deg": 0.14412963318101077,
+   "penetration_mm": 0.04233473335866153,
+   "max_penetration_mm": 0.04411603090307233,
+   "end_overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/right",
+    "overlap_mm": 0.04233473335866153,
+    "cube_axis": 1,
+    "approx_normal_world": [
+     0.0,
+     0.0020000000949949026,
+     0.0
+    ]
+   },
+   "max_contact_impulse_norm": 0.05975120480713754,
+   "aborted": false,
+   "abort_reason": null,
+   "outcome": "stall_stop",
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": true,
+   "success": false,
+   "reason": "stall_stop",
+   "trace": "experiments/2026-12-20-phase7-stall-diagnostic/traces/trial_15.json"
+  },
+  {
+   "id": 16,
+   "pose_id": 8,
+   "mode": "teacher_v8",
+   "role": "failed_pose",
+   "prior": "axis isolation id 22",
+   "prior_result": "success_definition",
+   "jack_shift_mm": [
+    0.0,
+    -2.731,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     80.02088509713074,
+     2.721667103929775,
+     -25.905893895451282
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "plug_rpy_port_deg": {
+     "pitch_deg": 1.374926859132906,
+     "yaw_deg": 0.026455205169014305,
+     "roll_deg": 0.09117835353315772
+    },
+    "port_origin_mm": [
+     -310.0,
+     -7.804553000000001,
+     100.0
+    ],
+    "penetration_mm": 0.0,
+    "overlap": null,
+    "joint_deg": [
+     0.0018007792532444,
+     0.400806725025177,
+     0.5104947090148926,
+     -0.09120336174964905,
+     0.463591068983078
+    ]
+   },
+   "start_tip_mm": [
+    -0.010062130335719566,
+    0.008208943507003429,
+    -6.001113884750941
+   ],
+   "start_rpy_port_deg": {
+    "pitch_deg": 0.0037421969640933864,
+    "yaw_deg": 0.003632925942987764,
+    "roll_deg": 1.1473499009401147
+   },
+   "start_tilt_deg": 0.005215571763924343,
+   "start_joint_deg": [
+    0.9487200379371643,
+    23.30109977722168,
+    15.522478103637695,
+    -1.4727574586868286,
+    -38.82966613769531
+   ],
+   "steps": 80,
+   "max_stall_streak": 24,
+   "stall": null,
+   "tip_before_hold_mm": [
+    -0.2619317436509533,
+    -0.08927819904402684,
+    -1.0030881820755622
+   ],
+   "tip_after_hold_mm": [
+    -0.262126265416579,
+    -0.09062408355460949,
+    -1.0038904557960193
+   ],
+   "final_depth_mm": -1.0038904557960193,
+   "end_rpy_port_deg": {
+    "pitch_deg": -17.0752560032013,
+    "yaw_deg": -0.33881883909342103,
+    "roll_deg": 0.29717189182062453
+   },
+   "end_tilt_deg": 17.078235982047005,
+   "max_tilt_deg": 17.932713194293964,
+   "penetration_mm": 0.005053066500459075,
+   "max_penetration_mm": 0.0563963866010274,
+   "end_overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/bottom",
+    "overlap_mm": 0.005053066500459075,
+    "cube_axis": 0,
+    "approx_normal_world": [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ]
+   },
+   "max_contact_impulse_norm": 0.08595412198309316,
+   "aborted": false,
+   "abort_reason": null,
+   "outcome": "insertion_failure",
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": true,
+   "success": false,
+   "reason": "success_definition",
+   "trace": "experiments/2026-12-20-phase7-stall-diagnostic/traces/trial_16.json"
+  },
+  {
+   "id": 17,
+   "pose_id": 8,
+   "mode": "stop_on_stall",
+   "role": "failed_pose",
+   "prior": "axis isolation id 22",
+   "prior_result": "success_definition",
+   "jack_shift_mm": [
+    0.0,
+    -2.731,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     80.02088509713074,
+     2.721667103929775,
+     -25.905893895451282
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "plug_rpy_port_deg": {
+     "pitch_deg": 1.374926859132906,
+     "yaw_deg": 0.026455205169014305,
+     "roll_deg": 0.09117835353315772
+    },
+    "port_origin_mm": [
+     -310.0,
+     -7.804553000000001,
+     100.0
+    ],
+    "penetration_mm": 0.0,
+    "overlap": null,
+    "joint_deg": [
+     0.0018007792532444,
+     0.400806725025177,
+     0.5104947090148926,
+     -0.09120336174964905,
+     0.463591068983078
+    ]
+   },
+   "start_tip_mm": [
+    -0.010062130335719566,
+    0.008208943507003429,
+    -6.001113884750941
+   ],
+   "start_rpy_port_deg": {
+    "pitch_deg": 0.0037421969640933864,
+    "yaw_deg": 0.003632925942987764,
+    "roll_deg": 1.1473499009401147
+   },
+   "start_tilt_deg": 0.005215571763924343,
+   "start_joint_deg": [
+    0.9487200379371643,
+    23.30109977722168,
+    15.522478103637695,
+    -1.4727574586868286,
+    -38.82966613769531
+   ],
+   "steps": 9,
+   "max_stall_streak": 3,
+   "stall": {
+    "step": 9,
+    "tip_mm": [
+     -0.006740922146197814,
+     -0.011878096135173495,
+     -0.006362389454117601
+    ],
+    "rpy_port_deg": {
+     "pitch_deg": -0.048481436532087585,
+     "yaw_deg": 0.11727217987810869,
+     "roll_deg": 1.4305311608083915
+    },
+    "tilt_deg": 0.1268983874284774,
+    "penetration_mm": 0.008428229369451937,
+    "overlap": {
+     "plug_part": "body",
+     "fixture_cube": "/World/rj45_fixture/jack/top",
+     "overlap_mm": 0.008428229369451937,
+     "cube_axis": 0,
+     "approx_normal_world": [
+      0.017000000923871994,
+      0.0,
+      0.0
+     ]
+    },
+    "n_loaded": 36,
+    "loaded_pairs": [
+     [
+      "/World/rj45_arm/tool0/held_plug/body",
+      "/World/rj45_fixture/jack/top"
+     ]
+    ],
+    "commanded_depth_progress_mm": 1.0,
+    "actual_depth_progress_mm": -0.0026168557080152866,
+    "actual_displacement_mm": 0.011932139763935737,
+    "q_cmd_deg": [
+     0.8969338789207242,
+     26.01972133143873,
+     9.786874680062922,
+     -1.3760420151203931,
+     -37.39480636833823
+    ],
+    "joint_deg": [
+     1.016771912574768,
+     25.656078338623047,
+     11.989599227905273,
+     -1.8068805932998657,
+     -37.70867919921875
+    ]
+   },
+   "tip_before_hold_mm": [
+    -0.006740922146197814,
+    -0.011878096135173495,
+    -0.006362389454117601
+   ],
+   "tip_after_hold_mm": [
+    -0.006957075325192408,
+    -0.012006305914336567,
+    -0.006392946280187051
+   ],
+   "final_depth_mm": -0.006392946280187051,
+   "end_rpy_port_deg": {
+    "pitch_deg": -0.04892007037006376,
+    "yaw_deg": 0.11822891121343522,
+    "roll_deg": 1.43284228598009
+   },
+   "end_tilt_deg": 0.12795012756927862,
+   "max_tilt_deg": 0.12795996204298926,
+   "penetration_mm": 0.008520765271083024,
+   "max_penetration_mm": 0.008550021517303425,
+   "end_overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/top",
+    "overlap_mm": 0.008520765271083024,
+    "cube_axis": 0,
+    "approx_normal_world": [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ]
+   },
+   "max_contact_impulse_norm": 0.05712569160604937,
+   "aborted": false,
+   "abort_reason": null,
+   "outcome": "stall_stop",
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": true,
+   "success": false,
+   "reason": "stall_stop",
+   "trace": "experiments/2026-12-20-phase7-stall-diagnostic/traces/trial_17.json"
+  },
+  {
+   "id": 18,
+   "pose_id": 9,
+   "mode": "teacher_v8",
+   "role": "failed_pose",
+   "prior": "translation sweep id 4",
+   "prior_result": "penetration_0.113_mm",
+   "jack_shift_mm": [
+    -2.723,
+    -2.555,
+    4.9
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     75.12088509713075,
+     2.545667103929775,
+     -28.628893895451256
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "plug_rpy_port_deg": {
+     "pitch_deg": 1.374926859132906,
+     "yaw_deg": 0.026455205169014305,
+     "roll_deg": 0.09117835353315772
+    },
+    "port_origin_mm": [
+     -312.72299999999996,
+     -7.628553000000001,
+     104.9
+    ],
+    "penetration_mm": 0.0,
+    "overlap": null,
+    "joint_deg": [
+     0.0018007792532444,
+     0.400806725025177,
+     0.5104947090148926,
+     -0.09120336174964905,
+     0.463591068983078
+    ]
+   },
+   "start_tip_mm": [
+    -0.10816583613637576,
+    0.010283857221182746,
+    -6.013087793011074
+   ],
+   "start_rpy_port_deg": {
+    "pitch_deg": 0.025164829784388446,
+    "yaw_deg": 0.004864386076809874,
+    "roll_deg": 1.158002990341224
+   },
+   "start_tilt_deg": 0.025630663339757786,
+   "start_joint_deg": [
+    0.8686102628707886,
+    22.896333694458008,
+    13.21671199798584,
+    -1.4334909915924072,
+    -36.09699630737305
+   ],
+   "steps": 16,
+   "max_stall_streak": 8,
+   "stall": null,
+   "tip_before_hold_mm": [
+    0.15479158290609973,
+    -0.019033080071643657,
+    0.04617305786652759
+   ],
+   "tip_after_hold_mm": [
+    0.15489749327343705,
+    -0.017293820034266875,
+    0.055333050200001566
+   ],
+   "final_depth_mm": 0.055333050200001566,
+   "end_rpy_port_deg": {
+    "pitch_deg": -1.1511123731430088,
+    "yaw_deg": 0.12608562210247617,
+    "roll_deg": 1.3937433442846368
+   },
+   "end_tilt_deg": 1.1579934048191105,
+   "max_tilt_deg": 1.1579934048191105,
+   "penetration_mm": 0.13177812683800816,
+   "max_penetration_mm": 0.13177812683800816,
+   "end_overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/top",
+    "overlap_mm": 0.13177812683800816,
+    "cube_axis": 0,
+    "approx_normal_world": [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ]
+   },
+   "max_contact_impulse_norm": 0.08832357508109336,
+   "aborted": true,
+   "abort_reason": "penetration_0.113_mm",
+   "outcome": "supervisor_abort",
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": false,
+   "success": false,
+   "reason": "penetration_0.113_mm",
+   "trace": "experiments/2026-12-20-phase7-stall-diagnostic/traces/trial_18.json"
+  },
+  {
+   "id": 19,
+   "pose_id": 9,
+   "mode": "stop_on_stall",
+   "role": "failed_pose",
+   "prior": "translation sweep id 4",
+   "prior_result": "penetration_0.113_mm",
+   "jack_shift_mm": [
+    -2.723,
+    -2.555,
+    4.9
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     75.12088509713075,
+     2.545667103929775,
+     -28.628893895451256
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "plug_rpy_port_deg": {
+     "pitch_deg": 1.374926859132906,
+     "yaw_deg": 0.026455205169014305,
+     "roll_deg": 0.09117835353315772
+    },
+    "port_origin_mm": [
+     -312.72299999999996,
+     -7.628553000000001,
+     104.9
+    ],
+    "penetration_mm": 0.0,
+    "overlap": null,
+    "joint_deg": [
+     0.0018007792532444,
+     0.400806725025177,
+     0.5104947090148926,
+     -0.09120336174964905,
+     0.463591068983078
+    ]
+   },
+   "start_tip_mm": [
+    -0.10816583613637576,
+    0.010283857221182746,
+    -6.013087793011074
+   ],
+   "start_rpy_port_deg": {
+    "pitch_deg": 0.025164829784388446,
+    "yaw_deg": 0.004864386076809874,
+    "roll_deg": 1.158002990341224
+   },
+   "start_tilt_deg": 0.025630663339757786,
+   "start_joint_deg": [
+    0.8686102628707886,
+    22.896333694458008,
+    13.21671199798584,
+    -1.4334909915924072,
+    -36.09699630737305
+   ],
+   "steps": 11,
+   "max_stall_streak": 3,
+   "stall": {
+    "step": 11,
+    "tip_mm": [
+     0.15418605374493966,
+     -0.016099837255730345,
+     -0.008989948675486303
+    ],
+    "rpy_port_deg": {
+     "pitch_deg": 0.06692323941387501,
+     "yaw_deg": 0.0760647673154064,
+     "roll_deg": 1.3733007875176866
+    },
+    "tilt_deg": 0.10131415633754444,
+    "penetration_mm": 0.002675838323248875,
+    "overlap": {
+     "plug_part": "body",
+     "fixture_cube": "/World/rj45_fixture/jack/top",
+     "overlap_mm": 0.002675838323248875,
+     "cube_axis": 0,
+     "approx_normal_world": [
+      0.017000000923871994,
+      0.0,
+      0.0
+     ]
+    },
+    "n_loaded": 24,
+    "loaded_pairs": [
+     [
+      "/World/rj45_arm/tool0/held_plug/body",
+      "/World/rj45_fixture/jack/top"
+     ]
+    ],
+    "commanded_depth_progress_mm": 1.0,
+    "actual_depth_progress_mm": -0.0026964703384035893,
+    "actual_displacement_mm": 0.005243935574006094,
+    "q_cmd_deg": [
+     0.8255735917897342,
+     25.620172363600755,
+     7.3680372800994105,
+     -1.3518351984051102,
+     -34.57585305239749
+    ],
+    "joint_deg": [
+     0.9040992856025696,
+     25.1754207611084,
+     9.571497917175293,
+     -1.6713426113128662,
+     -34.69209671020508
+    ]
+   },
+   "tip_before_hold_mm": [
+    0.15418605374493966,
+    -0.016099837255730345,
+    -0.008989948675486303
+   ],
+   "tip_after_hold_mm": [
+    0.15427420013527926,
+    -0.016106084778182844,
+    -0.008990058823710179
+   ],
+   "final_depth_mm": -0.008990058823710179,
+   "end_rpy_port_deg": {
+    "pitch_deg": 0.06720434739958059,
+    "yaw_deg": 0.07607427270909428,
+    "roll_deg": 1.373354949467712
+   },
+   "end_tilt_deg": 0.10150718526925628,
+   "max_tilt_deg": 0.1015193596743309,
+   "penetration_mm": 0.002693558874551012,
+   "max_penetration_mm": 0.002754036260509245,
+   "end_overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/top",
+    "overlap_mm": 0.002693558874551012,
+    "cube_axis": 0,
+    "approx_normal_world": [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ]
+   },
+   "max_contact_impulse_norm": 0.0610690638422966,
+   "aborted": false,
+   "abort_reason": null,
+   "outcome": "stall_stop",
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": true,
+   "success": false,
+   "reason": "stall_stop",
+   "trace": "experiments/2026-12-20-phase7-stall-diagnostic/traces/trial_19.json"
+  },
+  {
+   "id": 20,
+   "pose_id": 10,
+   "mode": "teacher_v8",
+   "role": "failed_pose",
+   "prior": "translation sweep id 9",
+   "prior_result": "success_definition",
+   "jack_shift_mm": [
+    -0.343,
+    3.314,
+    1.17
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     78.85088509713074,
+     -3.323332896070225,
+     -26.248893895451264
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "plug_rpy_port_deg": {
+     "pitch_deg": 1.374926859132906,
+     "yaw_deg": 0.026455205169014305,
+     "roll_deg": 0.09117835353315772
+    },
+    "port_origin_mm": [
+     -310.34299999999996,
+     -1.7595530000000015,
+     101.17000000000002
+    ],
+    "penetration_mm": 0.0,
+    "overlap": null,
+    "joint_deg": [
+     0.0018007792532444,
+     0.400806725025177,
+     0.5104947090148926,
+     -0.09120336174964905,
+     0.463591068983078
+    ]
+   },
+   "start_tip_mm": [
+    -0.004894721750206554,
+    -0.009616339475175886,
+    -6.001923593176639
+   ],
+   "start_rpy_port_deg": {
+    "pitch_deg": 0.00267266708698836,
+    "yaw_deg": -0.0032838934419890183,
+    "roll_deg": -1.550601408923412
+   },
+   "start_tilt_deg": 0.004234041270899059,
+   "start_joint_deg": [
+    -1.2001850605010986,
+    23.001205444335938,
+    15.470338821411133,
+    1.9806932210922241,
+    -38.48476028442383
+   ],
+   "steps": 80,
+   "max_stall_streak": 27,
+   "stall": null,
+   "tip_before_hold_mm": [
+    -0.21373355345438716,
+    0.0011458524896716584,
+    -1.011653141606561
+   ],
+   "tip_after_hold_mm": [
+    -0.21365536264186802,
+    0.0011894654148262174,
+    -1.0113210470991674
+   ],
+   "final_depth_mm": -1.0113210470991674,
+   "end_rpy_port_deg": {
+    "pitch_deg": -17.473392178189435,
+    "yaw_deg": 0.04005282001653095,
+    "roll_deg": -0.7160798330036423
+   },
+   "end_tilt_deg": 17.473432641421994,
+   "max_tilt_deg": 17.63153901371049,
+   "penetration_mm": 0.004077913717297315,
+   "max_penetration_mm": 0.011037605767490707,
+   "end_overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/bottom",
+    "overlap_mm": 0.004077913717297315,
+    "cube_axis": 0,
+    "approx_normal_world": [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ]
+   },
+   "max_contact_impulse_norm": 0.08621279150247574,
+   "aborted": false,
+   "abort_reason": null,
+   "outcome": "insertion_failure",
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": true,
+   "success": false,
+   "reason": "success_definition",
+   "trace": "experiments/2026-12-20-phase7-stall-diagnostic/traces/trial_20.json"
+  },
+  {
+   "id": 21,
+   "pose_id": 10,
+   "mode": "stop_on_stall",
+   "role": "failed_pose",
+   "prior": "translation sweep id 9",
+   "prior_result": "success_definition",
+   "jack_shift_mm": [
+    -0.343,
+    3.314,
+    1.17
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     78.85088509713074,
+     -3.323332896070225,
+     -26.248893895451264
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "plug_rpy_port_deg": {
+     "pitch_deg": 1.374926859132906,
+     "yaw_deg": 0.026455205169014305,
+     "roll_deg": 0.09117835353315772
+    },
+    "port_origin_mm": [
+     -310.34299999999996,
+     -1.7595530000000015,
+     101.17000000000002
+    ],
+    "penetration_mm": 0.0,
+    "overlap": null,
+    "joint_deg": [
+     0.0018007792532444,
+     0.400806725025177,
+     0.5104947090148926,
+     -0.09120336174964905,
+     0.463591068983078
+    ]
+   },
+   "start_tip_mm": [
+    -0.004894721750206554,
+    -0.009616339475175886,
+    -6.001923593176639
+   ],
+   "start_rpy_port_deg": {
+    "pitch_deg": 0.00267266708698836,
+    "yaw_deg": -0.0032838934419890183,
+    "roll_deg": -1.550601408923412
+   },
+   "start_tilt_deg": 0.004234041270899059,
+   "start_joint_deg": [
+    -1.2001850605010986,
+    23.001205444335938,
+    15.470338821411133,
+    1.9806932210922241,
+    -38.48476028442383
+   ],
+   "steps": 9,
+   "max_stall_streak": 3,
+   "stall": {
+    "step": 9,
+    "tip_mm": [
+     -0.0033849695725146622,
+     0.0019123311145511062,
+     -0.0014701119411264507
+    ],
+    "rpy_port_deg": {
+     "pitch_deg": 0.08126716839376612,
+     "yaw_deg": 0.07769384972266423,
+     "roll_deg": -1.3753807710923964
+    },
+    "tilt_deg": 0.11243073757300359,
+    "penetration_mm": 0.011037605767490707,
+    "overlap": {
+     "plug_part": "body",
+     "fixture_cube": "/World/rj45_fixture/jack/top",
+     "overlap_mm": 0.011037605767490707,
+     "cube_axis": 0,
+     "approx_normal_world": [
+      0.017000000923871994,
+      0.0,
+      0.0
+     ]
+    },
+    "n_loaded": 48,
+    "loaded_pairs": [
+     [
+      "/World/rj45_arm/tool0/held_plug/body",
+      "/World/rj45_fixture/jack/ledge_right"
+     ],
+     [
+      "/World/rj45_arm/tool0/held_plug/body",
+      "/World/rj45_fixture/jack/top"
+     ]
+    ],
+    "commanded_depth_progress_mm": 1.0,
+    "actual_depth_progress_mm": -0.000349575094926724,
+    "actual_displacement_mm": 0.0044854199087805136,
+    "q_cmd_deg": [
+     -1.1327031837874642,
+     25.74731295137265,
+     9.723667145648685,
+     2.012710038448302,
+     -37.0662593441045
+    ],
+    "joint_deg": [
+     -1.089593768119812,
+     25.27535057067871,
+     11.886786460876465,
+     1.7260339260101318,
+     -37.09265899658203
+    ]
+   },
+   "tip_before_hold_mm": [
+    -0.0033849695725146622,
+    0.0019123311145511062,
+    -0.0014701119411264507
+   ],
+   "tip_after_hold_mm": [
+    -0.0033454890234763113,
+    0.0019273231789402982,
+    -0.0014407169670049846
+   ],
+   "final_depth_mm": -0.0014407169670049846,
+   "end_rpy_port_deg": {
+    "pitch_deg": 0.08181466194024277,
+    "yaw_deg": 0.07805001625564183,
+    "roll_deg": -1.3745727922861652
+   },
+   "end_tilt_deg": 0.11307266417435868,
+   "max_tilt_deg": 0.11326183914006949,
+   "penetration_mm": 0.011134040686922482,
+   "max_penetration_mm": 0.011166713263697368,
+   "end_overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/top",
+    "overlap_mm": 0.011134040686922482,
+    "cube_axis": 0,
+    "approx_normal_world": [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ]
+   },
+   "max_contact_impulse_norm": 0.05261470753442633,
+   "aborted": false,
+   "abort_reason": null,
+   "outcome": "stall_stop",
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": true,
+   "success": false,
+   "reason": "stall_stop",
+   "trace": "experiments/2026-12-20-phase7-stall-diagnostic/traces/trial_21.json"
+  },
+  {
+   "id": 22,
+   "pose_id": 11,
+   "mode": "teacher_v8",
+   "role": "failed_pose",
+   "prior": "translation sweep id 14",
+   "prior_result": "success_definition",
+   "jack_shift_mm": [
+    -2.035,
+    -5.984,
+    -2.334
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     82.35488509713075,
+     5.974667103929775,
+     -27.94089389545129
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "plug_rpy_port_deg": {
+     "pitch_deg": 1.374926859132906,
+     "yaw_deg": 0.026455205169014305,
+     "roll_deg": 0.09117835353315772
+    },
+    "port_origin_mm": [
+     -312.035,
+     -11.057553,
+     97.666
+    ],
+    "penetration_mm": 0.0,
+    "overlap": null,
+    "joint_deg": [
+     0.0018007792532444,
+     0.400806725025177,
+     0.5104947090148926,
+     -0.09120336174964905,
+     0.463591068983078
+    ]
+   },
+   "start_tip_mm": [
+    -0.09483756409192634,
+    0.0157667729699211,
+    -5.990662506379918
+   ],
+   "start_rpy_port_deg": {
+    "pitch_deg": 0.02022498125952989,
+    "yaw_deg": 0.007160749823776555,
+    "roll_deg": 2.5065403121947
+   },
+   "start_tilt_deg": 0.021455213726762307,
+   "start_joint_deg": [
+    2.0769882202148438,
+    24.899930953979492,
+    14.43667984008789,
+    -3.2414896488189697,
+    -39.36262893676758
+   ],
+   "steps": 80,
+   "max_stall_streak": 45,
+   "stall": null,
+   "tip_before_hold_mm": [
+    -0.2083035006395506,
+    -0.021869154381379957,
+    -1.0345639459762856
+   ],
+   "tip_after_hold_mm": [
+    -0.20832273061874296,
+    -0.021851037874224405,
+    -1.0345953694157473
+   ],
+   "final_depth_mm": -1.0345953694157473,
+   "end_rpy_port_deg": {
+    "pitch_deg": -18.206683302120684,
+    "yaw_deg": 0.4113954839372407,
+    "roll_deg": 1.5805527032670919
+   },
+   "end_tilt_deg": 18.21073491014345,
+   "max_tilt_deg": 18.490745546839193,
+   "penetration_mm": 0.0066693418538721705,
+   "max_penetration_mm": 0.0071816788506752485,
+   "end_overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/bottom",
+    "overlap_mm": 0.0066693418538721705,
+    "cube_axis": 0,
+    "approx_normal_world": [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ]
+   },
+   "max_contact_impulse_norm": 0.0830177515745163,
+   "aborted": false,
+   "abort_reason": null,
+   "outcome": "insertion_failure",
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": true,
+   "success": false,
+   "reason": "success_definition",
+   "trace": "experiments/2026-12-20-phase7-stall-diagnostic/traces/trial_22.json"
+  },
+  {
+   "id": 23,
+   "pose_id": 11,
+   "mode": "stop_on_stall",
+   "role": "failed_pose",
+   "prior": "translation sweep id 14",
+   "prior_result": "success_definition",
+   "jack_shift_mm": [
+    -2.035,
+    -5.984,
+    -2.334
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     82.35488509713075,
+     5.974667103929775,
+     -27.94089389545129
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "plug_rpy_port_deg": {
+     "pitch_deg": 1.374926859132906,
+     "yaw_deg": 0.026455205169014305,
+     "roll_deg": 0.09117835353315772
+    },
+    "port_origin_mm": [
+     -312.035,
+     -11.057553,
+     97.666
+    ],
+    "penetration_mm": 0.0,
+    "overlap": null,
+    "joint_deg": [
+     0.0018007792532444,
+     0.400806725025177,
+     0.5104947090148926,
+     -0.09120336174964905,
+     0.463591068983078
+    ]
+   },
+   "start_tip_mm": [
+    -0.09483756409192634,
+    0.0157667729699211,
+    -5.990662506379918
+   ],
+   "start_rpy_port_deg": {
+    "pitch_deg": 0.02022498125952989,
+    "yaw_deg": 0.007160749823776555,
+    "roll_deg": 2.5065403121947
+   },
+   "start_tilt_deg": 0.021455213726762307,
+   "start_joint_deg": [
+    2.0769882202148438,
+    24.899930953979492,
+    14.43667984008789,
+    -3.2414896488189697,
+    -39.36262893676758
+   ],
+   "steps": 10,
+   "max_stall_streak": 3,
+   "stall": {
+    "step": 10,
+    "tip_mm": [
+     -0.08348499602980897,
+     0.0006127365919511574,
+     -0.011914724606876259
+    ],
+    "rpy_port_deg": {
+     "pitch_deg": 0.005101092707868977,
+     "yaw_deg": 0.1283154562622107,
+     "roll_deg": 2.8160763753176052
+    },
+    "tilt_deg": 0.1284168107719743,
+    "penetration_mm": 0.0012483487771811218,
+    "overlap": {
+     "plug_part": "body",
+     "fixture_cube": "/World/rj45_fixture/jack/top",
+     "overlap_mm": 0.0012483487771811218,
+     "cube_axis": 0,
+     "approx_normal_world": [
+      0.017000000923871994,
+      0.0,
+      0.0
+     ]
+    },
+    "n_loaded": 60,
+    "loaded_pairs": [
+     [
+      "/World/rj45_arm/tool0/held_plug/body",
+      "/World/rj45_fixture/jack/right"
+     ],
+     [
+      "/World/rj45_arm/tool0/held_plug/body",
+      "/World/rj45_fixture/jack/top"
+     ]
+    ],
+    "commanded_depth_progress_mm": 1.0,
+    "actual_depth_progress_mm": -0.004197031387764838,
+    "actual_displacement_mm": 0.009921539116708167,
+    "q_cmd_deg": [
+     1.9678162266318424,
+     27.532585778252177,
+     8.639351346093859,
+     -3.12746002744876,
+     -37.79440376927597
+    ],
+    "joint_deg": [
+     2.106717586517334,
+     27.190345764160156,
+     10.85745906829834,
+     -3.576857805252075,
+     -38.09834671020508
+    ]
+   },
+   "tip_before_hold_mm": [
+    -0.08348499602980897,
+    0.0006127365919511574,
+    -0.011914724606876259
+   ],
+   "tip_after_hold_mm": [
+    -0.08353201795796572,
+    0.0007848249002802288,
+    -0.011945016948844422
+   ],
+   "final_depth_mm": -0.011945016948844422,
+   "end_rpy_port_deg": {
+    "pitch_deg": 0.004992781016537676,
+    "yaw_deg": 0.12899626542358344,
+    "roll_deg": 2.817571761861682
+   },
+   "end_tilt_deg": 0.129092851030686,
+   "max_tilt_deg": 0.12910190936745208,
+   "penetration_mm": 0.0012951943133054386,
+   "max_penetration_mm": 0.001690058968874612,
+   "end_overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/top",
+    "overlap_mm": 0.0012951943133054386,
+    "cube_axis": 0,
+    "approx_normal_world": [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ]
+   },
+   "max_contact_impulse_norm": 0.04389297217130661,
+   "aborted": false,
+   "abort_reason": null,
+   "outcome": "stall_stop",
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": true,
+   "success": false,
+   "reason": "stall_stop",
+   "trace": "experiments/2026-12-20-phase7-stall-diagnostic/traces/trial_23.json"
+  },
+  {
+   "id": 24,
+   "pose_id": 12,
+   "mode": "teacher_v8",
+   "role": "failed_pose",
+   "prior": "translation sweep id 19",
+   "prior_result": "penetration_0.179_mm",
+   "jack_shift_mm": [
+    -0.339,
+    -2.731,
+    3.391
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     76.62988509713074,
+     2.721667103929775,
+     -26.24489389545126
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "plug_rpy_port_deg": {
+     "pitch_deg": 1.374926859132906,
+     "yaw_deg": 0.026455205169014305,
+     "roll_deg": 0.09117835353315772
+    },
+    "port_origin_mm": [
+     -310.339,
+     -7.804553000000001,
+     103.391
+    ],
+    "penetration_mm": 0.0,
+    "overlap": null,
+    "joint_deg": [
+     0.0018007792532444,
+     0.400806725025177,
+     0.5104947090148926,
+     -0.09120336174964905,
+     0.463591068983078
+    ]
+   },
+   "start_tip_mm": [
+    -0.022447593454877346,
+    0.010375245785717267,
+    -6.0135997745013325
+   ],
+   "start_rpy_port_deg": {
+    "pitch_deg": 0.007415850019510067,
+    "yaw_deg": 0.004468964263471454,
+    "roll_deg": 1.2113155454708797
+   },
+   "start_tilt_deg": 0.008658318125638432,
+   "start_joint_deg": [
+    0.9446625113487244,
+    22.392475128173828,
+    14.827909469604492,
+    -1.5212146043777466,
+    -37.223304748535156
+   ],
+   "steps": 15,
+   "max_stall_streak": 9,
+   "stall": null,
+   "tip_before_hold_mm": [
+    0.07773741416820801,
+    0.08535042105579406,
+    0.07066043944675693
+   ],
+   "tip_after_hold_mm": [
+    0.08377305186406392,
+    0.08685497436673306,
+    0.09784618440938919
+   ],
+   "final_depth_mm": 0.09784618440938919,
+   "end_rpy_port_deg": {
+    "pitch_deg": -1.9993880155785575,
+    "yaw_deg": 0.2157816774753551,
+    "roll_deg": 1.5180924524293946
+   },
+   "end_tilt_deg": 2.010979516317404,
+   "max_tilt_deg": 2.010979516317404,
+   "penetration_mm": 0.22983850715933712,
+   "max_penetration_mm": 0.22983850715933712,
+   "end_overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/ledge_left",
+    "overlap_mm": 0.22983850715933712,
+    "cube_axis": 0,
+    "approx_normal_world": [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ]
+   },
+   "max_contact_impulse_norm": 0.0757221424602821,
+   "aborted": true,
+   "abort_reason": "penetration_0.179_mm",
+   "outcome": "supervisor_abort",
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": false,
+   "success": false,
+   "reason": "penetration_0.179_mm",
+   "trace": "experiments/2026-12-20-phase7-stall-diagnostic/traces/trial_24.json"
+  },
+  {
+   "id": 25,
+   "pose_id": 12,
+   "mode": "stop_on_stall",
+   "role": "failed_pose",
+   "prior": "translation sweep id 19",
+   "prior_result": "penetration_0.179_mm",
+   "jack_shift_mm": [
+    -0.339,
+    -2.731,
+    3.391
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settle": {
+    "port_origin_err_mm": 0.0,
+    "port_axis_err_deg": 0.0,
+    "grasp_tip_err_mm": 6.208759259556274e-14,
+    "plug_port_tip_mm": [
+     76.62988509713074,
+     2.721667103929775,
+     -26.24489389545126
+    ],
+    "plug_port_tilt_deg": 1.3751811548385529,
+    "plug_rpy_port_deg": {
+     "pitch_deg": 1.374926859132906,
+     "yaw_deg": 0.026455205169014305,
+     "roll_deg": 0.09117835353315772
+    },
+    "port_origin_mm": [
+     -310.339,
+     -7.804553000000001,
+     103.391
+    ],
+    "penetration_mm": 0.0,
+    "overlap": null,
+    "joint_deg": [
+     0.0018007792532444,
+     0.400806725025177,
+     0.5104947090148926,
+     -0.09120336174964905,
+     0.463591068983078
+    ]
+   },
+   "start_tip_mm": [
+    -0.022447593454877346,
+    0.010375245785717267,
+    -6.0135997745013325
+   ],
+   "start_rpy_port_deg": {
+    "pitch_deg": 0.007415850019510067,
+    "yaw_deg": 0.004468964263471454,
+    "roll_deg": 1.2113155454708797
+   },
+   "start_tilt_deg": 0.008658318125638432,
+   "start_joint_deg": [
+    0.9446625113487244,
+    22.392475128173828,
+    14.827909469604492,
+    -1.5212146043777466,
+    -37.223304748535156
+   ],
+   "steps": 9,
+   "max_stall_streak": 3,
+   "stall": {
+    "step": 9,
+    "tip_mm": [
+     -0.0012098203309995892,
+     0.03965688178431213,
+     0.020085423186211315
+    ],
+    "rpy_port_deg": {
+     "pitch_deg": 0.05240371619416969,
+     "yaw_deg": 0.22703843489697434,
+     "roll_deg": 1.7738543749564655
+    },
+    "tilt_deg": 0.23300760266086512,
+    "penetration_mm": 0.04600134864581225,
+    "overlap": {
+     "plug_part": "body",
+     "fixture_cube": "/World/rj45_fixture/jack/top",
+     "overlap_mm": 0.04600134864581225,
+     "cube_axis": 0,
+     "approx_normal_world": [
+      0.017000000923871994,
+      0.0,
+      0.0
+     ]
+    },
+    "n_loaded": 48,
+    "loaded_pairs": [
+     [
+      "/World/rj45_arm/tool0/held_plug/body",
+      "/World/rj45_fixture/jack/ledge_left"
+     ],
+     [
+      "/World/rj45_arm/tool0/held_plug/body",
+      "/World/rj45_fixture/jack/left"
+     ]
+    ],
+    "commanded_depth_progress_mm": 1.0,
+    "actual_depth_progress_mm": 0.0035524427270949843,
+    "actual_displacement_mm": 0.01699439434225156,
+    "q_cmd_deg": [
+     0.8932553781732856,
+     25.17879935736361,
+     9.08731426861293,
+     -1.4236965136181339,
+     -35.85475425960386
+    ],
+    "joint_deg": [
+     1.0865185260772705,
+     24.73381233215332,
+     11.202764511108398,
+     -2.1908152103424072,
+     -35.90494918823242
+    ]
+   },
+   "tip_before_hold_mm": [
+    -0.0012098203309995892,
+    0.03965688178431213,
+    0.020085423186211315
+   ],
+   "tip_after_hold_mm": [
+    -0.0011105072623418533,
+    0.03963172854645411,
+    0.02011430376164247
+   ],
+   "final_depth_mm": 0.02011430376164247,
+   "end_rpy_port_deg": {
+    "pitch_deg": 0.05269640697314837,
+    "yaw_deg": 0.22769099029214654,
+    "roll_deg": 1.7755705371793016
+   },
+   "end_tilt_deg": 0.23370930639737328,
+   "max_tilt_deg": 0.23371692709778588,
+   "penetration_mm": 0.04611308644340542,
+   "max_penetration_mm": 0.04611432714225922,
+   "end_overlap": {
+    "plug_part": "body",
+    "fixture_cube": "/World/rj45_fixture/jack/top",
+    "overlap_mm": 0.04611308644340542,
+    "cube_axis": 0,
+    "approx_normal_world": [
+     0.017000000923871994,
+     0.0,
+     0.0
+    ]
+   },
+   "max_contact_impulse_norm": 0.0592444748206173,
+   "aborted": false,
+   "abort_reason": null,
+   "outcome": "stall_stop",
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": true,
+   "success": false,
+   "reason": "stall_stop",
+   "trace": "experiments/2026-12-20-phase7-stall-diagnostic/traces/trial_25.json"
+  }
+ ],
+ "insertion_successes": 4,
+ "stall_stops": 11,
+ "n": 26,
+ "gpu_this_process_mib": 1581
+}

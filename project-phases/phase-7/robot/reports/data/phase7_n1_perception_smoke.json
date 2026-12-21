@@ -1,0 +1,103 @@
+{
+ "label": "MEASUREMENT (simulation): Phase 7 set 1, scripted N1, perception in the loop",
+ "smoke": true,
+ "complete": true,
+ "config": "robot/reports/data/phase7_set1_config.json",
+ "trials": [
+  {
+   "id": 0,
+   "jack_shift_mm": [
+    -2.723,
+    -2.555,
+    4.9
+   ],
+   "jack_rot_deg": [
+    -1.51,
+    0.544,
+    2.129
+   ],
+   "grasp_shift_mm": [
+    0.752,
+    0.135,
+    -0.07
+   ],
+   "grasp_rot_deg": [
+    -1.836,
+    0.187,
+    0.937
+   ],
+   "probes": 856,
+   "entered": false,
+   "stalls": 1711,
+   "aim_source": "same_image",
+   "corr_mm": [
+    0.490633250607131,
+    -0.17206116249425202,
+    0.5225545812255632
+   ],
+   "tip_before_hold_mm": [
+    1.5167175792267507,
+    0.3076502919505918,
+    -6.0534149188831154
+   ],
+   "tip_after_hold_mm": [
+    1.8327792796812292,
+    0.3222507962521264,
+    -6.233058740219565
+   ],
+   "penetration_mm": 0.0,
+   "aborted": false,
+   "abort_reason": null,
+   "look_pre": {
+    "m1_valid": true,
+    "p1b_valid": true,
+    "m1_quality": 0.15570493042469025,
+    "p1b_quality": 0.07358371964818784,
+    "port_pos_err_mm": [
+     -0.11826203140923293,
+     -0.07814412099754584,
+     0.7307860721857556
+    ],
+    "tip_in_port_est_mm": [
+     -3.675014131756693,
+     1.0307091989172952,
+     -28.51970935709415
+    ]
+   },
+   "look_align": {
+    "m1_valid": true,
+    "p1b_valid": true,
+    "m1_quality": 0.08676710724830627,
+    "p1b_quality": 0.36302665472750767,
+    "port_pos_err_mm": [
+     -0.10791635868603092,
+     0.04116938054344569,
+     0.323318829540242
+    ],
+    "tip_in_port_est_mm": [
+     0.06551072827029603,
+     -0.17379393335962157,
+     -5.246890795143858
+    ]
+   },
+   "tip_fk_est_mm": [
+    -0.42512252233683495,
+    -0.0017327708653695395,
+    -5.769445376369421
+   ],
+   "plug_tilt_near_deg": 0.9541457423692873,
+   "plug_tilt_deg": 0.9525335577241836,
+   "axis_err_deg": 2.0272673591640307,
+   "depth_ok": false,
+   "centre_ok": false,
+   "held_ok": false,
+   "safe_ok": true,
+   "success": false,
+   "reason": "success_definition"
+  }
+ ],
+ "n": 1,
+ "successes": 0,
+ "success_fraction": 0.0,
+ "gpu_this_process_mib": 1878
+}

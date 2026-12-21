@@ -1,0 +1,132 @@
+{
+ "label": "MEASUREMENT (simulation): Phase 7 set 1 oracle diagnostics, true poses",
+ "smoke": true,
+ "complete": true,
+ "trials": "robot/reports/data/phase7_set1_config.json",
+ "teacher": {
+  "controller": "oracle_teacher_v8",
+  "note": "Scripted teacher. Not a learned policy and not a perception score.",
+  "rows": [
+   {
+    "id": 0,
+    "controller": "oracle_teacher_v8",
+    "jack_shift_mm": [
+     -2.723,
+     -2.555,
+     4.9
+    ],
+    "jack_rot_deg": [
+     -1.51,
+     0.544,
+     2.129
+    ],
+    "grasp_shift_mm": [
+     0.752,
+     0.135,
+     -0.07
+    ],
+    "grasp_rot_deg": [
+     -1.836,
+     0.187,
+     0.937
+    ],
+    "steps": 14,
+    "first_action": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "start_tip_mm": [
+     -0.10155081779486541,
+     -0.0010383379541829482,
+     -6.0159481667591
+    ],
+    "tip_before_hold_mm": [
+     0.20963334317254667,
+     -0.005522781941024943,
+     -0.12053898664327045
+    ],
+    "tip_after_hold_mm": [
+     0.20952817543537505,
+     -0.00525294338951654,
+     -0.11422123108856264
+    ],
+    "penetration_mm": 0.15927079783339373,
+    "aborted": true,
+    "abort_reason": "penetration_0.147_mm",
+    "depth_ok": false,
+    "centre_ok": true,
+    "held_ok": false,
+    "safe_ok": false,
+    "success": false,
+    "reason": "penetration_0.147_mm"
+   }
+  ],
+  "successes": 0,
+  "n": 1
+ },
+ "policy": {
+  "controller": "insert_oracle_v12_round_0_oracle",
+  "checkpoint": "simulation/isaac/output/rl/insert_oracle_v12/model_round_0.pt",
+  "note": "Learned policy with the true tip. Not a perception-in-the-loop score.",
+  "rows": [
+   {
+    "id": 0,
+    "controller": "insert_oracle_v12_round_0_oracle",
+    "jack_shift_mm": [
+     -2.723,
+     -2.555,
+     4.9
+    ],
+    "jack_rot_deg": [
+     -1.51,
+     0.544,
+     2.129
+    ],
+    "grasp_shift_mm": [
+     0.752,
+     0.135,
+     -0.07
+    ],
+    "grasp_rot_deg": [
+     -1.836,
+     0.187,
+     0.937
+    ],
+    "steps": 9,
+    "first_action": [
+     0.09382371604442596,
+     0.007449109107255936,
+     0.17777840793132782
+    ],
+    "start_tip_mm": [
+     -0.10155081779486541,
+     -0.0010383379541829482,
+     -6.0159481667591
+    ],
+    "tip_before_hold_mm": [
+     -0.0061928413446765695,
+     0.014447548674398347,
+     -0.08235003678830344
+    ],
+    "tip_after_hold_mm": [
+     -0.03970438687149469,
+     0.013570959040212771,
+     -0.017641697626025188
+    ],
+    "penetration_mm": 0.18134090233478758,
+    "aborted": true,
+    "abort_reason": "penetration_0.117_mm",
+    "depth_ok": false,
+    "centre_ok": true,
+    "held_ok": false,
+    "safe_ok": false,
+    "success": false,
+    "reason": "penetration_0.117_mm"
+   }
+  ],
+  "successes": 0,
+  "n": 1
+ },
+ "gpu_this_process_mib": 1752
+}

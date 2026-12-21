@@ -1,0 +1,35 @@
+{
+ "label": "DEFINITION: Phase 7 set-1 evaluation, written before any scored run",
+ "trials": "robot/reports/data/phase7_set1_config.json",
+ "success": "ADR 0005",
+ "penetration_budget_mm": 0.1,
+ "penetration_check": "Overlap is measured in each fixture cube frame, because set 1 rotates the fixture. The 0.1 mm budget is unchanged.",
+ "controllers": {
+  "phase5_n1_perception": {
+   "runner": "simulation/isaac/check_phase7_n1.py",
+   "aiming": "M1 port and same-image P1b, same approach and N1 search as Phase 5",
+   "report": "robot/reports/data/phase7_n1_perception.json"
+  },
+  "insert_oracle_v12_round_0_perception": {
+   "runner": "simulation/isaac/eval_phase7_policy_perception.py",
+   "checkpoint": "simulation/isaac/output/rl/insert_oracle_v12/model_round_0.pt",
+   "aiming": "Perceived approach to align depth -6 mm, then the policy. Observation is the perceived tip.",
+   "max_policy_steps": 80,
+   "step_hold_s": 0.1,
+   "report": "robot/reports/data/phase7_policy_perception.json"
+  },
+  "oracle_teacher_v8": {
+   "runner": "simulation/isaac/eval_phase7_oracle.py",
+   "aiming": "True port and true tip. Scripted teacher v8.",
+   "report": "robot/reports/data/phase7_oracle.json"
+  },
+  "insert_oracle_v12_round_0_oracle": {
+   "runner": "simulation/isaac/eval_phase7_oracle.py",
+   "checkpoint": "simulation/isaac/output/rl/insert_oracle_v12/model_round_0.pt",
+   "aiming": "True port and true tip.",
+   "report": "robot/reports/data/phase7_oracle.json"
+  }
+ },
+ "fk_note": "Joint-command IK still uses the nominal tool0 tip offset. The same-image correction is the Phase 5 path that can absorb a measured tip offset. True plug_tip scores.",
+ "note": "Do not edit the frozen trial list after a scored run starts. Oracle scores stay in a separate table from perception-in-the-loop scores."
+}

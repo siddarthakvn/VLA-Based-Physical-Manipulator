@@ -1,0 +1,34 @@
+# Pre-Registered Contract: Round 3 Oracle (`round3_controller`)
+
+- **Label:** DEFINITION (written BEFORE any scored Round 3 trial runs)
+- **Controller:** `results_from_antigravity/round3_controller.py` (`plan_keyhole_r3`), frozen before scoring:
+  - Unrestricted 2-D `(lat_mid, yaw_req)` sweep at cavity midpoint `s_mid = 7.25 mm` + fine 3-D `(up_mid, lat_mid, yaw_req)` polish, with exact achieved-yaw sign correction (`_rodrigues([1,0,0], +yw)` shifts `rpy[2]` by `-yw`).
+  - Single smooth constant-orientation keyhole line from `s = -6.0 mm` to `s = 14.5 mm` (zero mid-entry yaw snaps).
+  - Jointly optimizes full-line exact 3-D cube overlap (barrier above `0.084 mm`), sharp body-lip clearance (`s = 0.0 mm`), sharp latch-front clearance (`s = 2.0 mm`), and minimal `|roll|`.
+  - Analytical URDF gravity-torque feed-forward (`urdf_gravity.py`) calibrated once at nominal free-space `s = -6.0 mm`.
+  - Smooth 120 Hz joint ramp + hold: `ramp(0.20 s) + hold(0.20 s)` in the sharp entry zone `s_cmd in [-0.5, 2.5] mm`, `ramp(0.15 s) + hold(0.15 s)` elsewhere.
+  - Unmodified `workspace/simulation/isaac/safety_supervisor.py` on every command.
+  - Zero trial-specific logic or hardcoding.
+- **Aiming mode:** ORACLE (true Isaac Sim `port_prim` and `tip_in_tool` poses used for planning). Strictly separated from perception-in-the-loop tables.
+- **Scoring:** ADR 0005 unchanged, scored on true Isaac Sim poses:
+  - `depth >= 14.0 mm`
+  - `|up| <= 0.5 mm`, `|lateral| <= 0.5 mm`
+  - held `1.0 s` without dropping out
+  - `safety_supervisor` never aborted
+  - `penetration <= 0.1 mm` at every step and post-hold
+- **Frozen trial list:** `results_from_antigravity/round3_oracle_config.json` (65 trials, copied verbatim from `recorded/configs/phase7_set1_config.json`, SHA-256 `9078996027920f0cfe8b8c867abe0a7c9f1a7d3aa4fd898ba5b76610d0c9c2e1`):
+  - `zero`: 1 trial (`id 0`)
+  - `translation_only`: 16 trials (`id 1..16`, `source_set1_id 0..15`)
+  - `rotation_only`: 16 trials (`id 17..32`, `source_set1_id 0..15`)
+  - `grasp_only`: 16 trials (`id 33..48`, `source_set1_id 0..15`)
+  - `full_set1`: 16 trials (`id 49..64`, `source_set1_id 0..15`)
+- **Offline pre-run expectations (before launching Isaac Sim):**
+  - `zero`: `ov <= 0.1`: `1 / 1`
+  - `translation_only`: `ov <= 0.1`: `15 / 16` (`fclr >= 0`: `13 / 16`)
+  - `rotation_only`: `ov <= 0.1`: `1 / 16` (`fclr >= 0`: `1 / 16`)
+  - `grasp_only`: `ov <= 0.1`: `6 / 16` (`fclr >= 0`: `5 / 16`)
+  - `full_set1`: `ov <= 0.1`: `1 / 16` (`id 5`, `max_ov = 0.0697 mm`, `fclr = +0.0270 mm`, `lclr = +0.0231 mm`); `14 / 16` remain statically infeasible per Round 2's verified proof.
+- **No-cheating commitment:** No pose edited, no trial dropped, no `joint_6`, no ADR 0005 relaxation, no rescoring, no Round 1 / Round 2 / historical files modified.
+- **Outputs:**
+  - `results_from_antigravity/round3_oracle_results.json`
+  - `results_from_antigravity/round3_oracle_traces/trial_XX.json`

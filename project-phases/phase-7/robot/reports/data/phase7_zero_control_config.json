@@ -1,0 +1,44 @@
+{
+  "label": "DEFINITION: Phase 7 oracle zero-randomization control, written before the run",
+  "purpose": "Isolate the Phase 7 oracle runner from set-1 randomization, and measure whether jack and grasp poses survive reset and physics. This is not a Phase 7 set-1 score and not a robustness claim.",
+  "does_not_resume": "Cancelled N1 trials 8-15 stay cancelled. Frozen set-1 list is not edited.",
+  "runner": "simulation/isaac/eval_phase7_oracle_zero_control.py",
+  "pose_runner": "simulation/isaac/check_phase7_pose_after_reset.py",
+  "teacher": "check_insert_teacher_v8.teacher_action",
+  "teacher_config": "robot/reports/data/insert_oracle_v8_teacher_config.json",
+  "success": "ADR 0005",
+  "penetration_budget_mm": 0.1,
+  "penetration_check": "cube-frame overlap, same as the Phase 7 oracle runner",
+  "max_steps": 80,
+  "step_hold_s": 0.1,
+  "physics_steps_after_reset": 6,
+  "zero_trial": {
+    "id": 0,
+    "jack_shift_mm": [0.0, 0.0, 0.0],
+    "jack_rot_deg": [0.0, 0.0, 0.0],
+    "grasp_shift_mm": [0.0, 0.0, 0.0],
+    "grasp_rot_deg": [0.0, 0.0, 0.0]
+  },
+  "pose_trials": [
+    "zero trial",
+    "frozen set-1 trial 0 from robot/reports/data/phase7_set1_config.json"
+  ],
+  "pose_pass": {
+    "label": "ASSUMPTION bounds for this control, written before the run. Not an ADR 0005 change.",
+    "port_origin_mm": 0.2,
+    "port_axis_deg": 0.2,
+    "grasp_tip_mm": 0.2,
+    "grasp_rot_deg": 0.2
+  },
+  "reports": {
+    "pose": "robot/reports/data/phase7_pose_after_reset.json",
+    "oracle": "robot/reports/data/phase7_oracle_zero_control.json"
+  },
+  "do_not_overwrite": [
+    "robot/reports/data/phase7_set1_config.json",
+    "robot/reports/data/phase7_oracle.json",
+    "robot/reports/data/phase7_n1_perception.json",
+    "robot/reports/data/phase7_policy_perception.json",
+    "robot/reports/data/insert_teacher_v8.json"
+  ]
+}

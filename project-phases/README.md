@@ -10,3 +10,4 @@ Each phase is published here when it is complete.
 | [Phase 4](phase-4/README.md) | Camera calibration, socket and held-plug localization | Complete (2026-12-18) |
 | [Phase 5](phase-5/README.md) | Conventional IK and baseline insertion | Complete (2026-12-19) |
 | [Phase 6](phase-6/README.md) | Isaac Lab learned insertion | Complete (2026-12-19) |
+| [Phase 7](phase-7/README.md) | Domain randomization and measured insertion outcomes | Complete (2026-12-21) |

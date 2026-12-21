@@ -1,0 +1,40 @@
+{
+ "label": "MEASUREMENT: Phase 7 pose smoke, trial 0, no insertion",
+ "trial": {
+  "id": 0,
+  "jack_shift_mm": [
+   -2.723,
+   -2.555,
+   4.9
+  ],
+  "jack_rot_deg": [
+   -1.51,
+   0.544,
+   2.129
+  ],
+  "grasp_shift_mm": [
+   0.752,
+   0.135,
+   -0.07
+  ],
+  "grasp_rot_deg": [
+   -1.836,
+   0.187,
+   0.937
+  ]
+ },
+ "port_shift_mm": [
+  -2.7229999999999754,
+  -2.555,
+  4.900000000000001
+ ],
+ "tip_shift_mm": [
+  0.06719859646603377,
+  0.13529052564583038,
+  0.7522033118136928
+ ],
+ "port_axis_dot": 0.9992646765476906,
+ "port_moved": true,
+ "tip_moved": true,
+ "port_rotated": true
+}

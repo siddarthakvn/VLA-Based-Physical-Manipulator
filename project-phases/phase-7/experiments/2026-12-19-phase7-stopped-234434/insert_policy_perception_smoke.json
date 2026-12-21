@@ -1,0 +1,96 @@
+{
+ "label": "MEASUREMENT (simulation): learned policy, perception in the loop, ADR 0005",
+ "smoke": true,
+ "complete": true,
+ "config": "robot/reports/data/insert_policy_perception_config.json",
+ "checkpoint": "simulation/isaac/output/rl/insert_oracle_v12/model_round_0.pt",
+ "trials": [
+  {
+   "id": 0,
+   "shift_mm": [
+    -1.731,
+    2.528,
+    -4.835
+   ],
+   "steps": 80,
+   "first_action": [
+    0.06190352141857147,
+    0.025234784930944443,
+    0.18041090667247772
+   ],
+   "start_tip_mm": [
+    -0.12890678262506006,
+    0.22057419497539724,
+    -5.741479330988564
+   ],
+   "start_perceived_mm": [
+    -0.06970773146054834,
+    -0.018451078084909096,
+    -5.996559629870988
+   ],
+   "aim_source": "same_image",
+   "corr_mm": [
+    0.05168426954554589,
+    -0.013228242878648353,
+    0.36842133490579343
+   ],
+   "tip_before_hold_mm": [
+    -0.32492036928026546,
+    0.07103770380384022,
+    -1.34409948723474
+   ],
+   "tip_after_hold_mm": [
+    -0.32573513217053207,
+    0.07113219156660178,
+    -1.3464425009474534
+   ],
+   "penetration_mm": 0.0005765620576525521,
+   "aborted": false,
+   "abort_reason": null,
+   "look_pre": {
+    "m1_valid": true,
+    "p1b_valid": true,
+    "m1_quality": 0.09608670324087143,
+    "p1b_quality": 0.08360106056390712,
+    "port_pos_err_mm": [
+     -0.15127739181541877,
+     0.0877441453204491,
+     0.47566963735257145
+    ],
+    "tip_in_port_est_mm": [
+     4.61788109930223,
+     -3.441915225076825,
+     -27.278133080033086
+    ]
+   },
+   "look_align": {
+    "m1_valid": true,
+    "p1b_valid": true,
+    "m1_quality": 0.17926689982414246,
+    "p1b_quality": 0.21327206149485442,
+    "port_pos_err_mm": [
+     -0.15362474307661925,
+     0.1499304330472872,
+     0.6227616659182367
+    ],
+    "tip_in_port_est_mm": [
+     -0.23023462010616363,
+     -0.044187433092583286,
+     -5.710796644842891
+    ]
+   },
+   "reason": "step_budget",
+   "depth_ok": false,
+   "centre_ok": true,
+   "held_ok": false,
+   "safe_ok": true,
+   "success": false
+  }
+ ],
+ "n": 1,
+ "successes": 0,
+ "success_fraction": 0.0,
+ "baseline": "Phase 5 perception-in-the-loop N1 1/8",
+ "note": "True poses score only. The policy observation is the perceived tip.",
+ "gpu_this_process_mib": 1885
+}

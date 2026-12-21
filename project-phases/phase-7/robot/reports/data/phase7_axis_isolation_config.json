@@ -1,0 +1,822 @@
+{
+ "label": "DEFINITION: Phase 7 single-axis translation diagnostic, written before the run",
+ "purpose": "Isolate frozen set-1 jack translation components one world axis at a time. The other two components stay zero.",
+ "seed": null,
+ "seed_note": "No new random draw. Components copied from the four frozen translation-only vectors.",
+ "source_config": "robot/reports/data/phase7_translation_only_config.json",
+ "frame_note": "jack_shift_mm is the world-frame fixture shift already used by fixture_transform. World Y is lateral. World Z is vertical. World X is along the insertion line.",
+ "axes": [
+  "X",
+  "Y",
+  "Z"
+ ],
+ "magnitudes": [
+  0.5,
+  1.0
+ ],
+ "magnitude_note": "0.50 and 1.00 of each frozen component, selected from the previously tested scale range. Untested magnitudes are not interpolated.",
+ "runner": "simulation/isaac/eval_phase7_jamming_diagnostic.py",
+ "teacher": "check_insert_teacher_v8.teacher_action",
+ "teacher_config": "robot/reports/data/insert_oracle_v8_teacher_config.json",
+ "success": "ADR 0005",
+ "penetration_budget_mm": 0.1,
+ "penetration_check": "cube-frame overlap, same as the Phase 7 oracle runner",
+ "max_steps": 80,
+ "step_hold_s": 0.1,
+ "physics_steps_after_reset": 6,
+ "contact_recording": "PhysxContactReportAPI and get_contact_report. Geometric overlap is logged separately and is not treated as a force.",
+ "disabled": [
+  "jack rotation",
+  "grasp shift",
+  "grasp rotation",
+  "combined XYZ scaling"
+ ],
+ "n_trials": 25,
+ "trials": [
+  {
+   "id": 0,
+   "source_id": null,
+   "axis": "none",
+   "magnitude": 0.0,
+   "jack_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "jack_shift_source_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 1,
+   "source_id": 0,
+   "axis": "X",
+   "magnitude": 0.5,
+   "jack_shift_mm": [
+    -1.3615,
+    0.0,
+    0.0
+   ],
+   "jack_shift_source_mm": [
+    -2.723,
+    -2.555,
+    4.9
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 2,
+   "source_id": 0,
+   "axis": "X",
+   "magnitude": 1.0,
+   "jack_shift_mm": [
+    -2.723,
+    0.0,
+    0.0
+   ],
+   "jack_shift_source_mm": [
+    -2.723,
+    -2.555,
+    4.9
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 3,
+   "source_id": 0,
+   "axis": "Y",
+   "magnitude": 0.5,
+   "jack_shift_mm": [
+    0.0,
+    -1.2775,
+    0.0
+   ],
+   "jack_shift_source_mm": [
+    -2.723,
+    -2.555,
+    4.9
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 4,
+   "source_id": 0,
+   "axis": "Y",
+   "magnitude": 1.0,
+   "jack_shift_mm": [
+    0.0,
+    -2.555,
+    0.0
+   ],
+   "jack_shift_source_mm": [
+    -2.723,
+    -2.555,
+    4.9
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 5,
+   "source_id": 0,
+   "axis": "Z",
+   "magnitude": 0.5,
+   "jack_shift_mm": [
+    0.0,
+    0.0,
+    2.45
+   ],
+   "jack_shift_source_mm": [
+    -2.723,
+    -2.555,
+    4.9
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 6,
+   "source_id": 0,
+   "axis": "Z",
+   "magnitude": 1.0,
+   "jack_shift_mm": [
+    0.0,
+    0.0,
+    4.9
+   ],
+   "jack_shift_source_mm": [
+    -2.723,
+    -2.555,
+    4.9
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 7,
+   "source_id": 1,
+   "axis": "X",
+   "magnitude": 0.5,
+   "jack_shift_mm": [
+    -0.1715,
+    0.0,
+    0.0
+   ],
+   "jack_shift_source_mm": [
+    -0.343,
+    3.314,
+    1.17
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 8,
+   "source_id": 1,
+   "axis": "X",
+   "magnitude": 1.0,
+   "jack_shift_mm": [
+    -0.343,
+    0.0,
+    0.0
+   ],
+   "jack_shift_source_mm": [
+    -0.343,
+    3.314,
+    1.17
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 9,
+   "source_id": 1,
+   "axis": "Y",
+   "magnitude": 0.5,
+   "jack_shift_mm": [
+    0.0,
+    1.657,
+    0.0
+   ],
+   "jack_shift_source_mm": [
+    -0.343,
+    3.314,
+    1.17
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 10,
+   "source_id": 1,
+   "axis": "Y",
+   "magnitude": 1.0,
+   "jack_shift_mm": [
+    0.0,
+    3.314,
+    0.0
+   ],
+   "jack_shift_source_mm": [
+    -0.343,
+    3.314,
+    1.17
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 11,
+   "source_id": 1,
+   "axis": "Z",
+   "magnitude": 0.5,
+   "jack_shift_mm": [
+    0.0,
+    0.0,
+    0.585
+   ],
+   "jack_shift_source_mm": [
+    -0.343,
+    3.314,
+    1.17
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 12,
+   "source_id": 1,
+   "axis": "Z",
+   "magnitude": 1.0,
+   "jack_shift_mm": [
+    0.0,
+    0.0,
+    1.17
+   ],
+   "jack_shift_source_mm": [
+    -0.343,
+    3.314,
+    1.17
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 13,
+   "source_id": 2,
+   "axis": "X",
+   "magnitude": 0.5,
+   "jack_shift_mm": [
+    -1.0175,
+    0.0,
+    0.0
+   ],
+   "jack_shift_source_mm": [
+    -2.035,
+    -5.984,
+    -2.334
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 14,
+   "source_id": 2,
+   "axis": "X",
+   "magnitude": 1.0,
+   "jack_shift_mm": [
+    -2.035,
+    0.0,
+    0.0
+   ],
+   "jack_shift_source_mm": [
+    -2.035,
+    -5.984,
+    -2.334
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 15,
+   "source_id": 2,
+   "axis": "Y",
+   "magnitude": 0.5,
+   "jack_shift_mm": [
+    0.0,
+    -2.992,
+    0.0
+   ],
+   "jack_shift_source_mm": [
+    -2.035,
+    -5.984,
+    -2.334
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 16,
+   "source_id": 2,
+   "axis": "Y",
+   "magnitude": 1.0,
+   "jack_shift_mm": [
+    0.0,
+    -5.984,
+    0.0
+   ],
+   "jack_shift_source_mm": [
+    -2.035,
+    -5.984,
+    -2.334
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 17,
+   "source_id": 2,
+   "axis": "Z",
+   "magnitude": 0.5,
+   "jack_shift_mm": [
+    0.0,
+    0.0,
+    -1.167
+   ],
+   "jack_shift_source_mm": [
+    -2.035,
+    -5.984,
+    -2.334
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 18,
+   "source_id": 2,
+   "axis": "Z",
+   "magnitude": 1.0,
+   "jack_shift_mm": [
+    0.0,
+    0.0,
+    -2.334
+   ],
+   "jack_shift_source_mm": [
+    -2.035,
+    -5.984,
+    -2.334
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 19,
+   "source_id": 3,
+   "axis": "X",
+   "magnitude": 0.5,
+   "jack_shift_mm": [
+    -0.1695,
+    0.0,
+    0.0
+   ],
+   "jack_shift_source_mm": [
+    -0.339,
+    -2.731,
+    3.391
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 20,
+   "source_id": 3,
+   "axis": "X",
+   "magnitude": 1.0,
+   "jack_shift_mm": [
+    -0.339,
+    0.0,
+    0.0
+   ],
+   "jack_shift_source_mm": [
+    -0.339,
+    -2.731,
+    3.391
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 21,
+   "source_id": 3,
+   "axis": "Y",
+   "magnitude": 0.5,
+   "jack_shift_mm": [
+    0.0,
+    -1.3655,
+    0.0
+   ],
+   "jack_shift_source_mm": [
+    -0.339,
+    -2.731,
+    3.391
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 22,
+   "source_id": 3,
+   "axis": "Y",
+   "magnitude": 1.0,
+   "jack_shift_mm": [
+    0.0,
+    -2.731,
+    0.0
+   ],
+   "jack_shift_source_mm": [
+    -0.339,
+    -2.731,
+    3.391
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 23,
+   "source_id": 3,
+   "axis": "Z",
+   "magnitude": 0.5,
+   "jack_shift_mm": [
+    0.0,
+    0.0,
+    1.6955
+   ],
+   "jack_shift_source_mm": [
+    -0.339,
+    -2.731,
+    3.391
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 24,
+   "source_id": 3,
+   "axis": "Z",
+   "magnitude": 1.0,
+   "jack_shift_mm": [
+    0.0,
+    0.0,
+    3.391
+   ],
+   "jack_shift_source_mm": [
+    -0.339,
+    -2.731,
+    3.391
+   ],
+   "jack_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "grasp_rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "report": "robot/reports/data/phase7_axis_isolation.json",
+ "trace_dir": "experiments/2026-12-20-phase7-axis-isolation/traces",
+ "do_not_overwrite": [
+  "robot/reports/data/phase7_set1_config.json",
+  "robot/reports/data/phase7_translation_only.json",
+  "robot/reports/data/phase7_translation_sweep.json",
+  "robot/reports/data/phase7_contact_jamming.json",
+  "robot/reports/data/insert_teacher_v8.json"
+ ],
+ "note": "Not a Phase 7 set-1 score. Not a robustness claim. Rotation-only is not started."
+}

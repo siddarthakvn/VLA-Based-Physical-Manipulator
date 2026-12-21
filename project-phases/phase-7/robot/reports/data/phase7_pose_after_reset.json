@@ -1,0 +1,119 @@
+{
+ "label": "MEASUREMENT: Phase 7 pose after apply, world.reset, and physics. No insertion score.",
+ "config": "robot/reports/data/phase7_zero_control_config.json",
+ "bounds": {
+  "label": "ASSUMPTION bounds for this control, written before the run. Not an ADR 0005 change.",
+  "port_origin_mm": 0.2,
+  "port_axis_deg": 0.2,
+  "grasp_tip_mm": 0.2,
+  "grasp_rot_deg": 0.2
+ },
+ "physics_steps_after_reset": 6,
+ "rows": [
+  {
+   "name": "zero",
+   "trial": {
+    "id": 0,
+    "jack_shift_mm": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "jack_rot_deg": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "grasp_shift_mm": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "grasp_rot_deg": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "port_origin_err_mm": 0.0,
+   "port_axis_err_deg": 0.0,
+   "grasp_tip_err_mm": 6.208759259556274e-14,
+   "grasp_rot_err_deg": 0.0,
+   "plug_port_tilt_deg": 1.3751811548385529,
+   "port_origin_mm": [
+    -310.0,
+    -5.073553000000001,
+    100.0
+   ],
+   "tip_in_tool_mm": [
+    1.2128929971488844e-05,
+    -5.084083327944189e-08,
+    18.480001532383326
+   ],
+   "before_physics_port_origin_mm": [
+    -310.0,
+    -5.073553000000001,
+    100.0
+   ],
+   "before_physics_tip_in_tool_mm": [
+    1.212892999924442e-05,
+    -5.084083154471841e-08,
+    18.480001532383273
+   ],
+   "pass": true
+  },
+  {
+   "name": "set1_trial_0",
+   "trial": {
+    "id": 0,
+    "jack_shift_mm": [
+     -2.723,
+     -2.555,
+     4.9
+    ],
+    "jack_rot_deg": [
+     -1.51,
+     0.544,
+     2.129
+    ],
+    "grasp_shift_mm": [
+     0.752,
+     0.135,
+     -0.07
+    ],
+    "grasp_rot_deg": [
+     -1.836,
+     0.187,
+     0.937
+    ]
+   },
+   "port_origin_err_mm": 0.0,
+   "port_axis_err_deg": 0.0,
+   "grasp_tip_err_mm": 2.5345314746144737e-07,
+   "grasp_rot_err_deg": 0.0,
+   "plug_port_tilt_deg": 4.099867791650294,
+   "port_origin_mm": [
+    -312.72299999999996,
+    -7.628553000000001,
+    104.9
+   ],
+   "tip_in_tool_mm": [
+    0.752012119224349,
+    0.13499994919043395,
+    18.410001428177004
+   ],
+   "before_physics_port_origin_mm": [
+    -312.72299999999996,
+    -7.628553000000001,
+    104.9
+   ],
+   "before_physics_tip_in_tool_mm": [
+    0.7520121192242935,
+    0.13499994919043395,
+    18.410001428177058
+   ],
+   "pass": true
+  }
+ ],
+ "all_pass": true
+}

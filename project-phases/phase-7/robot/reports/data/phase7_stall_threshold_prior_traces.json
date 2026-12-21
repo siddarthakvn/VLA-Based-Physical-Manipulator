@@ -1,0 +1,791 @@
+{
+ "label": "COMPUTED: stall rule applied to existing Phase 7 axis and sweep traces, before the stop-on-stall run",
+ "rule": {
+  "insertion_action_depth_gt": 0.5,
+  "commanded_depth_progress_mm_gte": 0.5,
+  "actual_depth_progress_mm_lt": 0.2,
+  "actual_displacement_mm_lt": 0.2,
+  "persistence_steps": 3
+ },
+ "n": 45,
+ "success_false_fires": 0,
+ "failure_misses": 0,
+ "max_success_streak": 2,
+ "min_failure_streak": 6,
+ "rows": [
+  {
+   "source": "axis",
+   "id": 0,
+   "success": true,
+   "jack_shift_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_stall_streak": 0,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "axis",
+   "id": 1,
+   "success": false,
+   "jack_shift_mm": [
+    -1.3615,
+    0.0,
+    0.0
+   ],
+   "max_stall_streak": 7,
+   "would_fire": true,
+   "fire": {
+    "step": 11,
+    "depth_mm": 2.0080847263864166,
+    "tilt_deg": 0.16379910196366854,
+    "penetration_mm": 0.007881059633222871,
+    "actual_depth_progress_mm": 0.00291007894182016,
+    "actual_displacement_mm": 0.005526319743660082,
+    "commanded_depth_progress_mm": 1.0
+   },
+   "prior_reason": "penetration_0.147_mm"
+  },
+  {
+   "source": "axis",
+   "id": 2,
+   "success": true,
+   "jack_shift_mm": [
+    -2.723,
+    0.0,
+    0.0
+   ],
+   "max_stall_streak": 0,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "axis",
+   "id": 3,
+   "success": false,
+   "jack_shift_mm": [
+    0.0,
+    -1.2775,
+    0.0
+   ],
+   "max_stall_streak": 6,
+   "would_fire": true,
+   "fire": {
+    "step": 12,
+    "depth_mm": 1.991155609494255,
+    "tilt_deg": 0.14328980933537946,
+    "penetration_mm": 0.036527175266813386,
+    "actual_depth_progress_mm": -0.008199260543406695,
+    "actual_displacement_mm": 0.008966076044835878,
+    "commanded_depth_progress_mm": 1.0
+   },
+   "prior_reason": "penetration_0.113_mm"
+  },
+  {
+   "source": "axis",
+   "id": 4,
+   "success": false,
+   "jack_shift_mm": [
+    0.0,
+    -2.555,
+    0.0
+   ],
+   "max_stall_streak": 24,
+   "would_fire": true,
+   "fire": {
+    "step": 9,
+    "depth_mm": -0.0070172560990289234,
+    "tilt_deg": 0.1257957976866749,
+    "penetration_mm": 0.007632642966202379,
+    "actual_depth_progress_mm": -0.002825113358417841,
+    "actual_displacement_mm": 0.012091116400277256,
+    "commanded_depth_progress_mm": 1.0
+   },
+   "prior_reason": "success_definition"
+  },
+  {
+   "source": "axis",
+   "id": 5,
+   "success": true,
+   "jack_shift_mm": [
+    0.0,
+    0.0,
+    2.45
+   ],
+   "max_stall_streak": 0,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "axis",
+   "id": 6,
+   "success": true,
+   "jack_shift_mm": [
+    0.0,
+    0.0,
+    4.9
+   ],
+   "max_stall_streak": 0,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "axis",
+   "id": 7,
+   "success": true,
+   "jack_shift_mm": [
+    -0.1715,
+    0.0,
+    0.0
+   ],
+   "max_stall_streak": 0,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "axis",
+   "id": 8,
+   "success": true,
+   "jack_shift_mm": [
+    -0.343,
+    0.0,
+    0.0
+   ],
+   "max_stall_streak": 0,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "axis",
+   "id": 9,
+   "success": true,
+   "jack_shift_mm": [
+    0.0,
+    1.657,
+    0.0
+   ],
+   "max_stall_streak": 1,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "axis",
+   "id": 10,
+   "success": false,
+   "jack_shift_mm": [
+    0.0,
+    3.314,
+    0.0
+   ],
+   "max_stall_streak": 7,
+   "would_fire": true,
+   "fire": {
+    "step": 9,
+    "depth_mm": 0.018830162590910415,
+    "tilt_deg": 0.18404152660214917,
+    "penetration_mm": 0.04028510771111428,
+    "actual_depth_progress_mm": 0.005879067266512106,
+    "actual_displacement_mm": 0.012774232858402196,
+    "commanded_depth_progress_mm": 1.0
+   },
+   "prior_reason": "penetration_0.118_mm"
+  },
+  {
+   "source": "axis",
+   "id": 11,
+   "success": true,
+   "jack_shift_mm": [
+    0.0,
+    0.0,
+    0.585
+   ],
+   "max_stall_streak": 0,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "axis",
+   "id": 12,
+   "success": true,
+   "jack_shift_mm": [
+    0.0,
+    0.0,
+    1.17
+   ],
+   "max_stall_streak": 0,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "axis",
+   "id": 13,
+   "success": true,
+   "jack_shift_mm": [
+    -1.0175,
+    0.0,
+    0.0
+   ],
+   "max_stall_streak": 0,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "axis",
+   "id": 14,
+   "success": true,
+   "jack_shift_mm": [
+    -2.035,
+    0.0,
+    0.0
+   ],
+   "max_stall_streak": 0,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "axis",
+   "id": 15,
+   "success": false,
+   "jack_shift_mm": [
+    0.0,
+    -2.992,
+    0.0
+   ],
+   "max_stall_streak": 23,
+   "would_fire": true,
+   "fire": {
+    "step": 9,
+    "depth_mm": -0.006095176830978044,
+    "tilt_deg": 0.12830176651663477,
+    "penetration_mm": 0.00886862712647932,
+    "actual_depth_progress_mm": -0.0025278573179687847,
+    "actual_displacement_mm": 0.011264257071171978,
+    "commanded_depth_progress_mm": 1.0
+   },
+   "prior_reason": "penetration_1.117_mm"
+  },
+  {
+   "source": "axis",
+   "id": 16,
+   "success": false,
+   "jack_shift_mm": [
+    0.0,
+    -5.984,
+    0.0
+   ],
+   "max_stall_streak": 32,
+   "would_fire": true,
+   "fire": {
+    "step": 9,
+    "depth_mm": -0.011155908291982097,
+    "tilt_deg": 0.12021731553867958,
+    "penetration_mm": 0.0012778810422580855,
+    "actual_depth_progress_mm": -0.003747213277893735,
+    "actual_displacement_mm": 0.00933637452781905,
+    "commanded_depth_progress_mm": 1.0
+   },
+   "prior_reason": "success_definition"
+  },
+  {
+   "source": "axis",
+   "id": 17,
+   "success": true,
+   "jack_shift_mm": [
+    0.0,
+    0.0,
+    -1.167
+   ],
+   "max_stall_streak": 0,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "axis",
+   "id": 18,
+   "success": true,
+   "jack_shift_mm": [
+    0.0,
+    0.0,
+    -2.334
+   ],
+   "max_stall_streak": 0,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "axis",
+   "id": 19,
+   "success": true,
+   "jack_shift_mm": [
+    -0.1695,
+    0.0,
+    0.0
+   ],
+   "max_stall_streak": 0,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "axis",
+   "id": 20,
+   "success": true,
+   "jack_shift_mm": [
+    -0.339,
+    0.0,
+    0.0
+   ],
+   "max_stall_streak": 0,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "axis",
+   "id": 21,
+   "success": false,
+   "jack_shift_mm": [
+    0.0,
+    -1.3655,
+    0.0
+   ],
+   "max_stall_streak": 6,
+   "would_fire": true,
+   "fire": {
+    "step": 12,
+    "depth_mm": 1.9920266362277728,
+    "tilt_deg": 0.1346507624520231,
+    "penetration_mm": 0.043905312616188394,
+    "actual_depth_progress_mm": -0.0077764064720931,
+    "actual_displacement_mm": 0.008044539240262731,
+    "commanded_depth_progress_mm": 1.0
+   },
+   "prior_reason": "penetration_0.125_mm"
+  },
+  {
+   "source": "axis",
+   "id": 22,
+   "success": false,
+   "jack_shift_mm": [
+    0.0,
+    -2.731,
+    0.0
+   ],
+   "max_stall_streak": 24,
+   "would_fire": true,
+   "fire": {
+    "step": 9,
+    "depth_mm": -0.006362389454117601,
+    "tilt_deg": 0.1268983874284774,
+    "penetration_mm": 0.008428229369451937,
+    "actual_depth_progress_mm": -0.0026168557080152866,
+    "actual_displacement_mm": 0.011932139763935737,
+    "commanded_depth_progress_mm": 1.0
+   },
+   "prior_reason": "success_definition"
+  },
+  {
+   "source": "axis",
+   "id": 23,
+   "success": true,
+   "jack_shift_mm": [
+    0.0,
+    0.0,
+    1.6955
+   ],
+   "max_stall_streak": 0,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "axis",
+   "id": 24,
+   "success": true,
+   "jack_shift_mm": [
+    0.0,
+    0.0,
+    3.391
+   ],
+   "max_stall_streak": 0,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "sweep",
+   "id": 0,
+   "success": true,
+   "jack_shift_mm": [
+    -0.0,
+    -0.0,
+    0.0
+   ],
+   "max_stall_streak": 0,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "sweep",
+   "id": 1,
+   "success": true,
+   "jack_shift_mm": [
+    -0.68075,
+    -0.63875,
+    1.225
+   ],
+   "max_stall_streak": 0,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "sweep",
+   "id": 2,
+   "success": true,
+   "jack_shift_mm": [
+    -1.3615,
+    -1.2775,
+    2.45
+   ],
+   "max_stall_streak": 2,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "sweep",
+   "id": 3,
+   "success": false,
+   "jack_shift_mm": [
+    -2.04225,
+    -1.91625,
+    3.675
+   ],
+   "max_stall_streak": 8,
+   "would_fire": true,
+   "fire": {
+    "step": 11,
+    "depth_mm": -0.006708672393718196,
+    "tilt_deg": 0.07983393027340532,
+    "penetration_mm": 0.00264048467020273,
+    "actual_depth_progress_mm": -0.0019759659124485296,
+    "actual_displacement_mm": 0.004745721062387184,
+    "commanded_depth_progress_mm": 1.0
+   },
+   "prior_reason": "penetration_0.120_mm"
+  },
+  {
+   "source": "sweep",
+   "id": 4,
+   "success": false,
+   "jack_shift_mm": [
+    -2.723,
+    -2.555,
+    4.9
+   ],
+   "max_stall_streak": 8,
+   "would_fire": true,
+   "fire": {
+    "step": 11,
+    "depth_mm": -0.008989948675486303,
+    "tilt_deg": 0.10131415633754444,
+    "penetration_mm": 0.002675838323248875,
+    "actual_depth_progress_mm": -0.0026964703384035893,
+    "actual_displacement_mm": 0.005243935574006094,
+    "commanded_depth_progress_mm": 1.0
+   },
+   "prior_reason": "penetration_0.113_mm"
+  },
+  {
+   "source": "sweep",
+   "id": 5,
+   "success": true,
+   "jack_shift_mm": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "max_stall_streak": 0,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "sweep",
+   "id": 6,
+   "success": true,
+   "jack_shift_mm": [
+    -0.08575,
+    0.8285,
+    0.2925
+   ],
+   "max_stall_streak": 1,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "sweep",
+   "id": 7,
+   "success": true,
+   "jack_shift_mm": [
+    -0.1715,
+    1.657,
+    0.585
+   ],
+   "max_stall_streak": 1,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "sweep",
+   "id": 8,
+   "success": true,
+   "jack_shift_mm": [
+    -0.25725,
+    2.4855,
+    0.8775
+   ],
+   "max_stall_streak": 2,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "sweep",
+   "id": 9,
+   "success": false,
+   "jack_shift_mm": [
+    -0.343,
+    3.314,
+    1.17
+   ],
+   "max_stall_streak": 27,
+   "would_fire": true,
+   "fire": {
+    "step": 9,
+    "depth_mm": -0.0014701119411264507,
+    "tilt_deg": 0.11243073757300359,
+    "penetration_mm": 0.011037605767490707,
+    "actual_depth_progress_mm": -0.000349575094926724,
+    "actual_displacement_mm": 0.0044854199087805136,
+    "commanded_depth_progress_mm": 1.0
+   },
+   "prior_reason": "success_definition"
+  },
+  {
+   "source": "sweep",
+   "id": 10,
+   "success": true,
+   "jack_shift_mm": [
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "max_stall_streak": 0,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "sweep",
+   "id": 11,
+   "success": false,
+   "jack_shift_mm": [
+    -0.50875,
+    -1.496,
+    -0.5835
+   ],
+   "max_stall_streak": 6,
+   "would_fire": true,
+   "fire": {
+    "step": 12,
+    "depth_mm": 1.990711425482239,
+    "tilt_deg": 0.14647041770722294,
+    "penetration_mm": 0.039759845299288527,
+    "actual_depth_progress_mm": -0.008408755435673765,
+    "actual_displacement_mm": 0.009281910281154734,
+    "commanded_depth_progress_mm": 1.0
+   },
+   "prior_reason": "penetration_0.132_mm"
+  },
+  {
+   "source": "sweep",
+   "id": 12,
+   "success": false,
+   "jack_shift_mm": [
+    -1.0175,
+    -2.992,
+    -1.167
+   ],
+   "max_stall_streak": 16,
+   "would_fire": true,
+   "fire": {
+    "step": 9,
+    "depth_mm": -0.007519422214163907,
+    "tilt_deg": 0.13455178048631614,
+    "penetration_mm": 0.008198626207542293,
+    "actual_depth_progress_mm": -0.0029479024065692805,
+    "actual_displacement_mm": 0.01249722263628716,
+    "commanded_depth_progress_mm": 1.0
+   },
+   "prior_reason": "penetration_0.966_mm"
+  },
+  {
+   "source": "sweep",
+   "id": 13,
+   "success": false,
+   "jack_shift_mm": [
+    -1.52625,
+    -4.488,
+    -1.7505
+   ],
+   "max_stall_streak": 47,
+   "would_fire": true,
+   "fire": {
+    "step": 10,
+    "depth_mm": -0.011678407630999477,
+    "tilt_deg": 0.12370492571345537,
+    "penetration_mm": 0.00095307838767098,
+    "actual_depth_progress_mm": -0.003987067197286365,
+    "actual_displacement_mm": 0.0103699325126174,
+    "commanded_depth_progress_mm": 1.0
+   },
+   "prior_reason": "success_definition"
+  },
+  {
+   "source": "sweep",
+   "id": 14,
+   "success": false,
+   "jack_shift_mm": [
+    -2.035,
+    -5.984,
+    -2.334
+   ],
+   "max_stall_streak": 45,
+   "would_fire": true,
+   "fire": {
+    "step": 10,
+    "depth_mm": -0.011914724606876259,
+    "tilt_deg": 0.1284168107719743,
+    "penetration_mm": 0.0012483487771811218,
+    "actual_depth_progress_mm": -0.004197031387764838,
+    "actual_displacement_mm": 0.009921539116708167,
+    "commanded_depth_progress_mm": 1.0
+   },
+   "prior_reason": "success_definition"
+  },
+  {
+   "source": "sweep",
+   "id": 15,
+   "success": true,
+   "jack_shift_mm": [
+    -0.0,
+    -0.0,
+    0.0
+   ],
+   "max_stall_streak": 0,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "sweep",
+   "id": 16,
+   "success": true,
+   "jack_shift_mm": [
+    -0.08475,
+    -0.68275,
+    0.84775
+   ],
+   "max_stall_streak": 1,
+   "would_fire": false,
+   "fire": null,
+   "prior_reason": null
+  },
+  {
+   "source": "sweep",
+   "id": 17,
+   "success": false,
+   "jack_shift_mm": [
+    -0.1695,
+    -1.3655,
+    1.6955
+   ],
+   "max_stall_streak": 6,
+   "would_fire": true,
+   "fire": {
+    "step": 12,
+    "depth_mm": 1.9933799026555787,
+    "tilt_deg": 0.13913011751098558,
+    "penetration_mm": 0.03613194382252645,
+    "actual_depth_progress_mm": -0.0077093929308214015,
+    "actual_displacement_mm": 0.00873438423293368,
+    "commanded_depth_progress_mm": 1.0
+   },
+   "prior_reason": "penetration_0.113_mm"
+  },
+  {
+   "source": "sweep",
+   "id": 18,
+   "success": false,
+   "jack_shift_mm": [
+    -0.25425,
+    -2.04825,
+    2.54325
+   ],
+   "max_stall_streak": 10,
+   "would_fire": true,
+   "fire": {
+    "step": 9,
+    "depth_mm": -0.004073809298343889,
+    "tilt_deg": 0.07382486413140982,
+    "penetration_mm": 0.004055122319175159,
+    "actual_depth_progress_mm": -0.0007803732508526728,
+    "actual_displacement_mm": 0.004442266573690597,
+    "commanded_depth_progress_mm": 1.0
+   },
+   "prior_reason": "penetration_0.260_mm"
+  },
+  {
+   "source": "sweep",
+   "id": 19,
+   "success": false,
+   "jack_shift_mm": [
+    -0.339,
+    -2.731,
+    3.391
+   ],
+   "max_stall_streak": 9,
+   "would_fire": true,
+   "fire": {
+    "step": 9,
+    "depth_mm": 0.020085423186211315,
+    "tilt_deg": 0.23300760266086512,
+    "penetration_mm": 0.04600134864581225,
+    "actual_depth_progress_mm": 0.0035524427270949843,
+    "actual_displacement_mm": 0.01699439434225156,
+    "commanded_depth_progress_mm": 1.0
+   },
+   "prior_reason": "penetration_0.179_mm"
+  }
+ ]
+}

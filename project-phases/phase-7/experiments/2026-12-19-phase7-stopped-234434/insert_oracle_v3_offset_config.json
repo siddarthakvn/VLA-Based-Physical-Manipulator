@@ -1,0 +1,23 @@
+{
+ "label": "DEFINITION: Phase 6 oracle offset check, written before the runs",
+ "oracle": true,
+ "checkpoint": "simulation/isaac/output/rl/insert_oracle_v2/model_final.pt",
+ "start": "align depth -6 mm, true port frame",
+ "offsets_mm": [
+  [0.0, 0.0],
+  [0.8, 0.0],
+  [-0.8, 0.0],
+  [0.0, 0.8],
+  [0.0, -0.8],
+  [1.2, 0.6]
+ ],
+ "offset_source": "Phase 5 near-face OFFSETS_MM in check_near_face.py, reused and frozen here",
+ "episodes_per_offset": 1,
+ "controllers": [
+  "insert_oracle_v2 policy",
+  "scripted action [0, 0, 1]"
+ ],
+ "success": "ADR 0005",
+ "seed": 20261219,
+ "note": "Oracle offset starts. Not the Phase 5 perception 1/8 set. Not a Phase 7 randomization study. Success is reported only from these runs."
+}
