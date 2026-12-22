@@ -1,0 +1,79 @@
+{
+ "label": "MEASUREMENT: accepted insert through MoveIt coarse approach, then oracle N1 seating. Not a Phase 5 rescore.",
+ "config": "robot/reports/data/sim_insert_moveit_n1_config.json",
+ "oracle": true,
+ "reject": {
+  "text": "move joint_1 to 90 degrees",
+  "task": {
+   "schema": "rj45_task_v1",
+   "valid": false,
+   "reason": "motor_command",
+   "source_text": "move joint_1 to 90 degrees"
+  },
+  "start_joint_deg": [
+   -0.0004082233353983611,
+   0.5495465993881226,
+   0.5171708464622498,
+   -0.08486247807741165,
+   0.40581586956977844
+  ],
+  "end_joint_deg": [
+   -0.0004082240629941225,
+   0.549546480178833,
+   0.517170786857605,
+   -0.08486241847276688,
+   0.405815988779068
+  ],
+  "max_joint_delta_deg": 1.1920928955078125e-07,
+  "moved": false
+ },
+ "command": "connect the ethernet cable to the port",
+ "task": {
+  "schema": "rj45_task_v1",
+  "valid": true,
+  "action": "insert",
+  "cable_id": "held_plug",
+  "port_id": "port_1",
+  "source_text": "connect the ethernet cable to the port"
+ },
+ "plan_success": true,
+ "plan_points": 8,
+ "approach_end_joint_deg": [
+  0.06858012825250626,
+  16.826879501342773,
+  26.169523239135742,
+  0.3625047504901886,
+  -41.23781967163086
+ ],
+ "approach_max_step_deg": 2.4237784347022213,
+ "trial": {
+  "method": "N1",
+  "offset_mm": [
+   0.0,
+   0.0
+  ],
+  "probes": 1,
+  "entered": true,
+  "stalls": 0,
+  "tip_before_hold_mm": [
+   -0.07728217172268959,
+   0.05627433612319724,
+   14.99730284362294
+  ],
+  "tip_after_hold_mm": [
+   -0.07732618142508585,
+   0.05629402313132338,
+   14.997243223864698
+  ],
+  "penetration_mm": 0.0002039495040490058,
+  "aborted": false,
+  "abort_reason": null,
+  "depth_ok": true,
+  "centre_ok": true,
+  "held_ok": true,
+  "safe_ok": true,
+  "success": true
+ },
+ "success": true,
+ "note": "Seating uses true plug_tip. Language output contains no joint command."
+}

@@ -1,0 +1,27 @@
+{
+ "label": "DEFINITION: live spoken simulation loop, written before the session. Not a Phase 8 score and not an insertion score.",
+ "schema": "rj45_task_v1",
+ "engine": "openai-whisper-20250625",
+ "model": "small",
+ "device": "cpu",
+ "language": "en",
+ "mic": "laptop default capture, 16 kHz, 16-bit, mono",
+ "mic_stays_on": true,
+ "repeat_same_command": true,
+ "accept_motion": "return home, then move along the recorded insertion path",
+ "reject_motion": "arm stays still",
+ "working_examples": [
+  "connect the ethernet cable to the port",
+  "insert the plug into the jack",
+  "connect the ethernet cable to port 1"
+ ],
+ "does_not_overwrite": [
+  "robot/reports/data/phase8_command_check.json",
+  "robot/reports/data/phase8_speech_check.json",
+  "robot/reports/data/phase8_speech_rerun_check.json",
+  "robot/reports/data/phase8_whisper_first_check.json",
+  "robot/reports/data/phase8_whisper_rerun_check.json",
+  "robot/reports/data/sim_command_check.json"
+ ],
+ "note": "A grounded task is not an insertion success. Language output contains no joint angles and no PWM."
+}

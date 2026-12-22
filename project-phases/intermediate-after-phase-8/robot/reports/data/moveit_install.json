@@ -1,0 +1,22 @@
+{
+ "label": "MEASUREMENT: approved MoveIt Humble packages installed by the user, 2026-12-22",
+ "approval": "approved",
+ "report": "robot/reports/MOVEIT_HUMBLE_COMPATIBILITY.md",
+ "ros_distro": "humble",
+ "packages": {
+  "ros-humble-moveit-ros-move-group": "2.5.10-1jammy.20261110.143145",
+  "ros-humble-moveit-kinematics": "2.5.10-1jammy.20261110.141806",
+  "ros-humble-moveit-planners-ompl": "2.5.10-1jammy.20261110.140309",
+  "ros-humble-moveit-ros-planning-interface": "2.5.10-1jammy.20261123.222430",
+  "ros-humble-moveit-configs-utils": "2.5.10-1jammy.20261105.230856",
+  "ros-humble-ros2-control": "2.54.4-1jammy.20261110.132950",
+  "ros-humble-controller-manager": "2.54.4-1jammy.20261110.114722",
+  "ros-humble-joint-trajectory-controller": "2.54.1-1jammy.20261110.120319",
+  "ros-humble-joint-state-broadcaster": "2.54.1-1jammy.20261110.120247"
+ },
+ "not_installed": [
+  "ros-humble-moveit",
+  "ros-humble-ros2-controllers"
+ ],
+ "note": "Meta packages were not installed. No hardware interface was installed."
+}

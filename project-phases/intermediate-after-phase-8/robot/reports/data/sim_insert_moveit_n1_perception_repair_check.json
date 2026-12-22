@@ -1,0 +1,155 @@
+{
+ "label": "MEASUREMENT: perception-aimed seating repair after near-face diagnosis. Not a Phase 5 rescore.",
+ "config": "robot/reports/data/sim_insert_moveit_n1_perception_repair_config.json",
+ "oracle": false,
+ "repair": {
+  "reason": "Diagnosis measured estimated near depth -1.223 mm and true near depth -0.424 mm.",
+  "depth_bias_mm": 0.8,
+  "depth_bias_label": "MEASUREMENT from perception_seating_diag.json, used as feedforward. Not an online true-pose correction.",
+  "commanded_near_s_mm": -1.8,
+  "near_look": "M1+P1b same-image up/lateral correction at the conservative stand-off",
+  "n1_search_depth_mm": -1.8
+ },
+ "perception": "M1 port pose; same-image P1b tip-in-port when both valid; freeze last M1 if a later look fails",
+ "command": "connect the ethernet cable to the port",
+ "task": {
+  "schema": "rj45_task_v1",
+  "valid": true,
+  "action": "insert",
+  "cable_id": "held_plug",
+  "port_id": "port_1",
+  "source_text": "connect the ethernet cable to the port"
+ },
+ "plan_success": true,
+ "plan_points": 8,
+ "approach_end_joint_deg": [
+  0.0685800164937973,
+  16.826879501342773,
+  26.169523239135742,
+  0.3625045120716095,
+  -41.23781967163086
+ ],
+ "approach_max_step_deg": 2.4237784347022213,
+ "bias_pre_deg": [
+  -0.0010747826328314225,
+  -0.6383989395479208,
+  -0.39868155303249964,
+  0.06344959763737153,
+  -0.4051554750491846
+ ],
+ "bias_align_deg": [
+  -0.000675216583594776,
+  -0.7556112529865935,
+  -0.41550394101747834,
+  0.06780449502593833,
+  -0.40827694243988333
+ ],
+ "bias_near_deg": [
+  -0.0005932373776416228,
+  -0.7862559177136887,
+  -0.42063774626524086,
+  0.06903554913967465,
+  -0.4089549232768519
+ ],
+ "trial": {
+  "probes": 856,
+  "entered": false,
+  "stalls": 1711,
+  "aim_source": "same_image",
+  "corr_mm": [
+   0.2638115171194907,
+   0.03754737080463323,
+   0.4620662798766455
+  ],
+  "tip_before_hold_mm": [
+   0.9457458828839582,
+   0.00035276343438549185,
+   -5.539305503488134
+  ],
+  "tip_after_hold_mm": [
+   1.2622350485227,
+   0.011989887054124175,
+   -5.725727338328824
+  ],
+  "penetration_mm": 0.0,
+  "aborted": false,
+  "abort_reason": null,
+  "look_pre": {
+   "image_ok": true,
+   "m1_valid": true,
+   "p1b_valid": true,
+   "m1_quality": 0.08366801589727402,
+   "p1b_quality": 0.12597595711062604,
+   "port_pos_err_mm": [
+    -0.16876258853196258,
+    -0.044108671735148576,
+    1.9798838680381015
+   ],
+   "tip_in_port_est_mm": [
+    1.2853398599170576,
+    -1.1380510853585677,
+    -26.89829729397128
+   ],
+   "axis_err_deg": 3.3880709593337635
+  },
+  "look_align": {
+   "image_ok": true,
+   "m1_valid": true,
+   "p1b_valid": true,
+   "m1_quality": 0.04044478386640549,
+   "p1b_quality": 0.27223016932542254,
+   "port_pos_err_mm": [
+    -0.08438938090289685,
+    0.06933208998344091,
+    0.6023310295800166
+   ],
+   "tip_in_port_est_mm": [
+    -0.49018125888482256,
+    -0.17053975010901315,
+    -4.1891141044237274
+   ],
+   "axis_err_deg": 0.5952496156684998
+  },
+  "look_near": {
+   "image_ok": true,
+   "m1_valid": true,
+   "p1b_valid": true,
+   "m1_quality": 0.09085232019424438,
+   "p1b_quality": 0.04919734008404763,
+   "port_pos_err_mm": [
+    -0.1466178936277292,
+    0.07397554060781328,
+    0.7388404740309995
+   ],
+   "tip_in_port_est_mm": [
+    0.09090585796624195,
+    0.06472015655755609,
+    -1.9362088682351453
+   ],
+   "axis_err_deg": 1.1012563058184497
+  },
+  "near_tip_true_mm": [
+   -0.35785206817574855,
+   0.04421588594854305,
+   -1.5401750789160173
+  ],
+  "repair_near_s_mm": -1.8,
+  "tip_fk_est_mm": [
+   -0.17290565915324874,
+   0.027172785752922854,
+   -2.3982751481117908
+  ],
+  "plug_tilt_near_deg": 1.1022324081388544,
+  "plug_tilt_deg": 1.1062058459790172,
+  "axis_err_deg": 1.1012563058184497,
+  "depth_ok": false,
+  "centre_ok": false,
+  "held_ok": false,
+  "safe_ok": true,
+  "success": false,
+  "reason": "success_definition"
+ },
+ "success": false,
+ "gpu_this_process_mib": 1783,
+ "note": "Repair uses camera estimates and the diagnostic depth bias feedforward. True plug_tip scores ADR 0005. Oracle seating stays a separate record."
+}

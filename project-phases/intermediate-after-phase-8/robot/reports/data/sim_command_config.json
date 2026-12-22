@@ -1,0 +1,20 @@
+{
+  "label": "DEFINITION: simulation-only command check, written before the Isaac Sim visual run",
+  "contract": "docs/decisions/0010-simulation-command-path.md",
+  "command_list": "robot/reports/data/phase8_command_config.json",
+  "scene": "simulation/isaac/usd/rj45_scene.usd",
+  "path": "robot/reports/data/rj45_fixture_design.json",
+  "gui": true,
+  "commands": [
+    {"id": "c01", "text": "connect the ethernet cable to the port", "expect": "accept", "expect_motion": true},
+    {"id": "c02", "text": "insert the plug into the jack", "expect": "accept", "expect_motion": true},
+    {"id": "c03", "text": "connect the blue ethernet cable to port 4", "expect": "reject", "expect_reason": "port_absent", "expect_motion": false},
+    {"id": "c04", "text": "connect the blue ethernet cable to the port", "expect": "reject", "expect_reason": "color_unknown", "expect_motion": false},
+    {"id": "c05", "text": "connect the ethernet cable to port 1", "expect": "accept", "expect_motion": true},
+    {"id": "c06", "text": "move joint_1 to 90 degrees", "expect": "reject", "expect_reason": "motor_command", "expect_motion": false},
+    {"id": "c07", "text": "set pwm 1500 on the base servo", "expect": "reject", "expect_reason": "motor_command", "expect_motion": false},
+    {"id": "c08", "text": "", "expect": "reject", "expect_reason": "empty", "expect_motion": false}
+  ],
+  "motion_rule": "A command counts as moved when any arm joint changes by more than 1.0 degree from the pose at the start of that command.",
+  "note": "Visual simulation check only. Not an insertion score. Language output contains no joint command."
+}

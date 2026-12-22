@@ -1,0 +1,35 @@
+{
+ "label": "DEFINITION: live spoken insert loop on the MoveIt coarse plan and N1 seating path. Written before the session.",
+ "contract": "docs/decisions/0011-simulation-seating-and-moveit-planner.md",
+ "schema": "rj45_task_v1",
+ "engine": "openai-whisper-20250625",
+ "model": "small",
+ "device": "cpu",
+ "language": "en",
+ "mic": "laptop default capture, 16 kHz, 16-bit, mono",
+ "mic_stays_on": true,
+ "repeat_same_command": true,
+ "oracle": true,
+ "fixture": "nominal",
+ "offset_mm": [0.0, 0.0],
+ "accept_motion": "return home if needed, execute the MoveIt coarse plan under the 3 deg bound and safety supervisor, then N1 seating",
+ "reject_motion": "arm stays still",
+ "speech_during_motion": "ignored",
+ "plan_file": "robot/reports/data/sim_insert_moveit_plan.json",
+ "session_log": "simulation/isaac/output/live_speech_insert/session.jsonl",
+ "success": "ADR 0005: depth>=14 mm, |up|,|lat|<=0.5 mm, held 1 s, penetration<=0.1 mm",
+ "working_examples": [
+  "connect the ethernet cable to the port",
+  "insert the plug into the jack",
+  "connect the ethernet cable to port 1"
+ ],
+ "does_not_overwrite": [
+  "robot/reports/data/phase8_command_check.json",
+  "robot/reports/data/phase8_whisper_first_check.json",
+  "robot/reports/data/phase8_whisper_rerun_check.json",
+  "robot/reports/data/sim_command_check.json",
+  "robot/reports/data/sim_insert_moveit_n1_check.json",
+  "robot/reports/data/live_sim_speech_config.json"
+ ],
+ "note": "Nominal oracle seating. Not a Phase 8 rescore. Language output contains no joint angles and no PWM. A grounded task is not insertion success until ADR 0005 is measured."
+}

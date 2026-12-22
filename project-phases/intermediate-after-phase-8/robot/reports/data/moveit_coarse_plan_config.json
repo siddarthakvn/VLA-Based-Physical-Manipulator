@@ -1,0 +1,13 @@
+{
+ "label": "DEFINITION: MoveIt coarse-approach plan check, written before the run. Not an insertion score.",
+ "group": "arm",
+ "joints": ["joint_1", "joint_2", "joint_3", "joint_4", "joint_5"],
+ "forbidden_joint": "joint_6",
+ "start": "home, all arm joints 0 deg",
+ "goal": "pre-insert joint target from robot/reports/data/rj45_fixture_design.json chosen.path_q_deg[0]",
+ "goal_type": "joint",
+ "planner": "OMPL",
+ "execution": "plan only, no hardware, no Isaac GUI",
+ "success": "MoveIt returns a trajectory from home to the pre-insert joint target",
+ "note": "A successful plan is not ADR 0005 seating and not a sim-to-real result. Insertion after pre-insert stays on the N1 seating path."
+}

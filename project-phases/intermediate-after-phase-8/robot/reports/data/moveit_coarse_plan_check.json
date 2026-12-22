@@ -1,0 +1,35 @@
+{
+ "label": "MEASUREMENT: MoveIt coarse-approach plan. Not an insertion score.",
+ "config": "robot/reports/data/moveit_coarse_plan_config.json",
+ "error_code": 1,
+ "success": true,
+ "joint_names": [
+  "joint_1",
+  "joint_2",
+  "joint_3",
+  "joint_4",
+  "joint_5"
+ ],
+ "n_points": 8,
+ "goal_deg": [
+  -0.025,
+  15.873,
+  26.304,
+  0.081,
+  -42.177
+ ],
+ "end_deg": [
+  0.33835820992754556,
+  16.10068813446437,
+  26.817157119458685,
+  -0.4274114618682904,
+  -41.84606958084734
+ ],
+ "end_error_deg": 0.5131571194586861,
+ "max_waypoint_step_deg": 11.692461532906194,
+ "planning_time_s": 0.28835959099999997,
+ "has_joint_6": false,
+ "start": "home zeros, gripper at recorded grasp angle",
+ "execution": "plan only",
+ "note": "Plan only. Insertion after pre-insert stays on the N1 seating path."
+}

@@ -1,0 +1,32 @@
+{
+ "label": "DEFINITION: simulation seating check, written before the run. Not a Phase 5 or Phase 7 rescore.",
+ "scene": "simulation/isaac/usd/rj45_scene.usd",
+ "design": "robot/reports/data/rj45_fixture_design.json",
+ "fixture": "nominal",
+ "aiming": "oracle true port and true plug_tip for scoring only",
+ "success": {
+  "contract": "ADR 0005",
+  "tip_depth_mm_min": 14.0,
+  "abs_up_mm_max": 0.5,
+  "abs_lateral_mm_max": 0.5,
+  "hold_s": 1.0,
+  "hold_backout_mm_max": 1.0,
+  "penetration_mm_max": 0.1
+ },
+ "cases": [
+  {
+   "id": "command_path",
+   "method": "current command-path replay of path_q_deg with no gravity bias"
+  },
+  {
+   "id": "gravity_stream",
+   "method": "existing iterative gravity bias, streamed recorded path, safety supervisor"
+  }
+ ],
+ "does_not_overwrite": [
+  "robot/reports/data/insertion_trials.json",
+  "robot/reports/data/sim_command_check.json",
+  "robot/reports/data/phase8_command_check.json"
+ ],
+ "note": "A seating measurement is simulation only. It is not a sim-to-real result."
+}

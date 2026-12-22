@@ -1,0 +1,102 @@
+{
+ "label": "MEASUREMENT: simulation seating check. Oracle tip scoring. Not a Phase 5 or Phase 7 rescore.",
+ "config": "robot/reports/data/sim_seating_config.json",
+ "contract": "ADR 0005",
+ "cases": [
+  {
+   "id": "command_path",
+   "tip_in_port_mm": [
+    -3.9389783072208067,
+    0.10273981413330828,
+    -0.2894156537693084
+   ],
+   "hold_tip_in_port_mm": [
+    -3.9389783072208067,
+    0.10273981413330828,
+    -0.2894156537693084
+   ],
+   "end_joint_deg": [
+    0.12779458693887075,
+    30.74917354903349,
+    13.956191271657815,
+    -0.40838829629544876,
+    -49.41792470175424
+   ],
+   "seat_joint_deg": [
+    -0.013,
+    31.42,
+    2.874,
+    0.074,
+    -34.294
+   ],
+   "max_penetration_mm": 0.05053012487876707,
+   "aborted": false,
+   "adr0005": {
+    "depth_ok": false,
+    "center_ok": false,
+    "hold_ok": false,
+    "safe_ok": true,
+    "success": false
+   }
+  },
+  {
+   "id": "gravity_stream",
+   "tip_in_port_mm": [
+    -4.543568288041797,
+    0.046024682545989806,
+    -0.27175634781405794
+   ],
+   "hold_tip_in_port_mm": [
+    -4.5435669216306716,
+    0.04602896816963327,
+    -0.2717622010287271
+   ],
+   "end_joint_deg": [
+    0.11594546270894156,
+    30.72645975494861,
+    13.965044050595798,
+    -0.3469807601909351,
+    -49.151844437352636
+   ],
+   "seat_joint_deg": [
+    -0.013,
+    31.42,
+    2.874,
+    0.074,
+    -34.294
+   ],
+   "bias_home_deg": [
+    0.00040827691301890934,
+    -0.5495465618920594,
+    -0.5171708782568171,
+    0.08486253244636306,
+    -0.40581598302099847
+   ],
+   "bias_pre_deg": [
+    -0.0010747861549508797,
+    -0.6384017524263736,
+    -0.39868432432009016,
+    0.06344998067257764,
+    -0.4051544702786245
+   ],
+   "bias_seat_deg": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_penetration_mm": 0.04540319362128509,
+   "aborted": false,
+   "abort_reason": null,
+   "adr0005": {
+    "depth_ok": false,
+    "center_ok": false,
+    "hold_ok": false,
+    "safe_ok": true,
+    "success": false
+   }
+  }
+ ],
+ "note": "True plug_tip scores seating. A command-path motion is not an insertion success."
+}

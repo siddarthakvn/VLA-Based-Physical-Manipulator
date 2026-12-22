@@ -1,0 +1,17 @@
+{
+ "label": "DEFINITION: nominal oracle N1 seating check, written before the run. Not a Phase 5 rescore.",
+ "method": "N1",
+ "offset_mm": [0.0, 0.0],
+ "aiming": "oracle true jack pose",
+ "fixture": "nominal",
+ "success": "ADR 0005",
+ "penetration_mm_max": 0.1,
+ "report": "robot/reports/data/sim_seating_n1_check.json",
+ "does_not_overwrite": [
+  "robot/reports/data/near_face_check.json",
+  "robot/reports/data/near_face_smoke.json",
+  "robot/reports/data/insertion_trials.json",
+  "robot/reports/data/sim_seating_check.json"
+ ],
+ "note": "Open-loop command-path and gravity-stream cases already failed ADR 0005 in sim_seating_check.json. This run checks the existing N1 near-face method on the aligned nominal case."
+}

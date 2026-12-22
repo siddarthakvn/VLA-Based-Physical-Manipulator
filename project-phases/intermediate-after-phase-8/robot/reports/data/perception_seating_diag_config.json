@@ -1,0 +1,35 @@
+{
+ "label": "DEFINITION: near-face diagnosis of perception-aimed seating against the oracle near-face pose. Written before the run.",
+ "contract": "docs/decisions/0011-simulation-seating-and-moveit-planner.md",
+ "hypothesis": "On the nominal fixture, the perception-aimed near-face true tip is farther from the jack axis, or closer to the face, than the oracle near-face tip. This diagnostic stops before N1 and is not an insertion score.",
+ "fixture": "nominal",
+ "shift_mm": [0.0, 0.0, 0.0],
+ "cases": ["oracle", "perception"],
+ "stop_at": "near_face",
+ "near_s_mm": -1.0,
+ "perception": "M1 port pose; same-image P1b tip-in-port when both valid; freeze last M1 if the align look fails",
+ "oracle": "true jack pose aims the near-face path",
+ "coarse_planner": "saved MoveIt plan sim_insert_moveit_plan.json",
+ "metrics": [
+  "true tip up, lateral, depth in the true port frame",
+  "FK tip in the true port frame",
+  "plug tilt against the true port axis",
+  "estimated port axis error for the perception case",
+  "penetration"
+ ],
+ "clearance_per_side_mm": 0.1143,
+ "adr_centre_band_mm": 0.5,
+ "step_bound_deg": 3.0,
+ "supervisor": "simulation/isaac/safety_supervisor.py",
+ "gui": false,
+ "plan_file": "robot/reports/data/sim_insert_moveit_plan.json",
+ "report": "robot/reports/data/perception_seating_diag.json",
+ "does_not_overwrite": [
+  "robot/reports/data/insertion_trials.json",
+  "robot/reports/data/sim_insert_moveit_n1_check.json",
+  "robot/reports/data/sim_insert_moveit_n1_perception_check.json",
+  "robot/reports/data/live_sim_insert_session.json",
+  "robot/reports/data/phase7_n1_perception.json"
+ ],
+ "note": "Diagnosis only. Not an ADR 0005 seating score. Oracle and perception stay separate. Recorded insertion scores stay unchanged."
+}

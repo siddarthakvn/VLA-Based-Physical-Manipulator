@@ -1,0 +1,105 @@
+{
+ "label": "MEASUREMENT: accepted insert through MoveIt coarse approach, then perception-aimed N1 seating. Not a Phase 5 rescore.",
+ "config": "robot/reports/data/sim_insert_moveit_n1_perception_config.json",
+ "oracle": false,
+ "perception": "M1 port pose; same-image P1b tip-in-port when both valid; freeze last M1 if the align look fails",
+ "command": "connect the ethernet cable to the port",
+ "task": {
+  "schema": "rj45_task_v1",
+  "valid": true,
+  "action": "insert",
+  "cable_id": "held_plug",
+  "port_id": "port_1",
+  "source_text": "connect the ethernet cable to the port"
+ },
+ "plan_success": true,
+ "plan_points": 8,
+ "approach_end_joint_deg": [
+  0.0685800164937973,
+  16.826879501342773,
+  26.169523239135742,
+  0.3625045120716095,
+  -41.23781967163086
+ ],
+ "approach_max_step_deg": 2.4237784347022213,
+ "bias_pre_deg": [
+  -0.0010747826328314225,
+  -0.6383989395479208,
+  -0.39868155303249964,
+  0.06344959763737153,
+  -0.4051554750491846
+ ],
+ "bias_align_deg": [
+  -0.000675216583594776,
+  -0.7556112529865935,
+  -0.41550394101747834,
+  0.06780449502593833,
+  -0.40827694243988333
+ ],
+ "bias_near_deg": [
+  -0.0005932373776416228,
+  -0.7862559177136887,
+  -0.42063774626524086,
+  0.06903554913967465,
+  -0.4089549232768519
+ ],
+ "trial": {
+  "success": false,
+  "reason": "penetration_0.182_mm",
+  "tip_mm": [
+   -0.3145640952361556,
+   0.07344326095571393,
+   0.02405492105406193
+  ],
+  "penetration_mm": 0.18227964200923097,
+  "aborted": true,
+  "abort_reason": "penetration_0.182_mm",
+  "aim_source": "same_image",
+  "corr_mm": [
+   0.2536720650524794,
+   -0.02163204996309682,
+   0.38633827785239827
+  ],
+  "plug_tilt_deg": 1.4657102473999144,
+  "probes": 65,
+  "look_pre": {
+   "image_ok": true,
+   "m1_valid": true,
+   "p1b_valid": true,
+   "m1_quality": 0.07416955381631851,
+   "p1b_quality": 0.14603521592823937,
+   "port_pos_err_mm": [
+    -0.16313657184424724,
+    -0.048882506637549714,
+    1.993450054336543
+   ],
+   "tip_in_port_est_mm": [
+    1.3092241863027696,
+    -1.1010183612062554,
+    -26.881502745772167
+   ],
+   "axis_err_deg": 3.3956167210216526
+  },
+  "look_align": {
+   "image_ok": true,
+   "m1_valid": true,
+   "p1b_valid": true,
+   "m1_quality": 0.050306517630815506,
+   "p1b_quality": 0.256851110370157,
+   "port_pos_err_mm": [
+    -0.07614978965872506,
+    0.11618389947109543,
+    0.7847580284677802
+   ],
+   "tip_in_port_est_mm": [
+    -0.39591776748548746,
+    -0.04763419879831761,
+    -4.456238418045544
+   ],
+   "axis_err_deg": 1.469364352178899
+  }
+ },
+ "success": false,
+ "gpu_this_process_mib": 1651,
+ "note": "Aiming uses M1 and same-image P1b. True plug_tip scores ADR 0005. Language output contains no joint command. Oracle seating stays a separate record."
+}

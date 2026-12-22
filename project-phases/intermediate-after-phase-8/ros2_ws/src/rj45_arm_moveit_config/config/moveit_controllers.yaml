@@ -1,0 +1,4 @@
+# Plan-only. The approved package list does not include the simple controller manager plugin.
+# The manager name stays set so move_group can start. No hardware controller is started.
+moveit_controller_manager: moveit_simple_controller_manager/MoveItSimpleControllerManager
+moveit_manage_controllers: false

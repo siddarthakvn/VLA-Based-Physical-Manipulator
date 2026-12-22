@@ -1,0 +1,6 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: rj45_arm_description
+    relative_path: urdf/rj45_arm.urdf.xacro
+  srdf:
+    relative_path: config/rj45_arm.srdf

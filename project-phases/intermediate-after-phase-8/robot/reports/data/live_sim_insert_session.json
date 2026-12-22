@@ -1,0 +1,66 @@
+{
+ "label": "MEASUREMENT: live spoken insert session on the MoveIt and N1 path. Not a Phase 8 rescore.",
+ "config": "robot/reports/data/live_sim_insert_config.json",
+ "session_log": "simulation/isaac/output/live_speech_insert/session.jsonl",
+ "stopped": "session process aborted after the third successful seat",
+ "captured_wavs": 9,
+ "processed": 4,
+ "accepted": 3,
+ "rejected": 1,
+ "seated": 3,
+ "rows": [
+  {
+   "transcript": "Connect the Ethernet cable to the port.",
+   "valid": true,
+   "reason": null,
+   "cable_id": "held_plug",
+   "port_id": "port_1",
+   "seated": true,
+   "tip_after_hold_mm": [
+    -0.07729395831429509,
+    0.05629149299951966,
+    14.997273040690596
+   ],
+   "penetration_mm": 0.00017393488481454167
+  },
+  {
+   "transcript": "Insert the plate into the jack.",
+   "valid": false,
+   "reason": "cable_unspecified",
+   "cable_id": null,
+   "port_id": null,
+   "seated": false,
+   "tip_after_hold_mm": null,
+   "penetration_mm": null
+  },
+  {
+   "transcript": "Connect the Ethernet cable to the port.",
+   "valid": true,
+   "reason": null,
+   "cable_id": "held_plug",
+   "port_id": "port_1",
+   "seated": true,
+   "tip_after_hold_mm": [
+    -0.07737726480697149,
+    0.05644191349661078,
+    14.997302847266692
+   ],
+   "penetration_mm": 0.00023018610559311092
+  },
+  {
+   "transcript": "Connect the Ethernet cable to the port.",
+   "valid": true,
+   "reason": null,
+   "cable_id": "held_plug",
+   "port_id": "port_1",
+   "seated": true,
+   "tip_after_hold_mm": [
+    -0.07739458716209124,
+    0.0564430452446368,
+    14.99727303097803
+   ],
+   "penetration_mm": 0.00024577715483642404
+  }
+ ],
+ "note": "Nominal oracle seating. Speech captured while the arm was moving was ignored. Not a Phase 5 or Phase 7 rescore."
+}

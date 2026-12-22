@@ -1,0 +1,80 @@
+{
+ "label": "MEASUREMENT (simulation): near-face N1 vs N2 on written offsets, oracle jack pose",
+ "smoke": false,
+ "config": {
+  "search_radius_mm": 1.6,
+  "search_pitch_mm": 0.1,
+  "probe_budget": 856,
+  "spiral_points": 856,
+  "n2_gain_scale": 0.5,
+  "n2_effort_scale": 0.5,
+  "near_s_mm": -1.0,
+  "seat_speed_mm_s": 1.0,
+  "stall_lag_mm": 0.45,
+  "offsets_mm": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "clearance_per_side_mm": 0.11430000000000007,
+  "success": "ADR 0005: depth>=14 mm, |up|,|lat|<=0.5 mm, held 1 s, penetration<=0.1 mm"
+ },
+ "bias_align_deg": [
+  -0.000675216583594776,
+  -0.7556112529865935,
+  -0.41550394101747834,
+  0.06780449502593833,
+  -0.40827694243988333
+ ],
+ "bias_near_deg": [
+  -0.0005932373776416228,
+  -0.7862559177136887,
+  -0.42063774626524086,
+  0.06903554913967465,
+  -0.4089549232768519
+ ],
+ "trials": [
+  {
+   "method": "N1",
+   "offset_mm": [
+    0.0,
+    0.0
+   ],
+   "probes": 1,
+   "entered": true,
+   "stalls": 0,
+   "tip_before_hold_mm": [
+    -0.07732497155886475,
+    0.056429174510906795,
+    14.997273031796487
+   ],
+   "tip_after_hold_mm": [
+    -0.07737156991097227,
+    0.056448485215854216,
+    14.997273033278358
+   ],
+   "penetration_mm": 0.00024297240178161594,
+   "aborted": false,
+   "abort_reason": null,
+   "depth_ok": true,
+   "centre_ok": true,
+   "held_ok": true,
+   "safe_ok": true,
+   "success": true
+  }
+ ],
+ "rates": {
+  "N1": {
+   "n": 1,
+   "successes": 1,
+   "success_fraction": 1.0
+  },
+  "N2": {
+   "n": 0,
+   "successes": 0,
+   "success_fraction": null
+  }
+ },
+ "gpu_this_process_mib": 1784
+}

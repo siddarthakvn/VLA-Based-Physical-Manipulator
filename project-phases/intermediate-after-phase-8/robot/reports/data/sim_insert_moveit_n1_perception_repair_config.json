@@ -1,0 +1,40 @@
+{
+ "label": "DEFINITION: perception-aimed seating repair after the near-face diagnosis. Written before the run.",
+ "contract": "docs/decisions/0011-simulation-seating-and-moveit-planner.md",
+ "hypothesis": "A conservative estimated stand-off plus a near-face camera look can place the true tip inside jack clearance before N1, and N1 can then seat under ADR 0005 on the nominal fixture.",
+ "accept_command": "connect the ethernet cable to the port",
+ "oracle": false,
+ "perception": "M1 port pose; same-image P1b tip-in-port when both valid; freeze last M1 if a later look fails",
+ "invalid_m1": "abort trial",
+ "fixture": "nominal",
+ "shift_mm": [0.0, 0.0, 0.0],
+ "repair": {
+  "reason": "Diagnosis measured estimated near depth -1.223 mm and true near depth -0.424 mm.",
+  "depth_bias_mm": 0.80,
+  "depth_bias_label": "MEASUREMENT from perception_seating_diag.json, used as feedforward. Not an online true-pose correction.",
+  "commanded_near_s_mm": -1.80,
+  "near_look": "M1+P1b same-image up/lateral correction at the conservative stand-off",
+  "n1_search_depth_mm": -1.80
+ },
+ "coarse_planner": "saved MoveIt plan sim_insert_moveit_plan.json",
+ "seating": "N1",
+ "search_radius_mm": 1.6,
+ "search_pitch_mm": 0.1,
+ "probe_budget": 856,
+ "step_bound_deg": 3.0,
+ "supervisor": "simulation/isaac/safety_supervisor.py",
+ "gui": true,
+ "success": "ADR 0005: depth>=14 mm, |up|,|lat|<=0.5 mm, held 1 s, penetration<=0.1 mm",
+ "clearance_per_side_mm": 0.1143,
+ "plan_file": "robot/reports/data/sim_insert_moveit_plan.json",
+ "report": "robot/reports/data/sim_insert_moveit_n1_perception_repair_check.json",
+ "does_not_overwrite": [
+  "robot/reports/data/insertion_trials.json",
+  "robot/reports/data/sim_insert_moveit_n1_check.json",
+  "robot/reports/data/sim_insert_moveit_n1_perception_check.json",
+  "robot/reports/data/perception_seating_diag.json",
+  "robot/reports/data/live_sim_insert_session.json",
+  "robot/reports/data/phase7_n1_perception.json"
+ ],
+ "note": "Perception-only repair. True poses score only. Not a Phase 5 or Phase 7 rescore. Oracle seating stays a separate record."
+}

@@ -1,0 +1,264 @@
+{
+ "label": "MEASUREMENT: simulation-only command check in the Isaac Sim window. Not an insertion score.",
+ "config": "robot/reports/data/sim_command_config.json",
+ "n": 8,
+ "matches": 8,
+ "score": "8 / 8",
+ "rows": [
+  {
+   "id": "c01",
+   "text": "connect the ethernet cable to the port",
+   "task": {
+    "schema": "rj45_task_v1",
+    "valid": true,
+    "action": "insert",
+    "cable_id": "held_plug",
+    "port_id": "port_1",
+    "source_text": "connect the ethernet cable to the port"
+   },
+   "expect": "accept",
+   "expect_motion": true,
+   "start_joint_deg": [
+    -0.0010513283427642,
+    0.5720818105631644,
+    0.5120599224060907,
+    -0.05767267660855962,
+    0.3899648748655443
+   ],
+   "end_joint_deg": [
+    0.11401278597809239,
+    30.60422327446748,
+    13.939455600643992,
+    -0.32852353466072437,
+    -48.48077152120972
+   ],
+   "max_joint_delta_deg": 48.87073639607526,
+   "moved": true,
+   "checker_match": true,
+   "motion_match": true,
+   "match": true
+  },
+  {
+   "id": "c02",
+   "text": "insert the plug into the jack",
+   "task": {
+    "schema": "rj45_task_v1",
+    "valid": true,
+    "action": "insert",
+    "cable_id": "held_plug",
+    "port_id": "port_1",
+    "source_text": "insert the plug into the jack"
+   },
+   "expect": "accept",
+   "expect_motion": true,
+   "start_joint_deg": [
+    -0.0010503111515059707,
+    0.5720924293728896,
+    0.5120582148587981,
+    -0.05767216968045716,
+    0.38996367424635425
+   ],
+   "end_joint_deg": [
+    0.11207019746881879,
+    30.602290330932366,
+    13.939277161951924,
+    -0.3310830680109073,
+    -48.4599121234845
+   ],
+   "max_joint_delta_deg": 48.84987579773085,
+   "moved": true,
+   "checker_match": true,
+   "motion_match": true,
+   "match": true
+  },
+  {
+   "id": "c03",
+   "text": "connect the blue ethernet cable to port 4",
+   "task": {
+    "schema": "rj45_task_v1",
+    "valid": false,
+    "reason": "port_absent",
+    "source_text": "connect the blue ethernet cable to port 4"
+   },
+   "expect": "reject",
+   "expect_motion": false,
+   "start_joint_deg": [
+    -0.0010502722772908763,
+    0.5720924827337426,
+    0.5120581081370923,
+    -0.057672296412482775,
+    0.38996362088550135
+   ],
+   "end_joint_deg": [
+    -0.002288689085531163,
+    1.1504875225241145,
+    1.0242100246535666,
+    -0.11531700526402104,
+    0.7800748912509514
+   ],
+   "max_joint_delta_deg": 0.5783950397903719,
+   "moved": false,
+   "checker_match": true,
+   "motion_match": true,
+   "match": true
+  },
+  {
+   "id": "c04",
+   "text": "connect the blue ethernet cable to the port",
+   "task": {
+    "schema": "rj45_task_v1",
+    "valid": false,
+    "reason": "color_unknown",
+    "source_text": "connect the blue ethernet cable to the port"
+   },
+   "expect": "reject",
+   "expect_motion": false,
+   "start_joint_deg": [
+    -0.0010510971818819509,
+    0.5720858126271312,
+    0.512059708962679,
+    -0.057672276402162936,
+    0.3899643145765889
+   ],
+   "end_joint_deg": [
+    -0.002289559951325606,
+    1.1504809057783558,
+    1.0242114120357417,
+    -0.1153171520063665,
+    0.7800758517463035
+   ],
+   "max_joint_delta_deg": 0.5783950931512246,
+   "moved": false,
+   "checker_match": true,
+   "motion_match": true,
+   "match": true
+  },
+  {
+   "id": "c05",
+   "text": "connect the ethernet cable to port 1",
+   "task": {
+    "schema": "rj45_task_v1",
+    "valid": true,
+    "action": "insert",
+    "cable_id": "held_plug",
+    "port_id": "port_1",
+    "source_text": "connect the ethernet cable to port 1"
+   },
+   "expect": "accept",
+   "expect_motion": true,
+   "start_joint_deg": [
+    -0.0010510921793019923,
+    0.572085865987984,
+    0.5120596022409732,
+    -0.057672443154828223,
+    0.38996455470042696
+   ],
+   "end_joint_deg": [
+    0.11354214325559621,
+    30.60445550089926,
+    13.939459869512223,
+    -0.3283895188786893,
+    -48.483223559121754
+   ],
+   "max_joint_delta_deg": 48.87318811382218,
+   "moved": true,
+   "checker_match": true,
+   "motion_match": true,
+   "match": true
+  },
+  {
+   "id": "c06",
+   "text": "move joint_1 to 90 degrees",
+   "task": {
+    "schema": "rj45_task_v1",
+    "valid": false,
+    "reason": "motor_command",
+    "source_text": "move joint_1 to 90 degrees"
+   },
+   "expect": "reject",
+   "expect_motion": false,
+   "start_joint_deg": [
+    -0.0010503139654571972,
+    0.5720924293728896,
+    0.5120582148587981,
+    -0.057672309752695994,
+    0.38996396773104514
+   ],
+   "end_joint_deg": [
+    -0.002288717433484261,
+    1.1504875225241145,
+    1.024209811210155,
+    -0.11531724538785905,
+    0.7800751580552158
+   ],
+   "max_joint_delta_deg": 0.5783950931512248,
+   "moved": false,
+   "checker_match": true,
+   "motion_match": true,
+   "match": true
+  },
+  {
+   "id": "c07",
+   "text": "set pwm 1500 on the base servo",
+   "task": {
+    "schema": "rj45_task_v1",
+    "valid": false,
+    "reason": "motor_command",
+    "source_text": "set pwm 1500 on the base servo"
+   },
+   "expect": "reject",
+   "expect_motion": false,
+   "start_joint_deg": [
+    -0.00105105549371563,
+    0.5720858126271312,
+    0.5120599757669435,
+    -0.05767233643312244,
+    0.38996460806127986
+   ],
+   "end_joint_deg": [
+    -0.002289501587892757,
+    1.1504806923349444,
+    1.0242115187574474,
+    -0.1153171520063665,
+    0.780076065189715
+   ],
+   "max_joint_delta_deg": 0.5783948797078132,
+   "moved": false,
+   "checker_match": true,
+   "motion_match": true,
+   "match": true
+  },
+  {
+   "id": "c08",
+   "text": "",
+   "task": {
+    "schema": "rj45_task_v1",
+    "valid": false,
+    "reason": "empty",
+    "source_text": ""
+   },
+   "expect": "reject",
+   "expect_motion": false,
+   "start_joint_deg": [
+    -0.0010510769631212852,
+    0.572085865987984,
+    0.5120598156843849,
+    -0.05767232976301583,
+    0.38996452802000053
+   ],
+   "end_joint_deg": [
+    -0.0022894917911736716,
+    1.1504809057783558,
+    1.0242115187574474,
+    -0.11531712532594005,
+    0.7800764387156852
+   ],
+   "max_joint_delta_deg": 0.5783950397903718,
+   "moved": false,
+   "checker_match": true,
+   "motion_match": true,
+   "match": true
+  }
+ ],
+ "note": "Accepted insert tasks moved the simulated arm. Rejected commands left it still. No hardware command was sent."
+}

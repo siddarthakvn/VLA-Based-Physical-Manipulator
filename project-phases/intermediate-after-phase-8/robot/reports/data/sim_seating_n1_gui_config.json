@@ -1,0 +1,9 @@
+{
+ "label": "DEFINITION: GUI watch of the nominal oracle N1 seating check, written before the run. Not a Phase 5 rescore.",
+ "method": "N1",
+ "offset_mm": [0.0, 0.0],
+ "gui": true,
+ "success": "ADR 0005",
+ "report": "robot/reports/data/sim_seating_n1_gui_check.json",
+ "note": "Watching the plug seat is a visual check of the same nominal oracle N1 case. It is not a randomized insertion score."
+}

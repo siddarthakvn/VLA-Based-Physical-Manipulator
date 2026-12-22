@@ -1,6 +1,6 @@
 # Project phases
 
-Each phase is published here when it is complete.
+Each numbered phase is published here when it is complete. Intermediate work after Phase 8 is published separately and is not a closed phase.
 
 | Phase | Topic | Status |
 |-------|-------|--------|
@@ -12,3 +12,4 @@ Each phase is published here when it is complete.
 | [Phase 6](phase-6/README.md) | Isaac Lab learned insertion | Complete (2026-12-19) |
 | [Phase 7](phase-7/README.md) | Domain randomization and measured insertion outcomes | Complete (2026-12-21) |
 | [Phase 8](phase-8/README.md) | Voice recognition and task grounding | Complete (2026-12-22) |
+| [Intermediate after Phase 8](intermediate-after-phase-8/README.md) | Simulation command path, seating, and MoveIt planner | Intermediate (2026-12-22) |
