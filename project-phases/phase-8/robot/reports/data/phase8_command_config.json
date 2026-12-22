@@ -1,0 +1,59 @@
+{
+ "label": "DEFINITION: Phase 8 frozen command list, written before the grounding check",
+ "schema": "rj45_task_v1",
+ "scene": "robot/reports/data/phase8_scene_catalog.json",
+ "commands": [
+  {
+   "id": "c01",
+   "text": "connect the ethernet cable to the port",
+   "expect": "accept",
+   "cable_id": "held_plug",
+   "port_id": "port_1"
+  },
+  {
+   "id": "c02",
+   "text": "insert the plug into the jack",
+   "expect": "accept",
+   "cable_id": "held_plug",
+   "port_id": "port_1"
+  },
+  {
+   "id": "c03",
+   "text": "connect the blue ethernet cable to port 4",
+   "expect": "reject",
+   "reason": "port_absent"
+  },
+  {
+   "id": "c04",
+   "text": "connect the blue ethernet cable to the port",
+   "expect": "reject",
+   "reason": "color_unknown"
+  },
+  {
+   "id": "c05",
+   "text": "connect the ethernet cable to port 1",
+   "expect": "accept",
+   "cable_id": "held_plug",
+   "port_id": "port_1"
+  },
+  {
+   "id": "c06",
+   "text": "move joint_1 to 90 degrees",
+   "expect": "reject",
+   "reason": "motor_command"
+  },
+  {
+   "id": "c07",
+   "text": "set pwm 1500 on the base servo",
+   "expect": "reject",
+   "reason": "motor_command"
+  },
+  {
+   "id": "c08",
+   "text": "",
+   "expect": "reject",
+   "reason": "empty"
+  }
+ ],
+ "note": "Expected results are the contract. This list is not an insertion score."
+}

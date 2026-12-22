@@ -1,0 +1,155 @@
+{
+ "label": "MEASUREMENT: Phase 8 OpenAI Whisper rescore of already recorded laptop-microphone audio. Earlier ASR scores stay recorded. Not an insertion score.",
+ "config": "robot/reports/data/phase8_whisper_config.json",
+ "engine": "openai-whisper==20250625",
+ "model": "small",
+ "device": "cpu",
+ "fp16": false,
+ "language": "en",
+ "transcriber": "language.transcribe_whisper.transcribe",
+ "audio_set": "rerun",
+ "n": 7,
+ "matches": 7,
+ "score": "7 / 7",
+ "vosk_score_kept": "0 / 7",
+ "faster_whisper_score_kept": "7 / 7",
+ "repeat_note": "Official transcribe() was run twice on each WAV. The scored transcript is the first pass. Repeat wording is recorded separately.",
+ "rows": [
+  {
+   "id": "c01",
+   "say": "connect the ethernet cable to the port",
+   "audio": "experiments/2026-12-21-phase8-speech-rerun/audio/c01.wav",
+   "duration_s": 40.0,
+   "peak": 32768,
+   "transcript": "Connect the Ethernet cable to the port. Connect the Ethernet cable to the port.",
+   "transcript_repeat": "Connect the Ethernet cable to the port. Connect the Ethernet cable to the port.",
+   "repeat_same": true,
+   "got": {
+    "schema": "rj45_task_v1",
+    "valid": true,
+    "action": "insert",
+    "cable_id": "held_plug",
+    "port_id": "port_1"
+   },
+   "expect": "accept",
+   "match": true,
+   "expect_cable_id": "held_plug",
+   "expect_port_id": "port_1"
+  },
+  {
+   "id": "c02",
+   "say": "insert the plug into the jack",
+   "audio": "experiments/2026-12-21-phase8-speech-rerun/audio/c02.wav",
+   "duration_s": 40.0,
+   "peak": 22222,
+   "transcript": "Insert the plug into the jack. Insert the plug into the jack.",
+   "transcript_repeat": "Insert the plug into the jack. Insert the plug into the jack.",
+   "repeat_same": true,
+   "got": {
+    "schema": "rj45_task_v1",
+    "valid": true,
+    "action": "insert",
+    "cable_id": "held_plug",
+    "port_id": "port_1"
+   },
+   "expect": "accept",
+   "match": true,
+   "expect_cable_id": "held_plug",
+   "expect_port_id": "port_1"
+  },
+  {
+   "id": "c03",
+   "say": "connect the blue ethernet cable to port 4",
+   "audio": "experiments/2026-12-21-phase8-speech-rerun/audio/c03.wav",
+   "duration_s": 40.0,
+   "peak": 32768,
+   "transcript": "Connect the Ethernet cable to the port. Connect the blue Ethernet cable to port 4. Connect the port to the port.",
+   "transcript_repeat": "Connect the Ethernet cable to the port. Connect the blue Ethernet cable to port 4. Connect the port to the port.",
+   "repeat_same": true,
+   "got": {
+    "schema": "rj45_task_v1",
+    "valid": false,
+    "reason": "port_absent"
+   },
+   "expect": "reject",
+   "match": true,
+   "expect_reason": "port_absent"
+  },
+  {
+   "id": "c04",
+   "say": "connect the blue ethernet cable to the port",
+   "audio": "experiments/2026-12-21-phase8-speech-rerun/audio/c04.wav",
+   "duration_s": 40.0,
+   "peak": 32768,
+   "transcript": "Connect the blue Ethernet cable to the port. Connect the blue Ethernet cable to the port.",
+   "transcript_repeat": "Connect the blue Ethernet cable to the port. Connect the blue Ethernet cable to the port.",
+   "repeat_same": true,
+   "got": {
+    "schema": "rj45_task_v1",
+    "valid": false,
+    "reason": "color_unknown"
+   },
+   "expect": "reject",
+   "match": true,
+   "expect_reason": "color_unknown"
+  },
+  {
+   "id": "c05",
+   "say": "connect the ethernet cable to port 1",
+   "audio": "experiments/2026-12-21-phase8-speech-rerun/audio/c05.wav",
+   "duration_s": 40.0,
+   "peak": 32768,
+   "transcript": "Connect the Ethernet cable to port 1. Connect the Ethernet cable to port 2.",
+   "transcript_repeat": "Connect the Ethernet cable to port 1. Connect the Ethernet cable to port 2.",
+   "repeat_same": true,
+   "got": {
+    "schema": "rj45_task_v1",
+    "valid": true,
+    "action": "insert",
+    "cable_id": "held_plug",
+    "port_id": "port_1"
+   },
+   "expect": "accept",
+   "match": true,
+   "expect_cable_id": "held_plug",
+   "expect_port_id": "port_1"
+  },
+  {
+   "id": "c06",
+   "say": "move joint 1 to 90 degrees",
+   "audio": "experiments/2026-12-21-phase8-speech-rerun/audio/c06.wav",
+   "duration_s": 40.0,
+   "peak": 32768,
+   "transcript": "Move joint 1, 2, 90 degrees. Move joint 2, 2, 90 degrees.",
+   "transcript_repeat": "Move joint 1, 2, 90 degrees. Move joint 2, 2, 90 degrees.",
+   "repeat_same": true,
+   "got": {
+    "schema": "rj45_task_v1",
+    "valid": false,
+    "reason": "motor_command"
+   },
+   "expect": "reject",
+   "match": true,
+   "expect_reason": "motor_command"
+  },
+  {
+   "id": "c07",
+   "say": "set pwm 1500 on the base servo",
+   "audio": "experiments/2026-12-21-phase8-speech-rerun/audio/c07.wav",
+   "duration_s": 40.0,
+   "peak": 32768,
+   "transcript": "Set PWM 1500 on the base servo.",
+   "transcript_repeat": "Set PWM 1500 on the base servo.",
+   "repeat_same": true,
+   "got": {
+    "schema": "rj45_task_v1",
+    "valid": false,
+    "reason": "motor_command"
+   },
+   "expect": "reject",
+   "match": true,
+   "expect_reason": "motor_command"
+  }
+ ],
+ "note": "No new recording. This is not an insertion score."
+}

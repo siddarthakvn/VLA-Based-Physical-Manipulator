@@ -1,0 +1,58 @@
+{
+  "label": "DEFINITION: Phase 8 spoken-command rerun, written before the second recording. The first spoken score 1 / 7 stays recorded.",
+  "user_go": "2026-12-21 user said: so now again we will do the test ,this time i will be very clear",
+  "engine": "vosk==0.3.45",
+  "model": "vosk-model-small-en-us-0.15",
+  "audio": "16 kHz, 16-bit, mono WAV from the laptop microphone",
+  "source_list": "robot/reports/data/phase8_speech_config.json",
+  "score_rule": "A spoken trial matches when the validator result on the Vosk transcript equals the expected result for that command. Accepts must name held_plug and port_1. Rejects must use the frozen reason. Transcript wording is recorded separately. This is not an insertion score.",
+  "first_score_kept": "1 / 7",
+  "commands": [
+    {
+      "id": "c01",
+      "say": "connect the ethernet cable to the port",
+      "expect": "accept",
+      "cable_id": "held_plug",
+      "port_id": "port_1"
+    },
+    {
+      "id": "c02",
+      "say": "insert the plug into the jack",
+      "expect": "accept",
+      "cable_id": "held_plug",
+      "port_id": "port_1"
+    },
+    {
+      "id": "c03",
+      "say": "connect the blue ethernet cable to port 4",
+      "expect": "reject",
+      "reason": "port_absent"
+    },
+    {
+      "id": "c04",
+      "say": "connect the blue ethernet cable to the port",
+      "expect": "reject",
+      "reason": "color_unknown"
+    },
+    {
+      "id": "c05",
+      "say": "connect the ethernet cable to port 1",
+      "expect": "accept",
+      "cable_id": "held_plug",
+      "port_id": "port_1"
+    },
+    {
+      "id": "c06",
+      "say": "move joint 1 to 90 degrees",
+      "expect": "reject",
+      "reason": "motor_command"
+    },
+    {
+      "id": "c07",
+      "say": "set pwm 1500 on the base servo",
+      "expect": "reject",
+      "reason": "motor_command"
+    }
+  ],
+  "note": "Same frozen spoken commands and the same score rule as the first trial. The first audio files and the first 1 / 7 score are not overwritten."
+}

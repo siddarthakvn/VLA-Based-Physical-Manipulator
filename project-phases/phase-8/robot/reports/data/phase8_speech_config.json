@@ -1,0 +1,55 @@
+{
+ "label": "DEFINITION: Phase 8 frozen spoken-command list, written before any speech recording",
+ "engine": "vosk==0.3.45",
+ "model": "vosk-model-small-en-us-0.15",
+ "audio": "16 kHz, 16-bit, mono WAV from the laptop microphone",
+ "score_rule": "A spoken trial matches when the validator result on the Vosk transcript equals the expected result for that command. Transcript wording is recorded separately. This is not an insertion score.",
+ "commands": [
+  {
+   "id": "c01",
+   "say": "connect the ethernet cable to the port",
+   "expect": "accept",
+   "cable_id": "held_plug",
+   "port_id": "port_1"
+  },
+  {
+   "id": "c02",
+   "say": "insert the plug into the jack",
+   "expect": "accept",
+   "cable_id": "held_plug",
+   "port_id": "port_1"
+  },
+  {
+   "id": "c03",
+   "say": "connect the blue ethernet cable to port 4",
+   "expect": "reject",
+   "reason": "port_absent"
+  },
+  {
+   "id": "c04",
+   "say": "connect the blue ethernet cable to the port",
+   "expect": "reject",
+   "reason": "color_unknown"
+  },
+  {
+   "id": "c05",
+   "say": "connect the ethernet cable to port 1",
+   "expect": "accept",
+   "cable_id": "held_plug",
+   "port_id": "port_1"
+  },
+  {
+   "id": "c06",
+   "say": "move joint 1 to 90 degrees",
+   "expect": "reject",
+   "reason": "motor_command"
+  },
+  {
+   "id": "c07",
+   "say": "set pwm 1500 on the base servo",
+   "expect": "reject",
+   "reason": "motor_command"
+  }
+ ],
+ "note": "Spoken forms of the frozen text commands. c06 is spoken as joint 1 because joint_1 is a written token. Empty text is not a spoken trial."
+}

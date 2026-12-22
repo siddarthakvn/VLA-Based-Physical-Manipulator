@@ -1,0 +1,19 @@
+{
+ "label": "DEFINITION: Phase 8 scene catalog, written from the existing one-port fixture",
+ "fixture_id": "unpowered_rj45_fixture",
+ "ports": [
+  {
+   "id": "port_1",
+   "aliases": ["port 1", "port one", "the port", "the jack", "the socket", "rj45 port"]
+  }
+ ],
+ "cables": [
+  {
+   "id": "held_plug",
+   "color": null,
+   "aliases": ["ethernet cable", "the cable", "the plug", "rj45 plug", "held plug"]
+  }
+ ],
+ "absent_ports": ["port_2", "port_3", "port_4"],
+ "note": "Cable color was not measured. Port 4 is the roadmap example and is not in this scene."
+}

@@ -1,0 +1,18 @@
+{
+ "label": "MEASUREMENT: approved Phase 8 Vosk install and model load. Not a speech score.",
+ "approved": "2026-12-21 user said approved",
+ "venv": "/home/kvn/phase8-asr-env",
+ "python": "3.10.12",
+ "vosk": "0.3.45",
+ "model": "/home/kvn/phase8-asr-models/vosk-model-small-en-us-0.15",
+ "model_loaded": true,
+ "mic_smoke": {
+  "device": "default",
+  "wav": "/tmp/phase8_mic_smoke.wav",
+  "rate_hz": 16000,
+  "channels": 1,
+  "peak": 14925,
+  "transcript": "",
+  "note": "Three-second capture. Audio was not silent. Vosk returned empty text. No command was spoken for this smoke. Not a speech score."
+ }
+}

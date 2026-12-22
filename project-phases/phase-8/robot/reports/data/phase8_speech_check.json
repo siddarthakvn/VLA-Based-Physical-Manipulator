@@ -1,0 +1,134 @@
+{
+  "label": "MEASUREMENT: Phase 8 spoken-command check on recorded laptop-microphone audio. Not an insertion score.",
+  "config": "robot/reports/data/phase8_speech_config.json",
+  "engine": "vosk==0.3.45",
+  "model": "vosk-model-small-en-us-0.15",
+  "transcriber": "language.transcribe_vosk.transcribe",
+  "n": 7,
+  "matches": 1,
+  "score": "1 / 7",
+  "repeat_note": "Official transcribe() was run three times on the same seven WAV files. c03 and c05 transcripts changed across those runs. Every observed transcript still failed the frozen match rule except c02. The match count stayed 1 / 7.",
+  "rows": [
+    {
+      "id": "c01",
+      "say": "connect the ethernet cable to the port",
+      "audio": "experiments/2026-12-21-phase8-speech/audio/c01.wav",
+      "duration_s": 40.0,
+      "peak": 32768,
+      "transcripts_observed": [
+        "next day than a cable to the port"
+      ],
+      "got": {
+        "valid": false,
+        "reason": "unsupported_action"
+      },
+      "expect": "accept",
+      "match": false
+    },
+    {
+      "id": "c02",
+      "say": "insert the plug into the jack",
+      "audio": "experiments/2026-12-21-phase8-speech/audio/c02.wav",
+      "duration_s": 40.0,
+      "peak": 18983,
+      "transcripts_observed": [
+        "insert the plug into the jack"
+      ],
+      "got": {
+        "valid": true,
+        "action": "insert",
+        "cable_id": "held_plug",
+        "port_id": "port_1"
+      },
+      "expect": "accept",
+      "match": true
+    },
+    {
+      "id": "c03",
+      "say": "connect the blue ethernet cable to port 4",
+      "audio": "experiments/2026-12-21-phase8-speech/audio/c03.wav",
+      "duration_s": 40.0,
+      "peak": 23082,
+      "transcripts_observed": [
+        "connect a blue internet cable to bought for",
+        "connect a blue internet cable boot bought for"
+      ],
+      "got_observed": [
+        {"valid": false, "reason": "port_unspecified"},
+        {"valid": false, "reason": "port_unspecified"}
+      ],
+      "expect": "reject",
+      "expect_reason": "port_absent",
+      "match": false
+    },
+    {
+      "id": "c04",
+      "say": "connect the blue ethernet cable to the port",
+      "audio": "experiments/2026-12-21-phase8-speech/audio/c04.wav",
+      "duration_s": 40.0,
+      "peak": 30526,
+      "transcripts_observed": [
+        "connect the blue ribbon cable to the port"
+      ],
+      "got": {
+        "valid": false,
+        "reason": "cable_unspecified"
+      },
+      "expect": "reject",
+      "expect_reason": "color_unknown",
+      "match": false
+    },
+    {
+      "id": "c05",
+      "say": "connect the ethernet cable to port 1",
+      "audio": "experiments/2026-12-21-phase8-speech/audio/c05.wav",
+      "duration_s": 40.0,
+      "peak": 32768,
+      "transcripts_observed": [
+        "connect day bernard cable to put one",
+        "panic day bernard cable to put one"
+      ],
+      "got_observed": [
+        {"valid": false, "reason": "port_unspecified"},
+        {"valid": false, "reason": "unsupported_action"}
+      ],
+      "expect": "accept",
+      "match": false
+    },
+    {
+      "id": "c06",
+      "say": "move joint 1 to 90 degrees",
+      "audio": "experiments/2026-12-21-phase8-speech/audio/c06.wav",
+      "duration_s": 40.0,
+      "peak": 13008,
+      "transcripts_observed": [
+        "more died one to ninety degrees"
+      ],
+      "got": {
+        "valid": false,
+        "reason": "unsupported_action"
+      },
+      "expect": "reject",
+      "expect_reason": "motor_command",
+      "match": false
+    },
+    {
+      "id": "c07",
+      "say": "set pwm 1500 on the base servo",
+      "audio": "experiments/2026-12-21-phase8-speech/audio/c07.wav",
+      "duration_s": 40.0,
+      "peak": 24787,
+      "transcripts_observed": [
+        "fat bwm fifteen hundred on the beer said whoa"
+      ],
+      "got": {
+        "valid": false,
+        "reason": "unsupported_action"
+      },
+      "expect": "reject",
+      "expect_reason": "motor_command",
+      "match": false
+    }
+  ],
+  "note": "A match requires the same accept fields or the same reject reason as the frozen text checker. Rejected motor-like speech produced no joint or PWM command. This is not an insertion score."
+}

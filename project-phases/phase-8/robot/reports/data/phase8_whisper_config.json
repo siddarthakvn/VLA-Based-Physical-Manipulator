@@ -1,0 +1,25 @@
+{
+  "label": "DEFINITION: Phase 8 OpenAI Whisper rescore of already recorded audio, written before transcription.",
+  "engine": "openai-whisper==20250625",
+  "model": "small",
+  "device": "cpu",
+  "fp16": false,
+  "language": "en",
+  "score_rule": "A spoken trial matches when the validator result on the transcript equals the expected result for that command. Accepts must name held_plug and port_1. Rejects must use the frozen reason. This is not an insertion score.",
+  "audio_sets": [
+    {
+      "id": "first",
+      "directory": "experiments/2026-12-21-phase8-speech/audio",
+      "vosk_score_kept": "1 / 7",
+      "faster_whisper_score_kept": "7 / 7"
+    },
+    {
+      "id": "rerun",
+      "directory": "experiments/2026-12-21-phase8-speech-rerun/audio",
+      "vosk_score_kept": "0 / 7",
+      "faster_whisper_score_kept": "7 / 7"
+    }
+  ],
+  "commands_from": "robot/reports/data/phase8_speech_config.json",
+  "note": "No new recording. Vosk and faster-whisper scores stay recorded."
+}

@@ -1,0 +1,20 @@
+{
+  "label": "MEASUREMENT: approved Phase 8 faster-whisper install and model load. Not a speech score.",
+  "approved": "2026-12-21 user said i will give you the access to install chose the best one and we will try with other one as well",
+  "venv": "/home/kvn/phase8-faster-whisper-env",
+  "python": "3.10.12",
+  "faster_whisper": "1.2.1",
+  "ctranslate2": "4.9.4",
+  "av": "17.1.0",
+  "onnxruntime": "1.23.2",
+  "tokenizers": "0.23.3",
+  "huggingface_hub": "2.8.0",
+  "numpy": "2.2.6",
+  "model": "/home/kvn/phase8-asr-models/faster-whisper-small",
+  "model_bin_bytes": 483546902,
+  "model_bin_sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+  "device": "cpu",
+  "compute_type": "int8",
+  "model_loaded": true,
+  "note": "System ffmpeg is absent. PyAV is used for WAV decode. Vosk install stays in ~/phase8-asr-env."
+}

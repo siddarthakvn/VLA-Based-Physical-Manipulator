@@ -1,0 +1,26 @@
+{
+  "label": "FACT: user choice of the Phase 8 speech engine. Not a new speech score.",
+  "date": "2026-12-22",
+  "user_go": "keep open ai whispr only",
+  "kept_engine": "openai-whisper==20250625",
+  "kept_venv": "/home/kvn/phase8-whisper-env",
+  "kept_model": "/home/kvn/.cache/whisper/small.pt",
+  "removed_local_installs": [
+    "/home/kvn/phase8-asr-env",
+    "/home/kvn/phase8-faster-whisper-env",
+    "/home/kvn/phase8-asr-models/vosk-model-small-en-us-0.15",
+    "/home/kvn/phase8-asr-models/vosk-model-small-en-us-0.15.zip",
+    "/home/kvn/phase8-asr-models/faster-whisper-small",
+    "/home/kvn/phase8-asr-models"
+  ],
+  "scores_kept": {
+    "text": "8 / 8",
+    "vosk_first": "1 / 7",
+    "vosk_rerun": "0 / 7",
+    "faster_whisper_first": "7 / 7",
+    "faster_whisper_rerun": "7 / 7",
+    "openai_whisper_first": "7 / 7",
+    "openai_whisper_rerun": "7 / 7"
+  },
+  "note": "Earlier ASR scores, transcripts, and audio files stay recorded. New speech transcripts use OpenAI Whisper only."
+}

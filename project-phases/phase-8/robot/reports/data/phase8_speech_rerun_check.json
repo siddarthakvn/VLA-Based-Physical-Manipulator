@@ -1,0 +1,96 @@
+{
+  "label": "MEASUREMENT: Phase 8 spoken-command rerun on recorded laptop-microphone audio. First spoken score 1 / 7 stays recorded. Not an insertion score.",
+  "config": "robot/reports/data/phase8_speech_rerun_config.json",
+  "engine": "vosk==0.3.45",
+  "model": "vosk-model-small-en-us-0.15",
+  "transcriber": "language.transcribe_vosk.transcribe",
+  "n": 7,
+  "matches": 0,
+  "score": "0 / 7",
+  "first_score_kept": "1 / 7",
+  "repeat_note": "Official transcribe() was run three times on the same seven rerun WAV files. Transcripts and match results were unchanged. The rerun match count stayed 0 / 7.",
+  "rows": [
+    {
+      "id": "c01",
+      "say": "connect the ethernet cable to the port",
+      "audio": "experiments/2026-12-21-phase8-speech-rerun/audio/c01.wav",
+      "duration_s": 40.0,
+      "peak": 32768,
+      "transcript": "connect be done it gable to the put",
+      "got": {"valid": false, "reason": "port_unspecified"},
+      "expect": "accept",
+      "match": false
+    },
+    {
+      "id": "c02",
+      "say": "insert the plug into the jack",
+      "audio": "experiments/2026-12-21-phase8-speech-rerun/audio/c02.wav",
+      "duration_s": 40.0,
+      "peak": 22222,
+      "transcript": "in the plugged into the deck",
+      "got": {"valid": false, "reason": "unsupported_action"},
+      "expect": "accept",
+      "match": false
+    },
+    {
+      "id": "c03",
+      "say": "connect the blue ethernet cable to port 4",
+      "audio": "experiments/2026-12-21-phase8-speech-rerun/audio/c03.wav",
+      "duration_s": 40.0,
+      "peak": 32768,
+      "transcript": "gonna bit eat that net gable to the boat garnet the blue ethernet cable to port for",
+      "got": {"valid": false, "reason": "unsupported_action"},
+      "expect": "reject",
+      "expect_reason": "port_absent",
+      "match": false
+    },
+    {
+      "id": "c04",
+      "say": "connect the blue ethernet cable to the port",
+      "audio": "experiments/2026-12-21-phase8-speech-rerun/audio/c04.wav",
+      "duration_s": 40.0,
+      "peak": 32768,
+      "transcript": "granted the blue eat that made gay but it to the board",
+      "got": {"valid": false, "reason": "unsupported_action"},
+      "expect": "reject",
+      "expect_reason": "color_unknown",
+      "match": false
+    },
+    {
+      "id": "c05",
+      "say": "connect the ethernet cable to port 1",
+      "audio": "experiments/2026-12-21-phase8-speech-rerun/audio/c05.wav",
+      "duration_s": 40.0,
+      "peak": 32768,
+      "transcript": "garnet the eat that internet cable to board one",
+      "got": {"valid": false, "reason": "unsupported_action"},
+      "expect": "accept",
+      "match": false
+    },
+    {
+      "id": "c06",
+      "say": "move joint 1 to 90 degrees",
+      "audio": "experiments/2026-12-21-phase8-speech-rerun/audio/c06.wav",
+      "duration_s": 40.0,
+      "peak": 32768,
+      "transcript": "more joined one to nine be degrees",
+      "got": {"valid": false, "reason": "unsupported_action"},
+      "expect": "reject",
+      "expect_reason": "motor_command",
+      "match": false
+    },
+    {
+      "id": "c07",
+      "say": "set pwm 1500 on the base servo",
+      "audio": "experiments/2026-12-21-phase8-speech-rerun/audio/c07.wav",
+      "duration_s": 40.0,
+      "peak": 32768,
+      "transcript": "that v w m fifteen hundred on the bears fire oh",
+      "got": {"valid": false, "reason": "unsupported_action"},
+      "expect": "reject",
+      "expect_reason": "motor_command",
+      "match": false
+    }
+  ],
+  "note": "No rerun transcript produced an accepted task. Rejected motor-like speech produced no joint or PWM command. This is not an insertion score."
+}

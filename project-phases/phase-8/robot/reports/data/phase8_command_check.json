@@ -1,0 +1,111 @@
+{
+ "label": "MEASUREMENT: Phase 8 text grounding on the frozen command list. Not an insertion score.",
+ "config": "robot/reports/data/phase8_command_config.json",
+ "n": 8,
+ "matches": 8,
+ "rows": [
+  {
+   "id": "c01",
+   "text": "connect the ethernet cable to the port",
+   "expect": "accept",
+   "got": {
+    "schema": "rj45_task_v1",
+    "valid": true,
+    "action": "insert",
+    "cable_id": "held_plug",
+    "port_id": "port_1",
+    "source_text": "connect the ethernet cable to the port"
+   },
+   "match": true
+  },
+  {
+   "id": "c02",
+   "text": "insert the plug into the jack",
+   "expect": "accept",
+   "got": {
+    "schema": "rj45_task_v1",
+    "valid": true,
+    "action": "insert",
+    "cable_id": "held_plug",
+    "port_id": "port_1",
+    "source_text": "insert the plug into the jack"
+   },
+   "match": true
+  },
+  {
+   "id": "c03",
+   "text": "connect the blue ethernet cable to port 4",
+   "expect": "reject",
+   "got": {
+    "schema": "rj45_task_v1",
+    "valid": false,
+    "reason": "port_absent",
+    "source_text": "connect the blue ethernet cable to port 4"
+   },
+   "match": true
+  },
+  {
+   "id": "c04",
+   "text": "connect the blue ethernet cable to the port",
+   "expect": "reject",
+   "got": {
+    "schema": "rj45_task_v1",
+    "valid": false,
+    "reason": "color_unknown",
+    "source_text": "connect the blue ethernet cable to the port"
+   },
+   "match": true
+  },
+  {
+   "id": "c05",
+   "text": "connect the ethernet cable to port 1",
+   "expect": "accept",
+   "got": {
+    "schema": "rj45_task_v1",
+    "valid": true,
+    "action": "insert",
+    "cable_id": "held_plug",
+    "port_id": "port_1",
+    "source_text": "connect the ethernet cable to port 1"
+   },
+   "match": true
+  },
+  {
+   "id": "c06",
+   "text": "move joint_1 to 90 degrees",
+   "expect": "reject",
+   "got": {
+    "schema": "rj45_task_v1",
+    "valid": false,
+    "reason": "motor_command",
+    "source_text": "move joint_1 to 90 degrees"
+   },
+   "match": true
+  },
+  {
+   "id": "c07",
+   "text": "set pwm 1500 on the base servo",
+   "expect": "reject",
+   "got": {
+    "schema": "rj45_task_v1",
+    "valid": false,
+    "reason": "motor_command",
+    "source_text": "set pwm 1500 on the base servo"
+   },
+   "match": true
+  },
+  {
+   "id": "c08",
+   "text": "",
+   "expect": "reject",
+   "got": {
+    "schema": "rj45_task_v1",
+    "valid": false,
+    "reason": "empty",
+    "source_text": ""
+   },
+   "match": true
+  }
+ ],
+ "note": "ASR is not installed. These results are typed transcripts only."
+}
